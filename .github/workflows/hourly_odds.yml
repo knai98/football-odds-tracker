@@ -23,21 +23,27 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 运行足球主盘采集脚本（胜平负/让球/大小球）
+      - name: 运行 OddsSafari 多公司主盘采集（11~14家主流公司）
+        run: python fetch_oddssafari.py
+
+      - name: 运行 ESPN 兜底主盘采集（胜平负/让球/大小球）
         run: python fetch_odds.py
 
-      - name: 运行足球波胆采集脚本（Correct Score）
+      - name: 运行 Smarkets 足球波胆采集（19项 Correct Score）
         run: python fetch_correct_score.py
 
-      - name: 提交并推送最新 CSV 数据
+      - name: 自动生成多公司变盘整理稿（Markdown Brief）
+        run: python generate_brief.py
+
+      - name: 提交并推送最新数据与整理稿
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/ reports/
           if git diff --cached --quiet; then
             echo "本轮无数据变更，跳过提交。"
             exit 0
           fi
-          git commit -m "chore: 自动记录足球盘口与波胆 ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git commit -m "chore: 自动记录多公司盘口、波胆与变盘整理稿 ($(date -u +'%Y-%m-%d %H:%M UTC'))"
           git pull --rebase origin "${GITHUB_REF_NAME}" || true
           git push

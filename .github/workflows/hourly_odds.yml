@@ -23,8 +23,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 运行足球盘口采集脚本
+      - name: 运行足球主盘采集脚本（胜平负/让球/大小球）
         run: python fetch_odds.py
+
+      - name: 运行足球波胆采集脚本（Correct Score）
+        run: python fetch_correct_score.py
 
       - name: 提交并推送最新 CSV 数据
         run: |
@@ -35,6 +38,6 @@ jobs:
             echo "本轮无数据变更，跳过提交。"
             exit 0
           fi
-          git commit -m "chore: 自动记录足球盘口 ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git commit -m "chore: 自动记录足球盘口与波胆 ($(date -u +'%Y-%m-%d %H:%M UTC'))"
           git pull --rebase origin "${GITHUB_REF_NAME}" || true
           git push

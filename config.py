@@ -1,10 +1,20 @@
-"""足球盘口定时采集配置模块。
-
-集中管理需要监控的 ESPN 主盘联赛代码、Smarkets 波胆联赛映射、
-日期窗口以及输出目录等参数。如需增删联赛，直接修改下方配置即可。
-"""
+"""足球盘口定时采集配置模块。"""
 
 from typing import Dict, List
+
+ODDSSAFARI_LEAGUES: List[Dict[str, object]] = [
+    {"league_id": 440, "name": "英超", "region": "欧洲五大联赛", "tier": "europe_top"},
+    {"league_id": 12, "name": "西甲", "region": "欧洲五大联赛", "tier": "europe_top"},
+    {"league_id": 11, "name": "意甲", "region": "欧洲五大联赛", "tier": "europe_top"},
+    {"league_id": 60, "name": "德甲", "region": "欧洲五大联赛", "tier": "europe_top"},
+    {"league_id": 24, "name": "法甲", "region": "欧洲五大联赛", "tier": "europe_top"},
+    {"league_id": 56, "name": "欧冠", "region": "欧洲杯赛", "tier": "europe_top"},
+    {"league_id": 649, "name": "欧联杯", "region": "欧洲杯赛", "tier": "europe_top"},
+    {"league_id": 40, "name": "日职联", "region": "亚洲/美洲", "tier": "global"},
+    {"league_id": 1184, "name": "澳超", "region": "亚洲/美洲", "tier": "global"},
+    {"league_id": 96, "name": "巴甲", "region": "亚洲/美洲", "tier": "global"},
+    {"league_id": 80, "name": "墨超", "region": "亚洲/美洲", "tier": "global"},
+]
 
 LEAGUES: List[Dict[str, str]] = [
     {"slug": "eng.1", "name": "英超", "region": "欧洲五大联赛"},
@@ -42,11 +52,13 @@ SMARKETS_LEAGUE_MAP: Dict[str, Dict[str, str]] = {
     "mexico-liga-mx": {"name": "墨超", "region": "亚洲/美洲"},
 }
 
-ESPN_SCOREBOARD_URL = (
-    "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard"
-)
+ODDSSAFARI_API_BASE = "https://www.oddssafari.com/api"
+ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard"
 SMARKETS_API_BASE = "https://api.smarkets.com/v3"
 DEFAULT_LOOKAHEAD_DAYS = 3
 REQUEST_TIMEOUT_SECONDS = 20
 MAX_RETRIES = 2
 DATA_DIR = "data"
+SNAPSHOT_DIR = "data/snapshots"
+REPORTS_DIR = "reports"
+SNAPSHOT_RETENTION_DAYS = 5

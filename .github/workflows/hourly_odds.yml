@@ -1,8 +1,7 @@
 name: 每小时采集足球盘口
 
 on:
-  schedule:
-    - cron: '19,49 * * * *'
+  # 由外部 cron-job.org 每小时整点准时通过 workflow_dispatch 触发
   workflow_dispatch:
 
 permissions:

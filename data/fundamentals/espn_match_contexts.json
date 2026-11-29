@@ -953,14 +953,14 @@
       "home": {
         "team_id": "359",
         "team_name": "Arsenal",
-        "ht_score": 0,
-        "ft_score": 0
+        "ht_score": 1,
+        "ft_score": 1
       },
       "away": {
         "team_id": "382",
         "team_name": "Manchester City",
-        "ht_score": 0,
-        "ft_score": 0
+        "ht_score": 1,
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -1046,7 +1046,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-11-30 00:30",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401882791": {
     "state": "post",
@@ -1706,7 +1706,7 @@
     "updated_at_cst": "2026-11-29 23:01:12"
   },
   "401882794": {
-    "state": "in",
+    "state": "post",
     "venue": "Riazor",
     "teams": {
       "home": {
@@ -1719,7 +1719,7 @@
         "team_id": "83",
         "team_name": "Barcelona",
         "ht_score": 2,
-        "ft_score": 3
+        "ft_score": 5
       }
     },
     "form_and_rest": {
@@ -1737,16 +1737,16 @@
     "lineups": {
       "home": {
         "confirmed": true,
-        "formation": "3-5-2",
+        "formation": "4-4-2",
         "starters": [
           "#13 Leo Román(G)",
-          "#15 Miguel Loureiro(CD)",
           "#20 José María Giménez(CD-L)",
-          "#2 Adrià Altimira(CD-R)",
-          "#10 Yeremay Hernández(CM-L)",
+          "#15 Miguel Loureiro(CD-R)",
+          "#12 Giacomo Quagliata(LB)",
+          "#2 Adrià Altimira(RB)",
+          "#6 Marc Casadó(CM-L)",
           "#16 Lorenzo Amatucci(CM-R)",
-          "#6 Marc Casadó(AM)",
-          "#12 Giacomo Quagliata(LM)",
+          "#10 Yeremay Hernández(LM)",
           "#11 David Mella(RM)",
           "#7 Pierre-Emerick Aubameyang(CF-L)",
           "#32 Bil Nsongo(CF-R)"
@@ -1810,23 +1810,23 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-11-29 23:15",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401882795": {
-    "state": "pre",
+    "state": "in",
     "venue": "Balaidos",
     "teams": {
       "home": {
         "team_id": "85",
         "team_name": "Celta Vigo",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "102",
         "team_name": "Villarreal",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 1,
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -1847,16 +1847,16 @@
         "formation": "3-4-3",
         "starters": [
           "#13 Andrei Radu(G)",
-          "#21 Sebastián Cáceres(D)",
-          "#15 Álvaro Núñez(D)",
-          "#3 Marcos Alonso(D)",
-          "#28 Andrés Antañón(M)",
-          "#17 Javi Rueda(M)",
-          "#6 Ilaix Moriba(M)",
-          "#22 Javi Galán(M)",
+          "#21 Sebastián Cáceres(CD)",
+          "#3 Marcos Alonso(CD-L)",
+          "#15 Álvaro Núñez(CD-R)",
+          "#28 Andrés Antañón(CM-L)",
+          "#6 Ilaix Moriba(CM-R)",
+          "#22 Javi Galán(LM)",
+          "#17 Javi Rueda(RM)",
           "#9 Ferran Jutglà(F)",
-          "#19 Williot Swedberg(F)",
-          "#23 Hugo Álvarez(F)"
+          "#19 Williot Swedberg(CF-L)",
+          "#23 Hugo Álvarez(CF-R)"
         ],
         "bench": [
           "#20 Javi Rodríguez(SUB)",
@@ -1877,19 +1877,19 @@
       },
       "away": {
         "confirmed": true,
-        "formation": "4-4-2",
+        "formation": "4-3-3",
         "starters": [
           "#25 Péter Gulácsi(G)",
-          "#3 Alex Freeman(D)",
-          "#2 Logan Costa(D)",
-          "#20 Carlos Romero(D)",
-          "#12 Renato Veiga(D)",
-          "#17 Tajon Buchanan(M)",
-          "#14 Santi Comesaña(M)",
-          "#16 Carlos Macià(M)",
-          "#18 Pape Gueye(M)",
+          "#12 Renato Veiga(CD-L)",
+          "#2 Logan Costa(CD-R)",
+          "#20 Carlos Romero(LB)",
+          "#3 Alex Freeman(RB)",
+          "#16 Carlos Macià(CM)",
+          "#18 Pape Gueye(LM)",
+          "#14 Santi Comesaña(RM)",
           "#9 Georges Mikautadze(F)",
-          "#21 Tani Oluwaseyi(F)"
+          "#21 Tani Oluwaseyi(LF)",
+          "#17 Tajon Buchanan(RF)"
         ],
         "bench": [
           "#19 Nicolas Pépé(SUB)",
@@ -1908,16 +1908,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 3,
+        "player": "Goal! Celta Vigo 0, Villarreal 1. Georges Mikautadze (Villarreal) converts the penalty with a right footed shot to the bottom left corner."
+      }
+    ],
     "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "away_red_cards": 1,
+    "earliest_red_minute": 3,
+    "is_early_red_tainted": true,
     "espn_event_id": "401882795",
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-11-30 01:30",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401882788": {
     "state": "pre",
@@ -1965,7 +1971,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-11-30 04:00",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401875004": {
     "state": "post",
@@ -2634,20 +2640,20 @@
     "updated_at_cst": "2026-11-30 00:00:58"
   },
   "401874769": {
-    "state": "pre",
+    "state": "in",
     "venue": "Olimpico",
     "teams": {
       "home": {
         "team_id": "104",
         "team_name": "AS Roma",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 3,
+        "ft_score": 3
       },
       "away": {
         "team_id": "4007",
         "team_name": "Monza",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -2738,7 +2744,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-11-30 01:00",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401874994": {
     "state": "pre",
@@ -2786,7 +2792,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-11-30 03:45",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401884720": {
     "state": "post",
@@ -3544,8 +3550,8 @@
       "away": {
         "team_id": "3841",
         "team_name": "FC Augsburg",
-        "ht_score": 2,
-        "ft_score": 2
+        "ht_score": 4,
+        "ft_score": 4
       }
     },
     "form_and_rest": {
@@ -3637,7 +3643,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-11-30 00:30",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401884727": {
     "state": "pre",
@@ -3670,10 +3676,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#1 Gregor Kobel(G)",
+          "#4 Nico Schlotterbeck(CD-L)",
+          "#3 Waldemar Anton(CD-R)",
+          "#24 Daniel Svensson(LB)",
+          "#22 Kouakou Gadou(RB)",
+          "#25 Joey Veerman(CM)",
+          "#8 Felix Nmecha(LM)",
+          "#7 Jobe Bellingham(RM)",
+          "#9 Serhou Guirassy(F)",
+          "#14 Maximilian Beier(LF)",
+          "#19 Konstantinos Karetsas(RF)"
+        ],
+        "bench": [
+          "#5 Ramy Bensebaini(SUB)",
+          "#17 Carney Chukwuemeka(SUB)",
+          "#41 Mathis Albert(SUB)",
+          "#20 Marcel Sabitzer(SUB)",
+          "#21 Fábio Silva(SUB)",
+          "#30 Patrick Drewes(SUB)",
+          "#39 Filippo Mané(SUB)",
+          "#18 Ethan Nwaneri(SUB)",
+          "#26 Julian Ryerson(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Mark Flekken(G)",
+          "#3 Miguel Gutiérrez(D)",
+          "#4 Jarell Quansah(D)",
+          "#2 Facundo Medina(D)",
+          "#12 Edmond Tapsoba(D)",
+          "#24 Aleix García(M)",
+          "#30 Ibrahim Maza(M)",
+          "#9 Afonso Moreira(M)",
+          "#6 Ezequiel Fernández(M)",
+          "#23 Nathan Tella(M)",
+          "#14 Patrik Schick(F)"
+        ],
+        "bench": [
+          "#20 Guela Doué(SUB)",
+          "#5 Loïc Badé(SUB)",
+          "#19 Moussa Diaby(SUB)",
+          "#10 Malik Tillman(SUB)",
+          "#28 Janis Blaswich(SUB)",
+          "#42 Montrell Culbreath(SUB)",
+          "#15 Tim Oermann(SUB)",
+          "#7 Jonas Hofmann(SUB)",
+          "#35 Christian Kofane(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -3685,7 +3745,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-11-30 02:30",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401876392": {
     "state": "post",
@@ -4426,7 +4486,7 @@
         "team_id": "179",
         "team_name": "Toulouse",
         "ht_score": 2,
-        "ft_score": 2
+        "ft_score": 3
       },
       "away": {
         "team_id": "169",
@@ -4480,19 +4540,19 @@
       },
       "away": {
         "confirmed": true,
-        "formation": "4-3-3",
+        "formation": "4-2-3-1",
         "starters": [
           "#60 Kilian Belazzoug(G)",
           "#24 Anthony Rouault(CD-L)",
           "#48 Abdelhamid Aït Boudlal(CD-R)",
           "#26 Quentin Merlin(LB)",
           "#18 Mahamadou Nagida(RB)",
-          "#21 Valentin Rongier(CM)",
+          "#17 Sebastian Szymanski(AM)",
           "#65 Henrick Do Marcolino(LM)",
-          "#17 Sebastian Szymanski(RM)",
+          "#21 Valentin Rongier(RM)",
           "#9 Esteban Lepaul(F)",
-          "#11 Mousa Al-Tamari(LF)",
-          "#22 Boulaye Dia(RF)"
+          "#11 Mousa Al-Tamari(AM-L)",
+          "#22 Boulaye Dia(AM-R)"
         ],
         "bench": [
           "#95 Przemyslaw Frankowski(SUB)",
@@ -4524,7 +4584,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-11-30 00:15",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401876389": {
     "state": "pre",
@@ -4572,7 +4632,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-11-30 03:45",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401877537": {
     "state": "post",
@@ -5837,7 +5897,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-01 01:30",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401882792": {
     "state": "pre",
@@ -5885,7 +5945,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-01 04:00",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   },
   "401875019": {
     "state": "pre",
@@ -5933,6 +5993,6 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-01 03:45",
-    "updated_at_cst": "2026-11-30 01:00:59"
+    "updated_at_cst": "2026-11-30 02:00:58"
   }
 }

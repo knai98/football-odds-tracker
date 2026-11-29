@@ -254,10 +254,33 @@ def _find_best_main_line(payload: Dict[str, Any], prefer_line: Optional[str] = N
     return best_line, best_pid
 
 
+def _find_balanced_ou_line(catalog: List[Dict[str, Any]], min_bookmakers: int = 5) -> Tuple[str, Optional[int]]:
+    """从大小球目录中挑选水位最均衡（|over - under| 最小，最接近均水）的真实主盘线。
+
+    OddsSafari 对 MarketTypeID=103 固定把 2.5 标为 MainMarket=1，导致强弱悬殊大球局（如皇马/拜仁）
+    默认只返回大 1.30 / 小 3.50 的失衡 2.5 盘。本函数通过最小化 |over - under| 自动锁定真实均衡主盘（如 3.5）。
+    """
+    eligible = []
+    for item in catalog:
+        bq = item.get("best_quotes") or {}
+        ov = bq.get("over") or bq.get("o")
+        un = bq.get("under") or bq.get("u")
+        if ov and un and item["num_bookmakers"] >= min_bookmakers:
+            imbalance = abs(ov - un)
+            eligible.append((imbalance, -item["num_bookmakers"], item["line"], item["param_id"]))
+
+    if not eligible:
+        return "", None
+    eligible.sort(key=lambda x: (x[0], x[1]))
+    _, _, best_line, best_pid = eligible[0]
+    return best_line, best_pid
+
+
 def _select_adjacent_alt_params(
     catalog: List[Dict[str, Any]],
     main_line: str,
     min_bookmakers: int = 3,
+    max_step: float = 0.55,
 ) -> List[Dict[str, Any]]:
     """挑选主盘口线紧邻上下各 1 档的副盘参数（要求开盘公司数 >= min_bookmakers）。"""
     main_num = parse_line_numeric(main_line)
@@ -272,7 +295,7 @@ def _select_adjacent_alt_params(
         and c["param_id"] is not None
         and c["num_bookmakers"] >= min_bookmakers
         and c["line_num"] < main_num
-        and abs(c["line_num"] - main_num) <= 0.55
+        and abs(c["line_num"] - main_num) <= max_step
     ]
     upper_candidates = [
         c
@@ -282,7 +305,7 @@ def _select_adjacent_alt_params(
         and c["param_id"] is not None
         and c["num_bookmakers"] >= min_bookmakers
         and c["line_num"] > main_num
-        and abs(c["line_num"] - main_num) <= 0.55
+        and abs(c["line_num"] - main_num) <= max_step
     ]
 
     selected: List[Dict[str, Any]] = []
@@ -452,22 +475,28 @@ def _enrich_adjacent_alt_lines(
     side_b_codes: Tuple[str, ...],
     side_a_key: str,
     side_b_key: str,
+    max_step: float = 0.55,
 ) -> None:
     """针对核心联赛补采紧邻主盘上下各 1 档副盘线的逐家公司报价，消除跨线断层。"""
     if parsed_mkt.get("status") != "ok" or not raw_payload:
         return
     catalog = _extract_grouping_catalog(raw_payload)
-    adj_items = _select_adjacent_alt_params(catalog, parsed_mkt["main_line"], min_bookmakers=3)
+    adj_items = _select_adjacent_alt_params(
+        catalog, parsed_mkt["main_line"], min_bookmakers=3, max_step=max_step
+    )
+    existing_alt = parsed_mkt.setdefault("alt_lines", {})
     for item in adj_items:
         pid = item["param_id"]
         line_name = item["line"]
+        if line_name in existing_alt:
+            continue
         alt_payload, alt_status = request_json(
             f"{ODDSSAFARI_API_BASE}/match?EventID={eid}&MarketTypeID={market_type_id}&ScopeID=103&ParamID={pid}&Lang=en"
         )
         if alt_status == 200 and alt_payload:
             alt_bks = _parse_two_way_bets(alt_payload, side_a_codes, side_b_codes, side_a_key, side_b_key)
             if alt_bks:
-                parsed_mkt.setdefault("alt_lines", {})[line_name] = alt_bks
+                existing_alt[line_name] = alt_bks
 
 
 def fetch_event_three_markets(event: Dict[str, Any], fetch_alt_lines: Optional[bool] = None) -> Dict[str, Any]:
@@ -502,7 +531,7 @@ def fetch_event_three_markets(event: Dict[str, Any], fetch_alt_lines: Optional[b
             eid, 110, m_ah, p110, ("1", "home"), ("2", "away"), "home", "away"
         )
 
-    # 3. 全场大小球 O/U
+    # 3. 全场大小球 O/U：自动识别水位最均衡的真实主盘（解决接口默认固定返回 2.5 球的失衡问题）
     p103, s103 = request_json(
         f"{ODDSSAFARI_API_BASE}/match?EventID={eid}&MarketTypeID=103&ScopeID=103&Lang=en"
     )
@@ -515,9 +544,28 @@ def fetch_event_three_markets(event: Dict[str, Any], fetch_alt_lines: Optional[b
         side_b_key="under",
         prefer_line="2.5",
     )
+    if m_ou.get("status") == "ok" and p103:
+        ou_catalog = _extract_grouping_catalog(p103)
+        bal_line, bal_pid = _find_balanced_ou_line(ou_catalog, min_bookmakers=5)
+        if bal_line and bal_pid is not None and bal_line != m_ou["main_line"]:
+            bal_payload, bal_status = request_json(
+                f"{ODDSSAFARI_API_BASE}/match?EventID={eid}&MarketTypeID=103&ScopeID=103&ParamID={bal_pid}&Lang=en"
+            )
+            if bal_status == 200 and bal_payload:
+                bal_bks = _parse_two_way_bets(
+                    bal_payload, ("over", "o"), ("under", "u"), "over", "under"
+                )
+                if bal_bks:
+                    # 保留原 2.5 球线在 alt_lines 中，并将真实均衡线提升为 main_line 与 bookmakers
+                    m_ou.setdefault("alt_lines", {})[m_ou["main_line"]] = m_ou["bookmakers"]
+                    m_ou["main_line"] = bal_line
+                    m_ou["count"] = len(bal_bks)
+                    m_ou["bookmakers"] = bal_bks
+                    m_ou["consensus"] = summarize_two_way_consensus(bal_bks, "over", "under")
+                    m_ou["alt_lines"][bal_line] = bal_bks
     if is_core:
         _enrich_adjacent_alt_lines(
-            eid, 103, m_ou, p103, ("over", "o"), ("under", "u"), "over", "under"
+            eid, 103, m_ou, p103, ("over", "o"), ("under", "u"), "over", "under", max_step=1.05
         )
 
     result = dict(event)

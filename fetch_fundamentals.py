@@ -39,13 +39,14 @@ from config import (
 
 CN_TZ = timezone(timedelta(hours=8))
 
-# 五大联赛 26/27 赛季公开 CSV 映射（含原生 HxG / AxG 与初盘/收盘赔率）
+# 欧洲主流联赛（五大联赛 + 荷甲）26/27 赛季公开 CSV 映射（含原生 HxG / AxG 与初盘/收盘赔率）
 FOOTBALL_DATA_2627_URLS: Dict[str, str] = {
     "英超": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
     "西甲": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
     "意甲": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
     "德甲": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
     "法甲": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "荷甲": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
 }
 
 # 跨源（OddsSafari / ESPN / Football-Data / Smarkets）常见队名异名归一词典
@@ -97,6 +98,33 @@ TEAM_SYNONYM_MAP: Dict[str, str] = {
     "wolfsburg": "vfl wolfsburg",
     "paris sg": "paris saint germain",
     "psg": "paris saint germain",
+    "psv": "psv eindhoven",
+    "az": "az alkmaar",
+    "twente": "fc twente",
+    "utrecht": "fc utrecht",
+    "sparta rotterdam": "sparta rotterdam",
+    "go ahead eagles": "go ahead eagles",
+    "nec": "nec nijmegen",
+    "nac": "nac breda",
+    "pec zwolle": "pec zwolle",
+    "zwolle": "pec zwolle",
+    "heracles": "heracles almelo",
+    "fortuna sittard": "fortuna sittard",
+    "groningen": "fc groningen",
+    "heerenveen": "sc heerenveen",
+    "ulsan": "ulsan hd",
+    "ulsan hyundai": "ulsan hd",
+    "jeonbuk": "jeonbuk hyundai motors",
+    "pohang": "pohang steelers",
+    "seoul": "fc seoul",
+    "gwangju": "gwangju fc",
+    "gangwon": "gangwon fc",
+    "daegu": "daegu fc",
+    "incheon": "incheon united",
+    "jeju": "jeju united",
+    "suwon fc": "suwon fc",
+    "daejeon": "daejeon hana citizen",
+    "gimcheon": "gimcheon sangmu",
     "st etienne": "saint etienne",
     "marseille": "olympique marseille",
     "lyon": "olympique lyonnais",

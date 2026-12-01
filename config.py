@@ -16,26 +16,34 @@ CORE_LEAGUE_NAMES: Set[str] = {
     "意甲",
     "德甲",
     "法甲",
+    "荷甲",
     "欧冠",
     "欧联杯",
+    "亚冠",
     "日职联",
+    "日职乙",
+    "韩国K联赛",
     "澳超",
 }
 
 # 1. OddsSafari 主流联赛列表（已实测核验的 LeagueID）
 # detail_tier: "core" 拉取相邻上下副盘逐家报价；"basic" 仅拉主盘并提取 grouping 副盘摘要
 ODDSSAFARI_LEAGUES: List[Dict[str, object]] = [
-    # 欧洲五大联赛（S 级核心精加工）
+    # 欧洲主流联赛（S 级核心精加工）
     {"league_id": 440, "name": "英超", "region": "欧洲五大联赛", "tier": "europe_top", "detail_tier": "core"},
     {"league_id": 12, "name": "西甲", "region": "欧洲五大联赛", "tier": "europe_top", "detail_tier": "core"},
     {"league_id": 11, "name": "意甲", "region": "欧洲五大联赛", "tier": "europe_top", "detail_tier": "core"},
     {"league_id": 60, "name": "德甲", "region": "欧洲五大联赛", "tier": "europe_top", "detail_tier": "core"},
     {"league_id": 24, "name": "法甲", "region": "欧洲五大联赛", "tier": "europe_top", "detail_tier": "core"},
-    # 欧洲洲际杯赛（S 级核心精加工）
+    {"league_id": 26, "name": "荷甲", "region": "欧洲主流联赛", "tier": "europe_top", "detail_tier": "core"},
+    # 洲际杯赛（S 级核心精加工）
     {"league_id": 56, "name": "欧冠", "region": "欧洲杯赛", "tier": "europe_top", "detail_tier": "core"},
     {"league_id": 649, "name": "欧联杯", "region": "欧洲杯赛", "tier": "europe_top", "detail_tier": "core"},
+    {"league_id": 384, "name": "亚冠", "region": "亚洲杯赛", "tier": "global", "detail_tier": "core"},
     # 亚太核心联赛（S 级核心精加工）
     {"league_id": 40, "name": "日职联", "region": "亚洲/美洲", "tier": "global", "detail_tier": "core"},
+    {"league_id": 85, "name": "日职乙", "region": "亚洲/美洲", "tier": "global", "detail_tier": "core"},
+    {"league_id": 142, "name": "韩国K联赛", "region": "亚洲/美洲", "tier": "global", "detail_tier": "core"},
     {"league_id": 1184, "name": "澳超", "region": "亚洲/美洲", "tier": "global", "detail_tier": "core"},
     # 美洲主流联赛（A 级基础监控）
     {"league_id": 96, "name": "巴甲", "region": "亚洲/美洲", "tier": "global", "detail_tier": "basic"},
@@ -49,8 +57,10 @@ LEAGUES: List[Dict[str, str]] = [
     {"slug": "ita.1", "name": "意甲", "region": "欧洲五大联赛", "detail_tier": "core"},
     {"slug": "ger.1", "name": "德甲", "region": "欧洲五大联赛", "detail_tier": "core"},
     {"slug": "fra.1", "name": "法甲", "region": "欧洲五大联赛", "detail_tier": "core"},
+    {"slug": "ned.1", "name": "荷甲", "region": "欧洲主流联赛", "detail_tier": "core"},
     {"slug": "uefa.champions", "name": "欧冠", "region": "欧洲杯赛", "detail_tier": "core"},
     {"slug": "uefa.europa", "name": "欧联杯", "region": "欧洲杯赛", "detail_tier": "core"},
+    {"slug": "afc.champions", "name": "亚冠", "region": "亚洲杯赛", "detail_tier": "core"},
     {"slug": "jpn.1", "name": "日职联", "region": "亚洲/美洲", "detail_tier": "core"},
     {"slug": "aus.1", "name": "澳超", "region": "亚洲/美洲", "detail_tier": "core"},
     {"slug": "chn.1", "name": "中超", "region": "亚洲/美洲", "detail_tier": "basic"},
@@ -66,11 +76,18 @@ SMARKETS_LEAGUE_MAP: Dict[str, Dict[str, str]] = {
     "italy-serie-a": {"name": "意甲", "region": "欧洲五大联赛", "detail_tier": "core"},
     "germany-bundesliga": {"name": "德甲", "region": "欧洲五大联赛", "detail_tier": "core"},
     "france-ligue-1": {"name": "法甲", "region": "欧洲五大联赛", "detail_tier": "core"},
+    "netherlands-eredivisie": {"name": "荷甲", "region": "欧洲主流联赛", "detail_tier": "core"},
     "champions-league": {"name": "欧冠", "region": "欧洲杯赛", "detail_tier": "core"},
     "uefa-champions-league": {"name": "欧冠", "region": "欧洲杯赛", "detail_tier": "core"},
     "europa-league": {"name": "欧联杯", "region": "欧洲杯赛", "detail_tier": "core"},
     "uefa-europa-league": {"name": "欧联杯", "region": "欧洲杯赛", "detail_tier": "core"},
+    "afc-champions-league-elite": {"name": "亚冠", "region": "亚洲杯赛", "detail_tier": "core"},
+    "afc-champions-league": {"name": "亚冠", "region": "亚洲杯赛", "detail_tier": "core"},
     "japan-j-league": {"name": "日职联", "region": "亚洲/美洲", "detail_tier": "core"},
+    "japan-j-league-2": {"name": "日职乙", "region": "亚洲/美洲", "detail_tier": "core"},
+    "japan-j2-league": {"name": "日职乙", "region": "亚洲/美洲", "detail_tier": "core"},
+    "korea-republic-k-league-1": {"name": "韩国K联赛", "region": "亚洲/美洲", "detail_tier": "core"},
+    "south-korea-k-league-1": {"name": "韩国K联赛", "region": "亚洲/美洲", "detail_tier": "core"},
     "australia-a-league": {"name": "澳超", "region": "亚洲/美洲", "detail_tier": "core"},
     "china-super-league": {"name": "中超", "region": "亚洲/美洲", "detail_tier": "basic"},
     "chinese-super-league": {"name": "中超", "region": "亚洲/美洲", "detail_tier": "basic"},

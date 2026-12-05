@@ -9722,16 +9722,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 60,
+        "player": "Bradley Barcola"
+      }
+    ],
     "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "away_red_cards": 1,
+    "earliest_red_minute": 60,
+    "is_early_red_tainted": true,
     "espn_event_id": "401879213",
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-05 20:30",
-    "updated_at_cst": "2026-12-05 21:01:23"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401882780": {
     "state": "in",
@@ -9740,14 +9746,14 @@
       "home": {
         "team_id": "87",
         "team_name": "Racing Santander",
-        "ht_score": 0,
-        "ft_score": 0
+        "ht_score": 1,
+        "ft_score": 1
       },
       "away": {
         "team_id": "90",
         "team_name": "Deportivo",
-        "ht_score": 0,
-        "ft_score": 0
+        "ht_score": 1,
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -9798,17 +9804,17 @@
       },
       "away": {
         "confirmed": true,
-        "formation": "5-3-2",
+        "formation": "4-4-2",
         "starters": [
           "#13 Leo Román(G)",
-          "#15 Miguel Loureiro(CD)",
-          "#20 José María Giménez(CD-L)",
-          "#2 Adrià Altimira(CD-R)",
+          "#15 Miguel Loureiro(CD-L)",
+          "#20 José María Giménez(CD-R)",
           "#12 Giacomo Quagliata(LB)",
-          "#11 David Mella(RB)",
-          "#6 Marc Casadó(CM)",
-          "#16 Lorenzo Amatucci(CM-L)",
-          "#21 Mario Soriano Carreno(CM-R)",
+          "#2 Adrià Altimira(RB)",
+          "#6 Marc Casadó(CM-L)",
+          "#16 Lorenzo Amatucci(CM-R)",
+          "#21 Mario Soriano Carreno(LM)",
+          "#11 David Mella(RM)",
           "#7 Pierre-Emerick Aubameyang(CF-L)",
           "#32 Bil Nsongo(CF-R)"
         ],
@@ -9839,7 +9845,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-05 21:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401874975": {
     "state": "pre",
@@ -9950,7 +9956,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-05 22:00",
-    "updated_at_cst": "2026-12-05 21:45:42"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401879216": {
     "state": "pre",
@@ -9983,10 +9989,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Djordje Petrovic(G)",
+          "#3 Adrien Truffert(D)",
+          "#15 Adam Smith(D)",
+          "#5 James Hill(D)",
+          "#14 António Silva(D)",
+          "#37 Rayan(M)",
+          "#16 Marcus Tavernier(M)",
+          "#19 Justin Kluivert(M)",
+          "#8 Alex Scott(M)",
+          "#12 Tyler Adams(M)",
+          "#9 Evanilson(F)"
+        ],
+        "bench": [
+          "#30 Álvaro Rodríguez(SUB)",
+          "#6 Julio Soler(SUB)",
+          "#20 Michele Di Gregorio(SUB)",
+          "#22 Junior Kroupi(SUB)",
+          "#4 Lewis Cook(SUB)",
+          "#10 Ryan Christie(SUB)",
+          "#21 Amine Adli(SUB)",
+          "#7 David Brooks(SUB)",
+          "#18 Bafodé Diakité(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "5-4-1",
+        "starters": [
+          "#19 Konstantinos Tzolakis(G)",
+          "#15 John Egan(D)",
+          "#18 Brooke Norton-Cuffy(D)",
+          "#3 Ryan Giles(D)",
+          "#6 Semi Ajayi(D)",
+          "#32 Nobel Mendy(D)",
+          "#7 Sorba Thomas(M)",
+          "#29 Lucas Gourna-Douath(M)",
+          "#27 Regan Slater(M)",
+          "#25 Matt Crooks(M)",
+          "#50 Mohamed-Ali Cho(F)"
+        ],
+        "bench": [
+          "#14 Jens Hjerto Dahl(SUB)",
+          "#28 Ilyas Ansah(SUB)",
+          "#10 Mohamed Belloumi(SUB)",
+          "#17 Paddy McNair(SUB)",
+          "#2 Lewie Coyle(SUB)",
+          "#1 Jack Butland(SUB)",
+          "#36 Christos Mouzakitis(SUB)",
+          "#22 Lucas Herrington(SUB)",
+          "#4 Charlie Hughes(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -9998,7 +10058,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-05 23:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401879215": {
     "state": "pre",
@@ -10031,10 +10091,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Zion Suzuki(G)",
+          "#14 Pau Torres(CD-L)",
+          "#3 Victor Lindelöf(CD-R)",
+          "#22 Ian Maatsen(LB)",
+          "#2 Matty Cash(RB)",
+          "#10 Emiliano Buendía(AM)",
+          "#35 João Gomes(LM)",
+          "#4 Taylor Harwood-Bellis(RM)",
+          "#11 Nicolas Jackson(F)",
+          "#44 Johan Manzambi(AM-L)",
+          "#7 John McGinn(AM-R)"
+        ],
+        "bench": [
+          "#40 Marco Bizot(SUB)",
+          "#48 Modou Cissé(SUB)",
+          "#29 Aaron Wan-Bissaka(SUB)",
+          "#27 Leon Goretzka(SUB)",
+          "#47 Alysson(SUB)",
+          "#8 Boubacar Kamara(SUB)",
+          "#6 Ross Barkley(SUB)",
+          "#39 Brian Madjo(SUB)",
+          "#19 Ibrahim Mbaye(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#1 Dean Henderson(G)",
+          "#5 Axel Disasi(CD)",
+          "#6 Jaydee Canvot(CD-L)",
+          "#26 Chris Richards(CD-R)",
+          "#18 Daichi Kamada(CM-L)",
+          "#20 Adam Wharton(CM-R)",
+          "#33 Ben Chilwell(LM)",
+          "#30 Óscar Mingueza(RM)",
+          "#14 Jean-Philippe Mateta(F)",
+          "#10 Yéremy Pino(CF-L)",
+          "#24 Darío Osorio(CF-R)"
+        ],
+        "bench": [
+          "#19 Will Hughes(SUB)",
+          "#25 Anan Khalaili(SUB)",
+          "#8 Jefferson Lerma(SUB)",
+          "#12 Zavier Gozo(SUB)",
+          "#23 Quinten Timber(SUB)",
+          "#11 Dwight McNeil(SUB)",
+          "#22 Jørgen Strand Larsen(SUB)",
+          "#9 Eddie Nketiah(SUB)",
+          "#44 Walter Benítez(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -10046,7 +10160,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-05 23:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401879211": {
     "state": "pre",
@@ -10079,10 +10193,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#1 James Trafford(G)",
+          "#24 James Justin(D)",
+          "#30 Nico Elvedi(D)",
+          "#5 Tarik Muharemovic(D)",
+          "#3 Gabriel Gudmundsson(M)",
+          "#4 Ethan Ampadu(M)",
+          "#19 Noah Okafor(M)",
+          "#8 Sean Longstaff(M)",
+          "#2 Jayden Bogle(M)",
+          "#22 Ao Tanaka(M)",
+          "#9 Dominic Calvert-Lewin(F)"
+        ],
+        "bench": [
+          "#10 Harry Wilson(SUB)",
+          "#18 Anton Stach(SUB)",
+          "#44 Ilia Gruev(SUB)",
+          "#16 Michael Zetterer(SUB)",
+          "#15 Jaka Bijol(SUB)",
+          "#6 Joe Rodon(SUB)",
+          "#26 Melvin Bard(SUB)",
+          "#11 Brenden Aaronson(SUB)",
+          "#14 Lukas Nmecha(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#28 Christian Walton(G)",
+          "#26 Dara O'Shea(D)",
+          "#6 Issa Diop(D)",
+          "#24 Jacob Greaves(D)",
+          "#12 Florentino(M)",
+          "#7 Fatawu Issahaku(M)",
+          "#10 Julio Enciso(M)",
+          "#23 Sasa Lukic(M)",
+          "#3 Leif Davis(M)",
+          "#42 Abdoul Ouattara(M)",
+          "#19 Emersonn(F)"
+        ],
+        "bench": [
+          "#4 Cedric Kipre(SUB)",
+          "#37 Kjell Scherpen(SUB)",
+          "#38 Daizen Maeda(SUB)",
+          "#29 Chuba Akpom(SUB)",
+          "#47 Jack Clarke(SUB)",
+          "#32 Marcelino Núñez(SUB)",
+          "#11 Jaden Philogene(SUB)",
+          "#9 Zian Flemming(SUB)",
+          "#5 Azor Matusiwa(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -10094,7 +10262,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-05 23:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401879210": {
     "state": "pre",
@@ -10127,10 +10295,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Senne Lammens(G)",
+          "#23 Luke Shaw(D)",
+          "#5 Harry Maguire(D)",
+          "#2 Diogo Dalot(D)",
+          "#15 Leny Yoro(D)",
+          "#17 Andrey Santos(M)",
+          "#8 Bruno Fernandes(M)",
+          "#19 Bryan Mbeumo(M)",
+          "#7 Mason Mount(M)",
+          "#18 Youri Tielemans(M)",
+          "#10 Matheus Cunha(F)"
+        ],
+        "bench": [
+          "#31 Shea Lacey(SUB)",
+          "#26 Ayden Heaven(SUB)",
+          "#39 Tyler Fletcher(SUB)",
+          "#12 Karl Darlow(SUB)",
+          "#4 Matthijs de Ligt(SUB)",
+          "#16 Amad Diallo(SUB)",
+          "#11 Joshua Zirkzee(SUB)",
+          "#3 Noussair Mazraoui(SUB)",
+          "#13 Patrick Dorgu(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#19 Carl Rushworth(G)",
+          "#4 Bobby Thomas(D)",
+          "#2 Ethan Pinnock(D)",
+          "#12 Stephen Mfuni(D)",
+          "#27 Milan van Ewijk(D)",
+          "#7 Tatsuhiro Sakamoto(M)",
+          "#6 Matt Grimes(M)",
+          "#5 Jack Rudoni(M)",
+          "#29 Victor Torp(M)",
+          "#34 Yann Gboho(M)",
+          "#23 Brandon Thomas-Asante(F)"
+        ],
+        "bench": [
+          "#16 Frank Onyeka(SUB)",
+          "#17 Loum Tchaouna(SUB)",
+          "#25 Daniel Bentley(SUB)",
+          "#49 Sidiki Cherif(SUB)",
+          "#3 Jay Da Silva(SUB)",
+          "#22 Joel Latibeaudiere(SUB)",
+          "#38 Gustavo Hamer(SUB)",
+          "#9 Ellis Simms(SUB)",
+          "#10 Ephron Mason-Clark(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -10142,7 +10364,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-05 23:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401884712": {
     "state": "pre",
@@ -10244,7 +10466,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-05 22:30",
-    "updated_at_cst": "2026-12-05 21:45:42"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401884716": {
     "state": "pre",
@@ -10346,7 +10568,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-05 22:30",
-    "updated_at_cst": "2026-12-05 21:45:42"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401884713": {
     "state": "pre",
@@ -10448,7 +10670,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-05 22:30",
-    "updated_at_cst": "2026-12-05 21:45:42"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401884717": {
     "state": "pre",
@@ -10550,7 +10772,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-05 22:30",
-    "updated_at_cst": "2026-12-05 21:45:42"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401884715": {
     "state": "pre",
@@ -10652,7 +10874,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-05 22:30",
-    "updated_at_cst": "2026-12-05 21:45:42"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401882779": {
     "state": "pre",
@@ -10700,7 +10922,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-05 23:15",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401875521": {
     "state": "pre",
@@ -10748,7 +10970,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-05 23:30",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401875023": {
     "state": "pre",
@@ -10796,7 +11018,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-06 01:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401876384": {
     "state": "pre",
@@ -10844,7 +11066,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-06 00:15",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401878747": {
     "state": "pre",
@@ -10892,7 +11114,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-06 01:30",
-    "updated_at_cst": "2026-12-05 21:01:23"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401882777": {
     "state": "pre",
@@ -10940,7 +11162,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-06 01:30",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401884714": {
     "state": "pre",
@@ -10988,7 +11210,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-06 01:30",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401875523": {
     "state": "pre",
@@ -11036,7 +11258,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-06 01:45",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401875527": {
     "state": "pre",
@@ -11084,7 +11306,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-06 03:00",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401879214": {
     "state": "pre",
@@ -11132,7 +11354,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-06 04:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401882783": {
     "state": "pre",
@@ -11180,7 +11402,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-06 04:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401874788": {
     "state": "pre",
@@ -11228,7 +11450,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-06 03:45",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401876382": {
     "state": "pre",
@@ -11276,7 +11498,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-06 03:45",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401876385": {
     "state": "pre",
@@ -11324,7 +11546,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-06 03:45",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401876381": {
     "state": "pre",
@@ -11372,7 +11594,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-06 03:45",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401876379": {
     "state": "pre",
@@ -11420,7 +11642,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-06 03:45",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401875526": {
     "state": "pre",
@@ -11468,7 +11690,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-06 04:00",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401892131": {
     "state": "pre",
@@ -11516,7 +11738,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-06 10:00",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401877510": {
     "state": "pre",
@@ -11564,7 +11786,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-06 13:00",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401877511": {
     "state": "pre",
@@ -11612,7 +11834,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-06 14:00",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401892129": {
     "state": "pre",
@@ -11660,7 +11882,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-06 14:00",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401877521": {
     "state": "pre",
@@ -11708,7 +11930,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-06 15:00",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401877512": {
     "state": "pre",
@@ -11756,7 +11978,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-06 15:00",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401875017": {
     "state": "pre",
@@ -11804,7 +12026,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-06 19:30",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401875524": {
     "state": "pre",
@@ -11852,7 +12074,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-06 19:15",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401882781": {
     "state": "pre",
@@ -11900,7 +12122,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-06 21:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401879212": {
     "state": "pre",
@@ -11948,7 +12170,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-06 22:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401878748": {
     "state": "pre",
@@ -11996,7 +12218,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-06 22:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401875029": {
     "state": "pre",
@@ -12044,7 +12266,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-06 22:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401876377": {
     "state": "pre",
@@ -12092,7 +12314,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-06 22:00",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401875528": {
     "state": "pre",
@@ -12140,7 +12362,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-06 21:30",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401875525": {
     "state": "pre",
@@ -12188,7 +12410,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-06 21:30",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401884711": {
     "state": "pre",
@@ -12236,7 +12458,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-06 22:30",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401882785": {
     "state": "pre",
@@ -12284,7 +12506,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-06 23:15",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401875529": {
     "state": "pre",
@@ -12332,7 +12554,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-06 23:45",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401879209": {
     "state": "pre",
@@ -12380,7 +12602,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-07 00:30",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401875006": {
     "state": "pre",
@@ -12428,7 +12650,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-07 01:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401884710": {
     "state": "pre",
@@ -12476,7 +12698,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-07 00:30",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401876380": {
     "state": "pre",
@@ -12524,7 +12746,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-07 00:15",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   },
   "401882782": {
     "state": "pre",
@@ -12572,7 +12794,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-07 01:30",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401882784": {
     "state": "pre",
@@ -12620,7 +12842,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-07 04:00",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401874995": {
     "state": "pre",
@@ -12668,7 +12890,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-07 03:45",
-    "updated_at_cst": "2026-12-05 21:01:24"
+    "updated_at_cst": "2026-12-05 22:01:21"
   },
   "401876383": {
     "state": "pre",
@@ -12716,6 +12938,6 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-07 03:45",
-    "updated_at_cst": "2026-12-05 21:01:25"
+    "updated_at_cst": "2026-12-05 22:01:22"
   }
 }

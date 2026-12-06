@@ -174,26 +174,33 @@ def render_zero_truncation_pack(
         "临场全公司报价表、Smarkets 逐窗口 19 项波胆与买一挂单深度、双方进球（BTTS）、免注册基本面/xG 双标尺及 SQLite 11v11 历史同形态胜率。**不含任何主观预测结论。**"
     )
     lines.append("")
-    lines.append("## 一、目标场次与双标尺总览")
+    lines.append("> **阅读与量化校准必读（V3.1 大样本实证边界）**：")
+    lines.append("> 1. **Smarkets `(£xxx)` 词义**：括号内金额是做市商在 Back 最优档挂出可承接的流动性池深（Available to Back），用于过滤散户薄单假异动，**绝非已有主力买入 `£xxx`**；研判交易所倾向须看 `BTTS` 去水概率、累计成交额与波胆赔率连续降幅。")
+    lines.append("> 2. **攻防泊松模型边界**：`Dixon-Coles` 仅基于本赛季已赛轮次静态 `xG` 推导，不含球队跨赛季硬实力底盘与当场伤停（402场回测显示分歧时信泊松 ROI 仅 `80.9%`，信市场盘口 ROI 达 `98.7%~117.9%`）。**严禁凭泊松分歧逆买强队**，仅在大球概率 `≥62%` 且亚盘同步降水时作大球顺势参考。")
     lines.append("")
-    lines.append("| # | 开球（北京时间） | 联赛 | 对阵 | 去水共识(1/X/2) | 攻防模型(1/X/2) | 亚盘主线 | 首发/信号 |")
+    lines.append("## 一、目标场次与去水共识总览")
+    lines.append("")
+    lines.append("| # | 开球（北京时间） | 联赛 | 对阵 | 去水共识(1/X/2) | 相对基线位移(1/X/2) | 亚盘主线 | 首发/微观雷达 |")
     lines.append("| :---: | --- | --- | --- | :---: | :---: | :---: | --- |")
     for idx, a in enumerate(enriched_list, 1):
         m = a["match"]
         c = a["latest_consensus"]
-        mp = a["model_projection"]
+        oc = a["open_consensus"]
         c_str = f"{c['fair_1']*100:.1f}%/{c['fair_x']*100:.1f}%/{c['fair_2']*100:.1f}%" if c else "—"
-        m_str = f"{mp['model_1']*100:.1f}%/{mp['model_x']*100:.1f}%/{mp['model_2']*100:.1f}%" if mp else "—"
+        if c and oc and len(all_snapshots) >= 2:
+            sh_str = f"{(c['fair_1']-oc['fair_1'])*100:+.1f}%/{(c['fair_x']-oc['fair_x'])*100:+.1f}%/{(c['fair_2']-oc['fair_2'])*100:+.1f}%"
+        else:
+            sh_str = "单窗基线"
         tags = []
         if a["lineup_confirmed"]:
             tags.append("✅正式首发")
-        if a["divergence"].get("has_alert"):
-            tags.append(f"⚡分歧{a['divergence']['max_abs_diff']*100:.1f}%")
-        if a["line_changes"]:
-            tags.append("🔥跨线")
+        if a["steam_radar"].get("has_alert"):
+            tags.append("🔥强势变盘")
+        if a["sharp_radar"].get("has_alert"):
+            tags.append(f"🎯领防+{a['sharp_radar']['max_lead']*100:.1f}%")
         lines.append(
             f"| {idx} | {m['kickoff_cst']} | {m['league_name']} | {m['home_team']} vs {m['away_team']} | "
-            f"{c_str} | {m_str} | {m['markets']['ah']['main_line'] or '—'} | {' '.join(tags) or '—'} |"
+            f"{c_str} | {sh_str} | {m['markets']['ah']['main_line'] or '—'} | {' '.join(tags) or '—'} |"
         )
 
     lines.append("")
@@ -209,7 +216,6 @@ def render_zero_truncation_pack(
         mah = m["markets"]["ah"]
         mou = m["markets"]["ou"]
         cons = a["latest_consensus"]
-        mp = a["model_projection"]
         venue = (a.get("espn_context") or {}).get("venue") or "待核"
 
         lines.append(f"### 场次 {idx}：{m['league_name']} · {m['home_team']} vs {m['away_team']}")
@@ -218,7 +224,7 @@ def render_zero_truncation_pack(
             f"- **开球与场地**：`{m['kickoff_cst']} (CST)` ｜ `{venue}` ｜ OddsSafari EventID: `{eid}`"
         )
 
-        # 基本面与双标尺摘要
+        # 纯客观基本面与市场微观雷达摘要
         hs, as_ = a.get("home_standing"), a.get("away_standing")
         if hs and as_:
             lines.append(
@@ -230,28 +236,22 @@ def render_zero_truncation_pack(
                 f"- **近期状态与体能间隔**：近5场 主 `{a.get('form_home') or '—'}` / 客 `{a.get('form_away') or '—'}` ｜ "
                 f"距上场正式比赛休息：主 `{a.get('rest_home', '—')}天` vs 客 `{a.get('rest_away', '—')}天`"
             )
-        xg_est = a.get("xg_estimate")
-        if xg_est and xg_est.get("home_xg_profile") and xg_est.get("away_xg_profile"):
-            hp, ap = xg_est["home_xg_profile"], xg_est["away_xg_profile"]
+        hp, ap = a.get("home_xg_profile"), a.get("away_xg_profile")
+        if hp and ap:
             lines.append(
-                f"- **原生 xG 画像**：主队主场场均 `xG {hp['home_xg_per_game']} / xGA {hp['home_xga_per_game']}`（赛季进球减xG运气差 `{hp['attack_luck_diff']:+.2f}`）"
+                f"- **原生 xG 事实**：主队主场场均 `xG {hp['home_xg_per_game']} / xGA {hp['home_xga_per_game']}`（赛季进球减xG运气差 `{hp['attack_luck_diff']:+.2f}`）"
                 f" ｜ 客队客场场均 `xG {ap['away_xg_per_game']} / xGA {ap['away_xga_per_game']}`（赛季进球减xG运气差 `{ap['attack_luck_diff']:+.2f}`）"
             )
         if cons:
             low1 = cons.get("lowest_1") or {}
-            model_part = (
-                f" ｜ Dixon-Coles 攻防模型基准（λ={mp['lambda_home']}:{mp['lambda_away']}）："
-                f"**{mp['model_1']*100:.1f}% / {mp['model_x']*100:.1f}% / {mp['model_2']*100:.1f}%**（大2.5球 {mp['model_over_25']*100:.1f}%, BTTS是 {mp['model_btts_yes']*100:.1f}%）"
-                if mp
-                else ""
-            )
             lines.append(
-                f"- **双标尺概率对照**：市场去水真实共识 **{cons['fair_1']*100:.1f}% / {cons['fair_x']*100:.1f}% / {cons['fair_2']*100:.1f}%**"
-                f"（平均抽水 {(cons.get('avg_margin') or 0)*100:.1f}%，主胜最低防赔：{low1.get('bookmaker', '—')} `{format_odds_num(low1.get('odds'))}`）{model_part}"
+                f"- **去水真实共识**：主 **{cons['fair_1']*100:.1f}%** / 平 **{cons['fair_x']*100:.1f}%** / 客 **{cons['fair_2']*100:.1f}%**"
+                f"（平均抽水 {(cons.get('avg_margin') or 0)*100:.1f}%，主胜最低防赔：{low1.get('bookmaker', '—')} `{format_odds_num(low1.get('odds'))}`）"
             )
-        if a["divergence"].get("has_alert"):
-            for note in a["divergence"]["notes"]:
-                lines.append(f"  - ⚡ **分歧提示**：{note}")
+        if a["steam_radar"].get("has_alert"):
+            lines.append(f"  - 🔥 **去水变盘雷达**：{'；'.join(a['steam_radar']['notes'])}")
+        if a["sharp_radar"].get("has_alert"):
+            lines.append(f"  - 🎯 **机构极值领防**：{'；'.join(a['sharp_radar']['notes'])}")
         hp_stat = a.get("historical_pattern")
         if hp_stat:
             lines.append(

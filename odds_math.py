@@ -312,3 +312,113 @@ def evaluate_dual_scale_divergence(
         "diffs": diffs,
         "notes": notes,
     }
+
+
+def evaluate_steam_move_radar(
+    open_consensus: Dict[str, Any],
+    latest_consensus: Dict[str, Any],
+    line_changes: Optional[List[Dict[str, Any]]] = None,
+    moves_1x2: Optional[Dict[str, Any]] = None,
+    shift_threshold: float = 0.03,
+) -> Dict[str, Any]:
+    """初盘/基线 -> 最新/临场去水真实概率变盘雷达（Steam Move）。
+
+    完全基于市场自身去水概率的跨窗口演化与亚盘跨线动作，剔除抽水干扰，
+    替代失真率高的静态泊松模型分歧报警。
+    """
+    if not open_consensus or not latest_consensus:
+        return {"has_alert": False, "max_shift": 0.0, "shift_side": "", "shifts": {}, "notes": []}
+
+    s1 = round(latest_consensus["fair_1"] - open_consensus["fair_1"], 4)
+    sx = round(latest_consensus["fair_x"] - open_consensus["fair_x"], 4)
+    s2 = round(latest_consensus["fair_2"] - open_consensus["fair_2"], 4)
+    shifts = {"主胜": s1, "平局": sx, "客胜": s2}
+
+    top_side, top_shift = max(shifts.items(), key=lambda kv: kv[1])
+    max_abs_shift = max(abs(s1), abs(sx), abs(s2))
+
+    # 统计最多同向降赔的机构数（降赔代表该方向概率被市场主动拉升）
+    max_down_bks = 0
+    if moves_1x2:
+        max_down_bks = max(len((moves_1x2.get(k) or {}).get("down") or []) for k in ("1", "X", "2"))
+
+    has_ah_cross = any(lc.get("market") == "ah" for lc in (line_changes or []))
+    has_alert = (top_shift >= shift_threshold) or has_ah_cross or (max_down_bks >= 6)
+
+    notes: List[str] = []
+    if top_shift >= shift_threshold:
+        side_key = "fair_1" if top_side == "主胜" else ("fair_x" if top_side == "平局" else "fair_2")
+        notes.append(
+            f"{top_side}去水真实概率由 {open_consensus[side_key]*100:.1f}% → "
+            f"{latest_consensus[side_key]*100:.1f}%（{top_shift*100:+.1f}%）"
+        )
+    if has_ah_cross:
+        for lc in line_changes or []:
+            if lc.get("market") == "ah":
+                notes.append(f"亚盘主线跨线 {lc['from_line']} → {lc['to_line']}")
+    if max_down_bks >= 6 and not notes:
+        notes.append(f"多达 {max_down_bks} 家机构同向显著降赔")
+
+    return {
+        "has_alert": has_alert,
+        "top_side": top_side,
+        "top_shift": top_shift,
+        "max_abs_shift": round(max_abs_shift, 4),
+        "shifts": shifts,
+        "has_ah_cross": has_ah_cross,
+        "max_down_bks": max_down_bks,
+        "notes": notes,
+    }
+
+
+def evaluate_sharp_defense_radar(
+    bookmakers_1x2: Dict[str, Dict[str, float]],
+    consensus: Dict[str, Any],
+    lead_threshold: float = 0.022,
+) -> Dict[str, Any]:
+    """机构极值领防雷达：识别单家机构在去水后显著压低某方向赔率（高出全市场均值 >= 2.2%）的防范信号。"""
+    if not bookmakers_1x2 or not consensus or consensus.get("count", 0) < 4:
+        return {"has_alert": False, "max_lead": 0.0, "leaders": [], "notes": []}
+
+    fair_means = {
+        "1": consensus["fair_1"],
+        "X": consensus["fair_x"],
+        "2": consensus["fair_2"],
+    }
+    side_cn = {"1": "主胜", "X": "平局", "2": "客胜"}
+    best_per_side: Dict[str, Dict[str, Any]] = {}
+
+    for bk_name, quotes in sorted(bookmakers_1x2.items()):
+        o1, ox, o2 = quotes.get("1"), quotes.get("X"), quotes.get("2")
+        if not (o1 and ox and o2) or min(o1, ox, o2) <= 1.0:
+            continue
+        fair = remove_margin_power((o1, ox, o2))
+        if not fair:
+            continue
+        for idx, code in enumerate(("1", "X", "2")):
+            lead = round(fair[idx] - fair_means[code], 4)
+            if code not in best_per_side or lead > best_per_side[code]["lead"]:
+                best_per_side[code] = {
+                    "side": side_cn[code],
+                    "code": code,
+                    "bookmaker": bk_name,
+                    "odds": quotes[code],
+                    "bk_fair_prob": round(fair[idx], 4),
+                    "mkt_fair_prob": round(fair_means[code], 4),
+                    "lead": lead,
+                }
+
+    leaders = [v for v in best_per_side.values() if v["lead"] >= lead_threshold]
+    leaders.sort(key=lambda x: x["lead"], reverse=True)
+    max_lead = leaders[0]["lead"] if leaders else 0.0
+
+    notes = [
+        f"{item['bookmaker']} 领防{item['side']}（赔率 {item['odds']}，去水概率 {item['bk_fair_prob']*100:.1f}%，高于市场均值 +{item['lead']*100:.1f}%）"
+        for item in leaders[:2]
+    ]
+    return {
+        "has_alert": bool(leaders),
+        "max_lead": round(max_lead, 4),
+        "leaders": leaders[:2],
+        "notes": notes,
+    }

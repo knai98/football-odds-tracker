@@ -1,10 +1,10 @@
-"""零后端静态交互式实时看盘与双标尺研判看板生成器（输出 docs/index.html）。
+"""零后端静态交互式实时看盘与市场微观异动研判台生成器（输出 docs/index.html）。
 
 特点：
 1. 单文件零外部 CDN 依赖（纯内联现代 CSS + 原生 SVG 多窗口走势曲线 + 交互式过滤 JS），本地双击或部署 GitHub Pages 秒开；
-2. 支持按联赛、⚡双标尺分歧（>=8%）、🔥集中变盘/跨线、✅已出正式 11 人首发及球队名实时筛选；
-3. 每场比赛内聚呈现：去水市场共识 vs 攻防 xG 泊松双标尺进度条、历史同形态 11v11 真实打出率（剔除红牌干扰）、
-   15 家博彩公司临场全表、Smarkets 波胆双边价差与挂单本金厚度、BTTS 概率及正式首发大名单。
+2. 全面聚焦高实战含金量的市场微观信号：🔥初盘→临场去水变盘雷达、🎯机构极值领防雷达、✅已出正式 11 人首发；
+3. 每场比赛内聚呈现：去水市场共识演化、15 家博彩公司临场全表、Smarkets 波胆双边价差与挂单本金厚度、BTTS 概率、
+   纯客观基本面（排名、休息天数、原生 xG/运气差）及 SQLite 11v11 历史同形态真实打出率。
 """
 
 from __future__ import annotations
@@ -20,12 +20,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>足球盘口与双标尺全维研判台</title>
+  <title>足球实时盘口与微观异动研判台</title>
   <style>
     :root {
       --bg: #0b1120;
       --panel: #111827;
-      --panel-hover: #172033;
       --border: #1f2937;
       --text: #f3f4f6;
       --muted: #9ca3af;
@@ -92,8 +91,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     .badge {
       font-size: 0.74rem; padding: 2px 8px; border-radius: 999px; font-weight: 600;
     }
-    .b-div { background: rgba(245, 158, 11, 0.18); color: var(--amber); border: 1px solid rgba(245, 158, 11, 0.4); }
-    .b-move { background: rgba(244, 63, 94, 0.16); color: var(--rose); border: 1px solid rgba(244, 63, 94, 0.35); }
+    .b-steam { background: rgba(244, 63, 94, 0.16); color: var(--rose); border: 1px solid rgba(244, 63, 94, 0.35); }
+    .b-sharp { background: rgba(245, 158, 11, 0.18); color: var(--amber); border: 1px solid rgba(245, 158, 11, 0.4); }
     .b-lineup { background: rgba(16, 185, 129, 0.16); color: var(--emerald); border: 1px solid rgba(16, 185, 129, 0.35); }
     .b-thin { background: rgba(156, 163, 175, 0.14); color: var(--muted); }
     .meta-row {
@@ -108,6 +107,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     .bar-1 { background: #38bdf8; }
     .bar-x { background: #64748b; }
     .bar-2 { background: #f43f5e; }
+    .shift-row { display: flex; gap: 10px; font-size: 0.78rem; color: var(--muted); }
+    .shift-up { color: var(--emerald); font-weight: 600; }
+    .shift-dn { color: var(--rose); font-weight: 600; }
     .odds-pills { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.83rem; }
     .opill {
       background: #0f172a; border: 1px solid #1e293b; border-radius: 6px; padding: 5px 9px;
@@ -116,9 +118,13 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       font-size: 0.8rem; color: #cbd5e1; background: rgba(56, 189, 248, 0.07);
       border-left: 3px solid var(--accent); padding: 6px 10px; border-radius: 4px; margin-top: 8px;
     }
-    .alert-box {
+    .steam-box {
+      font-size: 0.8rem; color: #fecdd3; background: rgba(244, 63, 94, 0.1);
+      border-left: 3px solid var(--rose); padding: 6px 10px; border-radius: 4px; margin-top: 8px;
+    }
+    .sharp-box {
       font-size: 0.8rem; color: #fde68a; background: rgba(245, 158, 11, 0.1);
-      border-left: 3px solid var(--amber); padding: 6px 10px; border-radius: 4px; margin-top: 8px;
+      border-left: 3px solid var(--amber); padding: 6px 10px; border-radius: 4px; margin-top: 6px;
     }
     details { margin-top: 10px; }
     summary {
@@ -139,10 +145,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   <div class="container">
     <header>
       <div>
-        <h1>足球实时盘口与双标尺全维研判台</h1>
+        <h1>足球实时盘口与微观异动研判台</h1>
         <div class="sub" id="meta-subtitle">加载中...</div>
       </div>
-      <div class="sub">客观去水共识 · 攻防 xG 泊松标尺 · 交易所挂单深度 · 11v11 历史回测（不含主观推荐）</div>
+      <div class="sub">去水共识演化 · 机构极值领防 · 交易所挂单深度 · 原生xG事实 · 11v11 历史回测（不含主观推荐）</div>
     </header>
 
     <div class="kpi-grid" id="kpi-grid"></div>
@@ -151,8 +157,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       <select id="league-filter"><option value="ALL">全部联赛</option></select>
       <input type="search" id="team-search" placeholder="搜索主客队名..." />
       <span class="chip" data-filter="core">仅核心精加工联赛</span>
-      <span class="chip" data-filter="div">⚡ 双标尺显著分歧 (≥8%)</span>
-      <span class="chip" data-filter="move">🔥 集中变盘 / 跨线</span>
+      <span class="chip" data-filter="steam">🔥 强势去水变盘 (≥3% / 跨线)</span>
+      <span class="chip" data-filter="sharp">🎯 机构极值领防 (≥2.2%)</span>
       <span class="chip" data-filter="lineup">✅ 已出正式首发</span>
     </div>
 
@@ -167,21 +173,27 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     function pct(v) { return v != null ? (v * 100).toFixed(1) + '%' : '—'; }
     function num(v) { return v != null && v !== '' ? Number(v).toFixed(2) : '—'; }
+    function fmtShift(v) {
+      if (v == null) return '—';
+      const p = (v * 100).toFixed(1);
+      const cls = v >= 0.015 ? 'shift-up' : (v <= -0.015 ? 'shift-dn' : '');
+      return `<span class="${cls}">${v > 0 ? '+' : ''}${p}%</span>`;
+    }
 
     function initHeaderAndKpis() {
       const chain = (DATA.window_chain || []).join(' → ');
       document.getElementById('meta-subtitle').textContent =
         `最新生成（北京时间）：${DATA.generated_at_cst || '—'} ｜ 监测窗口链：${chain || '单窗'} ｜ 最新窗：${DATA.latest_window || '—'}`;
 
-      const divCnt = matches.filter(m => m.divergence && m.divergence.has_alert).length;
-      const moveCnt = matches.filter(m => m.concentrated_move).length;
+      const steamCnt = matches.filter(m => m.steam_radar && m.steam_radar.has_alert).length;
+      const sharpCnt = matches.filter(m => m.sharp_radar && m.sharp_radar.has_alert).length;
       const luCnt = matches.filter(m => m.lineup_confirmed).length;
       const dbClean = (DATA.db_stats && DATA.db_stats.clean_finished) || 0;
 
       const kpis = [
         { label: '待开赛监控场次', val: matches.length },
-        { label: '⚡ 模型与市场显著分歧', val: divCnt },
-        { label: '🔥 集中变盘 / 主线跨线', val: moveCnt },
+        { label: '🔥 强势去水变盘 / 跨线', val: steamCnt },
+        { label: '🎯 机构极值领防预警', val: sharpCnt },
         { label: '✅ 已确认 11 人正式首发', val: luCnt },
         { label: 'SQLite 11v11 净完场样本', val: dbClean },
       ];
@@ -227,14 +239,21 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     function renderCard(m) {
       const c = m.consensus || {};
-      const mp = m.model_projection || {};
+      const oc = m.open_consensus || {};
+      const st = m.steam_radar || {};
+      const sh = m.sharp_radar || {};
       const hs = m.home_standing, as = m.away_standing;
+      const hp = m.home_xg_profile, ap = m.away_xg_profile;
+
       const badges = [];
       if (m.lineup_confirmed) badges.push('<span class="badge b-lineup">✅ 正式首发已出</span>');
-      if (m.divergence && m.divergence.has_alert) {
-        badges.push(`<span class="badge b-div">⚡ 分歧 ${(m.divergence.max_abs_diff * 100).toFixed(1)}%</span>`);
+      if (st.has_alert) {
+        const tag = st.top_shift >= 0.03 ? `🔥 ${st.top_side} +${(st.top_shift*100).toFixed(1)}%` : '🔥 强势变盘/跨线';
+        badges.push(`<span class="badge b-steam">${tag}</span>`);
       }
-      if (m.concentrated_move) badges.push('<span class="badge b-move">🔥 显著变盘</span>');
+      if (sh.has_alert) {
+        badges.push(`<span class="badge b-sharp">🎯 机构领防 +${(sh.max_lead*100).toFixed(1)}%</span>`);
+      }
       if (m.liquidity_tier === 'thin') badges.push('<span class="badge b-thin">波胆薄单预警</span>');
 
       const rankInfo = (hs && as)
@@ -243,10 +262,18 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       const restInfo = (m.rest_home != null && m.rest_away != null)
         ? `休息间隔：主 ${m.rest_home}天 vs 客 ${m.rest_away}天`
         : '';
-      const xgProf = m.xg_estimate || {};
-      const xgInfo = (mp.lambda_home != null)
-        ? `期望进球 λ：${mp.lambda_home} : ${mp.lambda_away} (${xgProf.source === 'season_xg' ? '原生主客xG' : '场均攻防'})`
+      const xgInfo = (hp && ap)
+        ? `原生主客xG：主 ${hp.home_xg_per_game}/${hp.home_xga_per_game} (运气差 ${hp.attack_luck_diff >= 0 ? '+' : ''}${hp.attack_luck_diff}) vs 客 ${ap.away_xg_per_game}/${ap.away_xga_per_game} (运气差 ${ap.attack_luck_diff >= 0 ? '+' : ''}${ap.attack_luck_diff})`
         : '';
+
+      const shiftHtml = (c.fair_1 && oc.fair_1) ? `
+        <div class="shift-row">
+          <span>相对基线去水净位移：</span>
+          <span>主 ${fmtShift(c.fair_1 - oc.fair_1)}</span>
+          <span>平 ${fmtShift(c.fair_x - oc.fair_x)}</span>
+          <span>客 ${fmtShift(c.fair_2 - oc.fair_2)}</span>
+        </div>
+      ` : '';
 
       const mktBar = c.fair_1 ? `
         <div class="scale-box">
@@ -259,31 +286,24 @@ HTML_TEMPLATE = """<!DOCTYPE html>
             <div class="bar-x" style="width:${(c.fair_x*100).toFixed(1)}%"></div>
             <div class="bar-2" style="width:${(c.fair_2*100).toFixed(1)}%"></div>
           </div>
-          ${mp.model_1 ? `
-          <div style="display:flex;justify-content:space-between;margin-top:4px;">
-            <span>攻防模型标尺 (Dixon-Coles 泊松)</span>
-            <span>${pct(mp.model_1)} / ${pct(mp.model_x)} / ${pct(mp.model_2)}</span>
-          </div>
-          <div class="bar-wrap" style="opacity:0.78;">
-            <div class="bar-1" style="width:${(mp.model_1*100).toFixed(1)}%"></div>
-            <div class="bar-x" style="width:${(mp.model_x*100).toFixed(1)}%"></div>
-            <div class="bar-2" style="width:${(mp.model_2*100).toFixed(1)}%"></div>
-          </div>` : ''}
+          ${shiftHtml}
         </div>
       ` : '<div class="sub">暂无胜平负去水共识</div>';
 
       const bttsYes = m.btts && m.btts.fair_yes_prob ? `BTTS是 ${pct(m.btts.fair_yes_prob)}` : 'BTTS —';
       const altNote = (m.ah_alt_lines && m.ah_alt_lines.length) ? ` (副:${m.ah_alt_lines.join(',')})` : '';
 
+      const steamHtml = st.has_alert ? `
+        <div class="steam-box">🔥 <strong>去水变盘雷达</strong>：${(st.notes || []).join('；')}</div>
+      ` : '';
+      const sharpHtml = sh.has_alert ? `
+        <div class="sharp-box">🎯 <strong>机构极值领防</strong>：${(sh.notes || []).join('；')}</div>
+      ` : '';
       const histHtml = m.historical_pattern ? `
         <div class="hist-box">
           📊 <strong>历史同形态 11v11 实测</strong>（主胜带 ${m.historical_pattern.prob_band_desc} · ${m.historical_pattern.trend_label}，N=${m.historical_pattern.sample_size}场，已剔除 ${m.historical_pattern.excluded_red_card_matches} 场红牌局）：
           主胜 <strong>${pct(m.historical_pattern.win_1_rate)}</strong> / 平 <strong>${pct(m.historical_pattern.draw_rate)}</strong> / 客胜 <strong>${pct(m.historical_pattern.win_2_rate)}</strong> ｜ 大2.5球 ${pct(m.historical_pattern.over25_rate)}
         </div>
-      ` : '';
-
-      const alertHtml = (m.divergence && m.divergence.has_alert) ? `
-        <div class="alert-box">⚡ ${(m.divergence.notes || []).join('；')}</div>
       ` : '';
 
       const bkRows = (m.bookmakers_table || []).map(b => `
@@ -332,7 +352,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
               <div class="opill">波胆前5均深：<strong>£${Number(m.cs_avg_stake_gbp || 0).toFixed(0)}</strong></div>
             </div>
           </div>
-          ${alertHtml}
+          ${steamHtml}
+          ${sharpHtml}
           ${histHtml}
           <details>
             <summary>展开全公司临场明细表、走势曲线、波胆挂单深度与首发名单</summary>
@@ -368,8 +389,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         if (lg !== 'ALL' && m.league_name !== lg) return false;
         if (q && !(`${m.home_team} ${m.away_team}`.toLowerCase().includes(q))) return false;
         if (activeFilters.has('core') && !m.is_core) return false;
-        if (activeFilters.has('div') && !(m.divergence && m.divergence.has_alert)) return false;
-        if (activeFilters.has('move') && !m.concentrated_move) return false;
+        if (activeFilters.has('steam') && !(m.steam_radar && m.steam_radar.has_alert)) return false;
+        if (activeFilters.has('sharp') && !(m.sharp_radar && m.sharp_radar.has_alert)) return false;
         if (activeFilters.has('lineup') && !m.lineup_confirmed) return false;
         return true;
       });

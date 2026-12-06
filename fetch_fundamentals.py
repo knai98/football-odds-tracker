@@ -678,40 +678,49 @@ def estimate_match_expected_goals(
     lam_a: Optional[float] = None
 
     if h_xg and a_xg and h_xg.get("matches_played", 0) >= 3 and a_xg.get("matches_played", 0) >= 3:
-        # 1. 五大联赛：融合主客分项(45%) + 全赛季整体(35%) + 近5场滚动(20%)，并施加 k=4 场经验贝叶斯先验收缩
+        # 1. 五大联赛：主客分项(40%)已自带主客场差异，仅对全季(40%)与近5场(20%)混算均值乘主客基准比对齐，消除重复加权
         league_avg_goal = 1.36
-        prior_k = 4.0
+        league_home_avg = 1.50
+        league_away_avg = 1.22
+        hm_factor = league_home_avg / league_avg_goal
+        aw_factor = league_away_avg / league_avg_goal
+        prior_k = 3.0
         h_gp = float(h_xg["matches_played"])
         a_gp = float(a_xg["matches_played"])
 
+        h_l5_xg = h_xg.get("last5_xg_per_game") or h_xg["overall_xg_per_game"]
+        h_l5_xga = h_xg.get("last5_xga_per_game") or h_xg["overall_xga_per_game"]
+        a_l5_xg = a_xg.get("last5_xg_per_game") or a_xg["overall_xg_per_game"]
+        a_l5_xga = a_xg.get("last5_xga_per_game") or a_xg["overall_xga_per_game"]
+
         h_att_raw = (
-            0.45 * h_xg["home_xg_per_game"]
-            + 0.35 * h_xg["overall_xg_per_game"]
-            + 0.20 * (h_xg.get("last5_xg_per_game") or h_xg["overall_xg_per_game"])
+            0.40 * h_xg["home_xg_per_game"]
+            + 0.40 * (h_xg["overall_xg_per_game"] * hm_factor)
+            + 0.20 * (h_l5_xg * hm_factor)
         )
         h_def_raw = (
-            0.45 * h_xg["home_xga_per_game"]
-            + 0.35 * h_xg["overall_xga_per_game"]
-            + 0.20 * (h_xg.get("last5_xga_per_game") or h_xg["overall_xga_per_game"])
+            0.40 * h_xg["home_xga_per_game"]
+            + 0.40 * (h_xg["overall_xga_per_game"] * aw_factor)
+            + 0.20 * (h_l5_xga * aw_factor)
         )
         a_att_raw = (
-            0.45 * a_xg["away_xg_per_game"]
-            + 0.35 * a_xg["overall_xg_per_game"]
-            + 0.20 * (a_xg.get("last5_xg_per_game") or a_xg["overall_xg_per_game"])
+            0.40 * a_xg["away_xg_per_game"]
+            + 0.40 * (a_xg["overall_xg_per_game"] * aw_factor)
+            + 0.20 * (a_l5_xg * aw_factor)
         )
         a_def_raw = (
-            0.45 * a_xg["away_xga_per_game"]
-            + 0.35 * a_xg["overall_xga_per_game"]
-            + 0.20 * (a_xg.get("last5_xga_per_game") or a_xg["overall_xga_per_game"])
+            0.40 * a_xg["away_xga_per_game"]
+            + 0.40 * (a_xg["overall_xga_per_game"] * hm_factor)
+            + 0.20 * (a_l5_xga * hm_factor)
         )
 
-        h_att = (h_gp * h_att_raw + prior_k * league_avg_goal) / (h_gp + prior_k)
-        h_def = (h_gp * h_def_raw + prior_k * league_avg_goal) / (h_gp + prior_k)
-        a_att = (a_gp * a_att_raw + prior_k * league_avg_goal) / (a_gp + prior_k)
-        a_def = (a_gp * a_def_raw + prior_k * league_avg_goal) / (a_gp + prior_k)
+        h_att = (h_gp * h_att_raw + prior_k * league_home_avg) / (h_gp + prior_k)
+        h_def = (h_gp * h_def_raw + prior_k * league_away_avg) / (h_gp + prior_k)
+        a_att = (a_gp * a_att_raw + prior_k * league_away_avg) / (a_gp + prior_k)
+        a_def = (a_gp * a_def_raw + prior_k * league_home_avg) / (a_gp + prior_k)
 
-        lam_h = ((h_att * a_def) / league_avg_goal) * 1.06
-        lam_a = ((a_att * h_def) / league_avg_goal) * 0.94
+        lam_h = (h_att * a_def) / league_home_avg
+        lam_a = (a_att * h_def) / league_away_avg
         source_type = "season_xg"
     else:
         # 2. 日职/澳超/杯赛兜底：使用 ESPN 积分榜场均进失球 + k=5 场贝叶斯先验收缩 + 主场优势因子
@@ -779,12 +788,22 @@ def refresh_macro_fundamentals(
         try:
             xg_profiles = json.loads(xg_cache_path.read_text(encoding="utf-8"))
             standings_by_league = json.loads(standings_cache_path.read_text(encoding="utf-8"))
-            seed_matches = (
-                json.loads(seed_matches_path.read_text(encoding="utf-8"))
-                if seed_matches_path.exists()
-                else []
-            )
-            return xg_profiles, standings_by_league, seed_matches
+            # 检测新配置的联赛是否缺失于旧缓存，若缺失则自动穿透缓存立即刷新
+            expected_espn_core = {
+                lg["name"] for lg in LEAGUES if lg["name"] in CORE_LEAGUE_NAMES
+            }
+            missing_standings = expected_espn_core - set(standings_by_league.keys())
+            cached_xg_leagues = {
+                str(v.get("league_name") or "") for v in xg_profiles.values() if isinstance(v, dict)
+            }
+            missing_xg = set(FOOTBALL_DATA_2627_URLS.keys()) - cached_xg_leagues
+            if not missing_standings and not missing_xg:
+                seed_matches = (
+                    json.loads(seed_matches_path.read_text(encoding="utf-8"))
+                    if seed_matches_path.exists()
+                    else []
+                )
+                return xg_profiles, standings_by_league, seed_matches
         except (OSError, json.JSONDecodeError):
             pass
 

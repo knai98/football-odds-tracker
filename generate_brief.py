@@ -36,8 +36,8 @@ from fetch_fundamentals import (
 )
 from fetch_oddssafari import BENCHMARK_BOOKMAKERS, pick_benchmark_bookmaker
 from odds_math import (
-    evaluate_dual_scale_divergence,
-    predict_dixon_coles_matrix,
+    evaluate_sharp_defense_radar,
+    evaluate_steam_move_radar,
     summarize_1x2_consensus,
 )
 from storage_db import (
@@ -534,12 +534,16 @@ def enrich_single_analysis(
         rest_home=rest_h,
         rest_away=rest_a,
     )
-    model_proj = (
-        predict_dixon_coles_matrix(xg_est["lambda_home"], xg_est["lambda_away"])
-        if xg_est
-        else {}
+    steam_radar = evaluate_steam_move_radar(
+        open_consensus=analysis["open_consensus"],
+        latest_consensus=analysis["latest_consensus"],
+        line_changes=analysis["line_changes"],
+        moves_1x2=analysis["moves_1x2"],
     )
-    divergence = evaluate_dual_scale_divergence(analysis["latest_consensus"], model_proj)
+    sharp_radar = evaluate_sharp_defense_radar(
+        bookmakers_1x2=m["markets"]["1x2"].get("bookmakers") or {},
+        consensus=analysis["latest_consensus"],
+    )
 
     # 3. 检索 SQLite 历史同形态真实胜率（仅核心赛事且有去水共识时查询）
     hist_pattern: Optional[Dict[str, Any]] = None
@@ -571,9 +575,10 @@ def enrich_single_analysis(
             "lineup_confirmed": bool(lineup_home.get("confirmed") and lineup_away.get("confirmed")),
             "lineup_home": lineup_home,
             "lineup_away": lineup_away,
-            "xg_estimate": xg_est,
-            "model_projection": model_proj,
-            "divergence": divergence,
+            "home_xg_profile": (xg_est or {}).get("home_xg_profile"),
+            "away_xg_profile": (xg_est or {}).get("away_xg_profile"),
+            "steam_radar": steam_radar,
+            "sharp_radar": sharp_radar,
             "historical_pattern": hist_pattern,
         }
     )
@@ -612,15 +617,16 @@ def render_markdown_brief(
         for w in windows
     )
     lineup_ready_cnt = sum(1 for a in analyses if a["lineup_confirmed"])
-    div_alerts = [a for a in analyses if a["divergence"].get("has_alert")]
+    steam_alerts = [a for a in analyses if a["steam_radar"].get("has_alert")]
+    sharp_alerts = [a for a in analyses if a["sharp_radar"].get("has_alert")]
     db_stats = get_archive_overview_stats(db_path) if db_path else {"clean_finished": 0, "finished": 0}
 
     lines: List[str] = []
-    lines.append(f"# {title_date} 主流足球 {total} 场全维实采与双标尺整理稿（供分析）")
+    lines.append(f"# {title_date} 主流足球 {total} 场全维实采与微观异动整理稿（供分析）")
     lines.append("")
     lines.append(
-        f"这是一份供深度研判使用的自动实采整理稿，覆盖未来 72 小时内 **{total} 场** 主流足球赛事的多公司盘口（含核心赛相邻副盘与去水真实概率）、"
-        "Smarkets 波胆挂单深度与双方进球（BTTS）、免注册基本面（积分/休息天数/xG/正式首发）及历史同形态回测统计。**不是推荐单，也不含任何主观投注结论。**"
+        f"这是一份供深度研判使用的自动实采整理稿，覆盖未来 72 小时内 **{total} 场** 主流足球赛事的多公司盘口（含核心赛相邻副盘与去水真实概率演化）、"
+        "机构极值领防信号、Smarkets 波胆挂单深度与双方进球（BTTS）、免注册纯客观基本面（积分/休息天数/原生xG/正式首发）及历史同形态回测统计。**不是推荐单，也不含任何主观投注结论。**"
     )
     lines.append("")
     lines.append("**数据截止与底座状态（北京时间 Asia/Shanghai）：**")
@@ -637,19 +643,19 @@ def render_markdown_brief(
     lines.append("")
     lines.append("- 只记同源、同公司、同盘口线的赔率升降；跨线单列，并附相邻副盘的同线连续水位轨迹。不推断资金流，不做冷热推荐。")
     lines.append("- 升降触发阈值：绝对变化 `≥ 0.10` 或相对变化 `≥ 5%`；长赔（`≥ 5.00`）触发时按折扣看待。Smarkets 薄单（前5波胆平均可成交 `< £25`）自动标注预警。")
-    lines.append("- 双标尺提示：当【多公司去水市场共识概率】与【攻防 xG 修正式泊松基准概率】单边绝对偏差 `≥ 8.0%` 时，标记 `⚡ 分歧关注` 以提示核查首发轮换或停赛信息差。")
+    lines.append("- **微观异动雷达**：`🔥 强势变盘`（基线→最新去水概率净升 `≥ 3.0%` 或亚盘跨线或 `≥ 6` 家同向降赔）；`🎯 机构领防`（单家机构去水防范概率高出全市场均值 `≥ 2.2%`）。")
     lines.append("")
     lines.append("---")
     lines.append("")
 
     # 一、赛程一览
-    lines.append(f"## 一、{total} 场赛程与双标尺总览")
+    lines.append(f"## 一、{total} 场赛程与去水共识总览")
     lines.append("")
     by_kickoff: Dict[str, List[Dict[str, Any]]] = {}
     for a in analyses:
         by_kickoff.setdefault(a["match"]["kickoff_cst"], []).append(a)
 
-    lines.append("| 开球（北京时间） | 联赛 | 对阵 | 胜平负去水共识(1/X/2) | 亚盘主线 | 大小球主线 | 首发/信号 |")
+    lines.append("| 开球（北京时间） | 联赛 | 对阵 | 胜平负去水共识(1/X/2) | 亚盘主线 | 大小球主线 | 首发/雷达信号 |")
     lines.append("| --- | --- | --- | :---: | :---: | :---: | :---: |")
     for kickoff in sorted(by_kickoff.keys()):
         for a in by_kickoff[kickoff]:
@@ -665,10 +671,11 @@ def render_markdown_brief(
             badges: List[str] = []
             if a["lineup_confirmed"]:
                 badges.append("✅已出首发")
-            if a["divergence"].get("has_alert"):
-                badges.append(f"⚡分歧{a['divergence']['max_abs_diff']*100:.0f}%")
-            if a["line_changes"]:
-                badges.append("🔥变盘线")
+            if a["steam_radar"].get("has_alert"):
+                ts = a["steam_radar"].get("top_shift", 0)
+                badges.append(f"🔥变盘{ts*100:+.1f}%" if ts >= 0.03 else "🔥强势变盘")
+            if a["sharp_radar"].get("has_alert"):
+                badges.append(f"🎯领防+{a['sharp_radar']['max_lead']*100:.1f}%")
             badge_str = " ".join(badges) if badges else "—"
             lines.append(
                 f"| {kickoff} | {m['league_name']} | {m['home_team']} vs {m['away_team']} | {cons_str} | {ah_l} | {ou_l} | {badge_str} |"
@@ -704,8 +711,8 @@ def render_markdown_brief(
     lines.append("---")
     lines.append("")
 
-    # 三、赔率变动与双标尺分歧摘要
-    lines.append("## 三、赔率变动与双标尺分歧摘要")
+    # 三、赔率变动与微观异动雷达摘要
+    lines.append("## 三、赔率变动与微观异动雷达")
     lines.append("")
     if len(windows) < 2:
         lines.append(
@@ -769,14 +776,24 @@ def render_markdown_brief(
         else:
             lines.append("- 本轮对比窗口内暂未出现 3 家及以上同向达阈值的集中变盘。")
 
-    if div_alerts:
+    if steam_alerts or sharp_alerts:
         lines.append("")
-        lines.append("### 3.3 ⚡ 双标尺显著分歧关注场（市场共识 vs 攻防 xG 基准偏差 ≥ 8%）")
+        lines.append("### 3.3 🎯 机构极值领防与强势去水变盘雷达")
         lines.append("")
-        for a in div_alerts:
+        for a in steam_alerts:
             m = a["match"]
-            for note in a["divergence"]["notes"]:
-                lines.append(f"- **{m['league_name']} · {m['home_team']} vs {m['away_team']}**：{note}。")
+            lines.append(
+                f"- 🔥 **{m['league_name']} · {m['home_team']} vs {m['away_team']}**："
+                + "；".join(a["steam_radar"]["notes"])
+                + "。"
+            )
+        for a in sharp_alerts:
+            m = a["match"]
+            lines.append(
+                f"- 🎯 **{m['league_name']} · {m['home_team']} vs {m['away_team']}**："
+                + "；".join(a["sharp_radar"]["notes"])
+                + "。"
+            )
 
     lines.append("")
     lines.append("---")
@@ -825,15 +842,12 @@ def render_markdown_brief(
                 fund_parts.append(f"近5场：主 `{a['form_home'] or '—'}` / 客 `{a['form_away'] or '—'}`")
             if a.get("rest_home") is not None and a.get("rest_away") is not None:
                 fund_parts.append(f"距上场休息：主 `{a['rest_home']}天` vs 客 `{a['rest_away']}天`")
-            xg_est = a.get("xg_estimate")
-            if xg_est:
-                hp = xg_est.get("home_xg_profile")
-                ap = xg_est.get("away_xg_profile")
-                if hp and ap:
-                    fund_parts.append(
-                        f"主客xG：主队主场 `{hp['home_xg_per_game']}/{hp['home_xga_per_game']}`（运气差 `{hp['attack_luck_diff']:+.1f}`）"
-                        f" vs 客队客场 `{ap['away_xg_per_game']}/{ap['away_xga_per_game']}`（运气差 `{ap['attack_luck_diff']:+.1f}`）"
-                    )
+            hp, ap = a.get("home_xg_profile"), a.get("away_xg_profile")
+            if hp and ap:
+                fund_parts.append(
+                    f"原生主客xG：主队主场 `{hp['home_xg_per_game']}/{hp['home_xga_per_game']}`（运气差 `{hp['attack_luck_diff']:+.1f}`）"
+                    f" vs 客队客场 `{ap['away_xg_per_game']}/{ap['away_xga_per_game']}`（运气差 `{ap['attack_luck_diff']:+.1f}`）"
+                )
             if fund_parts:
                 lines.append(f"- 赛前基本面：{'；'.join(fund_parts)}。")
 
@@ -861,17 +875,21 @@ def render_markdown_brief(
                 if cons:
                     low1 = cons.get("lowest_1") or {}
                     margin_pct = f"{(cons.get('avg_margin') or 0) * 100:.1f}%"
-                    mp = a.get("model_projection") or {}
-                    model_note = ""
-                    if mp:
-                        div_tag = " ⚡分歧关注" if a["divergence"].get("has_alert") else ""
-                        model_note = (
-                            f" ｜ 攻防模型基准（λ={mp['lambda_home']}:{mp['lambda_away']}）："
-                            f"`{mp['model_1']*100:.1f}% / {mp['model_x']*100:.1f}% / {mp['model_2']*100:.1f}%`{div_tag}"
-                        )
+                    oc = a.get("open_consensus") or {}
+                    shift_note = ""
+                    if oc and len(windows) >= 2:
+                        d1 = (cons["fair_1"] - oc["fair_1"]) * 100
+                        dx = (cons["fair_x"] - oc["fair_x"]) * 100
+                        d2 = (cons["fair_2"] - oc["fair_2"]) * 100
+                        shift_note = f" ｜ 相对基线位移：`主{d1:+.1f}% / 平{dx:+.1f}% / 客{d2:+.1f}%`"
+                    sharp_note = (
+                        f" ｜ 🎯 {'；'.join(a['sharp_radar']['notes'])}"
+                        if a["sharp_radar"].get("has_alert")
+                        else ""
+                    )
                     lines.append(
                         f"- 去水真实共识：主 **{cons['fair_1']*100:.1f}%** / 平 **{cons['fair_x']*100:.1f}%** / "
-                        f"客 **{cons['fair_2']*100:.1f}%**（均值抽水 {margin_pct}；主胜最低防赔：{low1.get('bookmaker', '—')} `{format_odds_num(low1.get('odds'))}`）{model_note}。"
+                        f"客 **{cons['fair_2']*100:.1f}%**（均值抽水 {margin_pct}；主胜最低防赔：{low1.get('bookmaker', '—')} `{format_odds_num(low1.get('odds'))}`）{shift_note}{sharp_note}。"
                     )
             else:
                 lines.append(f"- 胜平负：缺口（{m1['status']}）。")
@@ -1019,9 +1037,10 @@ def build_dashboard_payload(
                 "home_team": m["home_team"],
                 "away_team": m["away_team"],
                 "venue": (a.get("espn_context") or {}).get("venue", ""),
+                "open_consensus": a["open_consensus"],
                 "consensus": a["latest_consensus"],
-                "model_projection": a["model_projection"],
-                "divergence": a["divergence"],
+                "steam_radar": a["steam_radar"],
+                "sharp_radar": a["sharp_radar"],
                 "move_trend": a["move_trend"],
                 "line_changes": a["line_changes"],
                 "concentrated_move": any(
@@ -1057,7 +1076,8 @@ def build_dashboard_payload(
                 "rest_away": a["rest_away"],
                 "form_home": a["form_home"],
                 "form_away": a["form_away"],
-                "xg_estimate": a["xg_estimate"],
+                "home_xg_profile": a["home_xg_profile"],
+                "away_xg_profile": a["away_xg_profile"],
                 "lineup_confirmed": a["lineup_confirmed"],
                 "lineup_home": a["lineup_home"],
                 "lineup_away": a["lineup_away"],

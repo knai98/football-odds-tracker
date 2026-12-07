@@ -9774,14 +9774,14 @@
     "updated_at_cst": "2026-12-08 02:01:14"
   },
   "401875011": {
-    "state": "in",
+    "state": "post",
     "venue": "Stadio Pier Luigi Penzo",
     "teams": {
       "home": {
         "team_id": "17530",
         "team_name": "Venezia",
         "ht_score": 0,
-        "ft_score": 1
+        "ft_score": 2
       },
       "away": {
         "team_id": "3997",
@@ -9891,7 +9891,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-08 01:30",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401912578": {
     "state": "in",
@@ -9958,7 +9958,7 @@
       },
       "away": {
         "confirmed": true,
-        "formation": "5-3-2",
+        "formation": "5-4-1",
         "starters": [
           "#17 Khalid Eisa(G)",
           "#25 Ramy Rabia(CD)",
@@ -9966,11 +9966,11 @@
           "#14 Marcel Ratnik(CD-R)",
           "#2 Rafael Rodrigues(LB)",
           "#56 Amadu Niang(RB)",
-          "#5 Teun Gijselhart(CM)",
-          "#8 Mohamed Abbas(CM-L)",
+          "#5 Teun Gijselhart(CM-L)",
           "#70 Abdoul Traoré(CM-R)",
-          "#18 Baba Ilou(CF-L)",
-          "#20 Matías Palacios(CF-R)"
+          "#8 Mohamed Abbas(LM)",
+          "#20 Matías Palacios(RM)",
+          "#18 Baba Ilou(F)"
         ],
         "bench": [
           "#65 Abdallah Hamisi(SUB)",
@@ -9998,7 +9998,7 @@
     "league_slug": "afc.champions",
     "league_name": "亚冠",
     "kickoff_cst": "2026-12-08 02:15",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401912568": {
     "state": "in",
@@ -10008,7 +10008,7 @@
         "team_id": "7135",
         "team_name": "Al Sadd",
         "ht_score": 5,
-        "ft_score": 5
+        "ft_score": 6
       },
       "away": {
         "team_id": "20912",
@@ -10032,19 +10032,19 @@
     "lineups": {
       "home": {
         "confirmed": true,
-        "formation": "4-2-3-1",
+        "formation": "4-4-2",
         "starters": [
           "#22 Meshaal Barsham(G)",
           "#16 Boualem Khoukhi(CD-L)",
           "#21 Abdessamed Bounacer(CD-R)",
           "#6 Paulo Otávio(LB)",
           "#5 Tarek Salman(RB)",
-          "#9 Roberto Firmino(AM)",
-          "#14 Moustafa Tarek(LM)",
-          "#4 Mohamed Camara(RM)",
-          "#12 Yusuf Abdurisag(F)",
-          "#30 Akram Afif(AM-L)",
-          "#23 Hashim Ali(AM-R)"
+          "#14 Moustafa Tarek(CM-L)",
+          "#4 Mohamed Camara(CM-R)",
+          "#30 Akram Afif(LM)",
+          "#23 Hashim Ali(RM)",
+          "#12 Yusuf Abdurisag(CF-L)",
+          "#9 Roberto Firmino(CF-R)"
         ],
         "bench": [
           "#17 Mohamed Manai(SUB)",
@@ -10095,16 +10095,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
-    "home_red_cards": 0,
+    "red_cards": [
+      {
+        "side": "home",
+        "minute": 80,
+        "player": "Goal! Al Sadd 6, Air Force 1. Claudinho (Al Sadd) converts the penalty with a right footed shot to the bottom left corner."
+      }
+    ],
+    "home_red_cards": 1,
     "away_red_cards": 0,
-    "earliest_red_minute": null,
+    "earliest_red_minute": 80,
     "is_early_red_tainted": false,
     "espn_event_id": "401912568",
     "league_slug": "afc.champions",
     "league_name": "亚冠",
     "kickoff_cst": "2026-12-08 02:15",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401912590": {
     "state": "in",
@@ -10114,7 +10120,7 @@
         "team_id": "7525",
         "team_name": "Esteghlal FC",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 1
       },
       "away": {
         "team_id": "7530",
@@ -10210,7 +10216,7 @@
     "league_slug": "afc.champions",
     "league_name": "亚冠",
     "kickoff_cst": "2026-12-08 02:15",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401882778": {
     "state": "pre",
@@ -10243,10 +10249,70 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Odisseas Vlachodimos(G)",
+          "#4 Enrique Salas(D)",
+          "#5 Andrés Castrín(D)",
+          "#2 Juan Iglesias(D)",
+          "#17 Gabriel Suazo(D)",
+          "#20 Felix Correia(M)",
+          "#24 Youssouf Fofana(M)",
+          "#11 Rubén Vargas(M)",
+          "#8 Giorgi Kochorashvili(M)",
+          "#6 Lucien Agoumé(M)",
+          "#19 Lucas Stassin(F)"
+        ],
+        "bench": [
+          "#27 Nico Guillén(SUB)",
+          "#13 Fran González(SUB)",
+          "#14 Manu Bueno(SUB)",
+          "#3 Julio Díaz(SUB)",
+          "#10 Peque(SUB)",
+          "#15 Fábio Cardoso(SUB)",
+          "#9 Robbie Ure(SUB)",
+          "#21 Chidera Ejuke(SUB)",
+          "#46 Marc Scuri Martí(SUB)",
+          "#16 Isaac Romero(SUB)",
+          "#12 Arouna Sangante(SUB)",
+          "#48 Adrián Francisco Pérez Monreal(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-5-2",
+        "starters": [
+          "#1 Alfonso Herrero(G)",
+          "#3 Carlos Puga(D)",
+          "#16 Diego Murillo(D)",
+          "#15 Ángel Recio(D)",
+          "#23 Izan Merino(M)",
+          "#2 Jens Cajuste(M)",
+          "#18 Pablo Martínez(M)",
+          "#10 David Larrubia(M)",
+          "#11 Joaquín Muñoz(M)",
+          "#21 Adrián Niño(F)",
+          "#9 Chupete(F)"
+        ],
+        "bench": [
+          "#12 José Salinas(SUB)",
+          "#6 Ramón Enríquez(SUB)",
+          "#14 Rafa Rodríguez(SUB)",
+          "#13 Carlos López(SUB)",
+          "#19 Juan Cruz(SUB)",
+          "#25 Juan Berrocal(SUB)",
+          "#26 Óscar González(SUB)",
+          "#22 Daniel Lorenzo(SUB)",
+          "#20 Fernando Calero(SUB)",
+          "#4 Einar Galilea(SUB)",
+          "#17 Eneko Jauregui(SUB)",
+          "#32 Juani(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -10258,23 +10324,23 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-08 04:00",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401875107": {
-    "state": "pre",
+    "state": "in",
     "venue": "Stadio Artemio Franchi",
     "teams": {
       "home": {
         "team_id": "109",
         "team_name": "Fiorentina",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "2925",
         "team_name": "Cagliari",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -10291,10 +10357,72 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#43 David de Gea(G)",
+          "#6 Luca Ranieri(CD-L)",
+          "#3 Radu Dragusin(CD-R)",
+          "#21 Víctor Valdepeñas(LB)",
+          "#20 Álex Jiménez(RB)",
+          "#42 Christ Inao Oulaï(CM)",
+          "#4 Marco Brescianini(LM)",
+          "#27 Cher Ndour(RM)",
+          "#32 Mateo Pellegrino(F)",
+          "#28 Pedro Gonçalves(LF)",
+          "#30 Franco Mastantuono(RF)"
+        ],
+        "bench": [
+          "#29 Wilfried Gnonto(SUB)",
+          "#23 Beto(SUB)",
+          "#72 Brando Mazzeo(SUB)",
+          "#25 Alieu Njie(SUB)",
+          "#2 Dodô(SUB)",
+          "#17 João Mário(SUB)",
+          "#53 Oliver Christensen(SUB)",
+          "#78 Robert-Daniel Corduneanu(SUB)",
+          "#14 Arthur Atta(SUB)",
+          "#44 Nicolò Fagioli(SUB)",
+          "#19 Luca Lezzerini(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-2-1",
+        "starters": [
+          "#1 Elia Caprile(G)",
+          "#15 Juan Rodríguez(CD-L)",
+          "#14 Alessandro Deiola(CD-R)",
+          "#33 Adam Obert(LB)",
+          "#2 Zé Pedro(RB)",
+          "#4 Alessandro Romano(CM)",
+          "#6 Harry Winks(CM-L)",
+          "#10 Jacopo Fazzini(CM-R)",
+          "#31 Paul Mendy(F)",
+          "#70 Daniel Maldini(CF-L)",
+          "#8 Michel Adopo(CF-R)"
+        ],
+        "bench": [
+          "#36 Nicola Grandu(SUB)",
+          "#24 Giuseppe Aurelio(SUB)",
+          "#21 Roberto Gagliardini(SUB)",
+          "#9 Kevin Carlos(SUB)",
+          "#32 Ivan Sulev(SUB)",
+          "#3 Riyad Idrissi(SUB)",
+          "#20 Riccardo Ciervo(SUB)",
+          "#19 Yael Trepy(SUB)",
+          "#79 Yanis Massolin(SUB)",
+          "#28 Yukinari Sugawara(SUB)",
+          "#23 Boris Radunovic(SUB)",
+          "#18 M'Bala Nzola(SUB)",
+          "#35 Alessandro Sugamele(SUB)",
+          "#12 Alen Sherri(SUB)",
+          "#39 Alieu Fadera(SUB)"
+        ],
+        "bench_count": 15,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -10306,7 +10434,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-08 03:45",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401912567": {
     "state": "pre",
@@ -10354,7 +10482,7 @@
     "league_slug": "afc.champions",
     "league_name": "亚冠",
     "kickoff_cst": "2026-12-09 00:00",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401915290": {
     "state": "pre",
@@ -10402,7 +10530,7 @@
     "league_slug": "uefa.champions",
     "league_name": "欧冠",
     "kickoff_cst": "2026-12-09 01:45",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401915372": {
     "state": "pre",
@@ -10450,7 +10578,7 @@
     "league_slug": "uefa.champions",
     "league_name": "欧冠",
     "kickoff_cst": "2026-12-09 01:45",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401912566": {
     "state": "pre",
@@ -10498,7 +10626,7 @@
     "league_slug": "afc.champions",
     "league_name": "亚冠",
     "kickoff_cst": "2026-12-09 02:15",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401915289": {
     "state": "pre",
@@ -10546,7 +10674,7 @@
     "league_slug": "uefa.champions",
     "league_name": "欧冠",
     "kickoff_cst": "2026-12-09 04:00",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401915288": {
     "state": "pre",
@@ -10594,7 +10722,7 @@
     "league_slug": "uefa.champions",
     "league_name": "欧冠",
     "kickoff_cst": "2026-12-09 04:00",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401915286": {
     "state": "pre",
@@ -10642,7 +10770,7 @@
     "league_slug": "uefa.champions",
     "league_name": "欧冠",
     "kickoff_cst": "2026-12-09 04:00",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401915285": {
     "state": "pre",
@@ -10690,7 +10818,7 @@
     "league_slug": "uefa.champions",
     "league_name": "欧冠",
     "kickoff_cst": "2026-12-09 04:00",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401915284": {
     "state": "pre",
@@ -10738,7 +10866,7 @@
     "league_slug": "uefa.champions",
     "league_name": "欧冠",
     "kickoff_cst": "2026-12-09 04:00",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401915371": {
     "state": "pre",
@@ -10786,7 +10914,7 @@
     "league_slug": "uefa.champions",
     "league_name": "欧冠",
     "kickoff_cst": "2026-12-09 04:00",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   },
   "401915287": {
     "state": "pre",
@@ -10834,6 +10962,6 @@
     "league_slug": "uefa.champions",
     "league_name": "欧冠",
     "kickoff_cst": "2026-12-09 04:00",
-    "updated_at_cst": "2026-12-08 03:05:10"
+    "updated_at_cst": "2026-12-08 04:01:04"
   }
 }

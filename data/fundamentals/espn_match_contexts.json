@@ -14812,7 +14812,7 @@
     "updated_at_cst": "2026-12-13 02:01:10"
   },
   "401874982": {
-    "state": "in",
+    "state": "post",
     "venue": "Via Del Mare",
     "teams": {
       "home": {
@@ -14920,10 +14920,10 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-13 01:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401876370": {
-    "state": "in",
+    "state": "post",
     "venue": "Parc des Princes",
     "teams": {
       "home": {
@@ -15028,7 +15028,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-13 00:15",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401878742": {
     "state": "in",
@@ -15038,7 +15038,7 @@
         "team_id": "382",
         "team_name": "Manchester City",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 2
       },
       "away": {
         "team_id": "363",
@@ -15130,7 +15130,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-13 01:30",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401882770": {
     "state": "in",
@@ -15145,8 +15145,8 @@
       "away": {
         "team_id": "83",
         "team_name": "Barcelona",
-        "ht_score": 1,
-        "ft_score": 1
+        "ht_score": 3,
+        "ft_score": 3
       }
     },
     "form_and_rest": {
@@ -15228,16 +15228,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 45,
+        "player": "Goal! Malaga 0, Barcelona 3. Raphinha (Barcelona) converts the penalty with a left footed shot to the bottom left corner."
+      }
+    ],
     "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "away_red_cards": 1,
+    "earliest_red_minute": 45,
+    "is_early_red_tainted": true,
     "espn_event_id": "401882770",
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-13 01:30",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401884705": {
     "state": "in",
@@ -15247,13 +15253,13 @@
         "team_id": "268",
         "team_name": "Borussia Mönchengladbach",
         "ht_score": 1,
-        "ft_score": 1
+        "ft_score": 2
       },
       "away": {
         "team_id": "125",
         "team_name": "Eintracht Frankfurt",
-        "ht_score": 0,
-        "ft_score": 0
+        "ht_score": 1,
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -15339,7 +15345,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-13 01:30",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401875513": {
     "state": "in",
@@ -15447,7 +15453,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-13 01:45",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401882775": {
     "state": "pre",
@@ -15495,7 +15501,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-13 04:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401874821": {
     "state": "pre",
@@ -15528,10 +15534,74 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Jean Butez(G)",
+          "#2 Marc-Oliver Kempf(D)",
+          "#4 Jacobo Ramón(D)",
+          "#16 Kaiki(D)",
+          "#99 Trevoh Chalobah(D)",
+          "#20 Martin Baturina(M)",
+          "#42 Jayden Addai(M)",
+          "#10 Nico Paz(M)",
+          "#7 Lucas Da Cunha(M)",
+          "#21 Samuele Ricci(M)",
+          "#9 Tasos Douvikas(F)"
+        ],
+        "bench": [
+          "#27 Yan Couto(SUB)",
+          "#11 Assane Diao(SUB)",
+          "#54 Matteo Papaccioli(SUB)",
+          "#15 Adrian Lahdo(SUB)",
+          "#18 Edoardo Goldaniga(SUB)",
+          "#30 Mattia Liberali(SUB)",
+          "#3 Álex Valle(SUB)",
+          "#5 Máximo Perrone(SUB)",
+          "#13 Alberto Dossena(SUB)",
+          "#22 Mauro Vigorito(SUB)",
+          "#53 Willy Kambwala(SUB)",
+          "#28 Ivan Smolcic(SUB)",
+          "#8 Maxence Caqueret(SUB)",
+          "#97 Robert Sánchez(SUB)"
+        ],
+        "bench_count": 14,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-3",
+        "starters": [
+          "#1 Lukasz Skorupski(G)",
+          "#36 Matteo Darmian(D)",
+          "#3 Arthur Theate(D)",
+          "#16 Nicoló Casale(D)",
+          "#20 Nadir Zortea(M)",
+          "#4 Tommaso Pobega(M)",
+          "#19 Lewis Ferguson(M)",
+          "#33 Juan Miranda(M)",
+          "#7 Riccardo Orsolini(F)",
+          "#21 Jens Odgaard(F)",
+          "#28 Nicolò Cambiaghi(F)"
+        ],
+        "bench": [
+          "#6 Nikola Moro(SUB)",
+          "#18 Marco Libra(SUB)",
+          "#25 Massimo Pessina(SUB)",
+          "#29 Lorenzo De Silvestri(SUB)",
+          "#8 Mikel Amondarain(SUB)",
+          "#5 Eivind Helland(SUB)",
+          "#91 Roberto Piccoli(SUB)",
+          "#14 Torbjørn Heggem(SUB)",
+          "#10 Federico Bernardeschi(SUB)",
+          "#72 Ukko Happonen(SUB)",
+          "#11 Samuel Mbangula(SUB)",
+          "#9 Artem Dovbyk(SUB)",
+          "#23 Rahim Alhassane(SUB)",
+          "#17 Oussama El Azzouzi(SUB)"
+        ],
+        "bench_count": 14,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15543,7 +15613,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-13 03:45",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401876376": {
     "state": "pre",
@@ -15576,10 +15646,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Anthony Lopes(G)",
+          "#21 Jordan Lefort(CD-L)",
+          "#24 Emmanuel Biumla(CD-R)",
+          "#17 Joseph Kalulu Kyatengwa(LB)",
+          "#4 Ousmane Camara(RB)",
+          "#2 Carlens Arcus(AM)",
+          "#8 Branco van den Boomen(LM)",
+          "#93 Haris Belkebla(RM)",
+          "#19 Amine El Ouazzani(F)",
+          "#10 Amine Sbaï(AM-L)",
+          "#14 Yassin Belkhdim(AM-R)"
+        ],
+        "bench": [
+          "#11 Harouna Djibirin(SUB)",
+          "#9 Prosper Peter(SUB)",
+          "#7 Mamadou Simbakoli(SUB)",
+          "#20 Marius Louãr(SUB)",
+          "#27 Lilian Raolisoa(SUB)",
+          "#35 Mamadou Diallo(SUB)",
+          "#26 Anthony Bermont(SUB)",
+          "#6 Louis Mouton(SUB)",
+          "#40 Oumar Pona(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Filip Jørgensen(G)",
+          "#15 Mateo Del Blanco(D)",
+          "#24 Lucas Høgsberg(D)",
+          "#4 Jeyland Mitchell(D)",
+          "#31 Karim Coulibaly(D)",
+          "#21 Pape Diop(M)",
+          "#80 Gessime Yassine(M)",
+          "#20 Martial Godo(M)",
+          "#10 Giovanni Reyna(M)",
+          "#29 Samir El Mourabet(M)",
+          "#40 Conrad Harder(F)"
+        ],
+        "bench": [
+          "#30 Jacobo Ortega Conde(SUB)",
+          "#11 Sebastian Nanasi(SUB)",
+          "#23 Diogo Sousa(SUB)",
+          "#26 Omari Kellyman(SUB)",
+          "#7 Samuel Amo-Ameyaw(SUB)",
+          "#45 Benjamin Brantlind(SUB)",
+          "#12 Milosz Piekutowski(SUB)",
+          "#28 Tyrese Noubissie(SUB)",
+          "#36 Oso(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15591,7 +15715,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-13 03:45",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401876374": {
     "state": "pre",
@@ -15624,10 +15748,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Egil Selvik(SUB)",
+          "#4 Gautier Lloris(SUB)",
+          "#19 Ludovic Ajorque(SUB)",
+          "#13 Joris Chotard(SUB)",
+          "#29 Lucas Tousart(SUB)",
+          "#20 Luc Zogbe(SUB)",
+          "#2 Bradley Locko(SUB)",
+          "#8 Hugo Magnetti(SUB)",
+          "#10 Giovani Versini(SUB)",
+          "#7 Joseph Nonge(SUB)",
+          "#17 Mama Baldé(SUB)"
+        ],
+        "bench": [
+          "#21 Ibrahim Kanté(SUB)",
+          "#11 Noah Edjouma(SUB)",
+          "#18 Justin Bourgault(SUB)",
+          "#39 Djylian N'Guessan(SUB)",
+          "#30 Mathieu Patouillet(SUB)",
+          "#23 Kamory Doumbia(SUB)",
+          "#9 Pathé Mboup(SUB)",
+          "#70 Kenny Lala(SUB)",
+          "#5 Brendan Chardonnet(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-1-4-1",
+        "starters": [
+          "#40 Hillel Konaté(G)",
+          "#6 Adrien Monfray(D)",
+          "#2 Lucas Maronnier(D)",
+          "#4 Michel Diaz(D)",
+          "#3 Anis Ouzenadji(D)",
+          "#29 Dermane Karim(M)",
+          "#17 Antoine Mille(M)",
+          "#10 Merwan Ifnaoui(M)",
+          "#22 Hugo Picard(M)",
+          "#8 Mouhamed Diop(M)",
+          "#23 Timothé Nkada(F)"
+        ],
+        "bench": [
+          "#33 Patrick Beach(SUB)",
+          "#37 Christ Batola(SUB)",
+          "#7 Kandet Diawara(SUB)",
+          "#11 Iron Gomis(SUB)",
+          "#38 Yanis Kharbouch(SUB)",
+          "#41 Enisio Carneiro(SUB)",
+          "#34 Lassana Simakha(SUB)",
+          "#36 Idrissa Soukouna(SUB)",
+          "#35 Roman Murcy(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15639,7 +15817,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-13 03:45",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401876373": {
     "state": "pre",
@@ -15672,10 +15850,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#16 Arnaud Bodart(G)",
+          "#5 Ahmed Touba(CD-L)",
+          "#23 Vincent Sasso(CD-R)",
+          "#20 Djibril Ouziad(LB)",
+          "#12 Elias Jelert(RB)",
+          "#17 Kaito Mizuta(AM)",
+          "#14 Rassoul Ndiaye(LM)",
+          "#15 Ayumu Seko(RM)",
+          "#9 Josh Maja(F)",
+          "#30 Sota Nakamura(AM-L)",
+          "#11 Hakim Dongopandji(AM-R)"
+        ],
+        "bench": [
+          "#6 Junior Mwanga(SUB)",
+          "#7 Amir Richardson(SUB)",
+          "#19 Joan Tincres(SUB)",
+          "#34 Ebroni Gnoan(SUB)",
+          "#33 Louis Moussier(SUB)",
+          "#26 Simon Ebonog(SUB)",
+          "#93 Gauthier Gallon(SUB)",
+          "#44 Ismail Bouneb(SUB)",
+          "#27 Enzo Koffi(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-1-4-2",
+        "starters": [
+          "#98 Nicolas Kocik(G)",
+          "#17 Samuel Yohou(CD)",
+          "#5 Harold Voyer(CD-L)",
+          "#26 Rayan Bamba(CD-R)",
+          "#29 Lucas Bretelle(SW)",
+          "#23 Daouda Traoré(CM-L)",
+          "#10 Jean Vercruysse(CM-R)",
+          "#22 Lucas Calodat(LM)",
+          "#18 Lucas Buades(RM)",
+          "#14 Louis Mafouta(CF-L)",
+          "#25 Dame Guèye(CF-R)"
+        ],
+        "bench": [
+          "#20 William Harhouz",
+          "#8 Alexandre Lauray",
+          "#13 Habib Diallo",
+          "#15 Noa Boissé",
+          "#28 Erwan Colas",
+          "#1 Ewan Hatfout",
+          "#9 Antoine Rabillard",
+          "#76 Yasser Larouci",
+          "#37 Adnane Hamza Kharroubi"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15687,7 +15919,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-13 03:45",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401876371": {
     "state": "pre",
@@ -15720,10 +15952,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#23 Yehvann Diouf(SUB)",
+          "#9 Mohamed Amoura(SUB)",
+          "#5 Mohamed Abdelmoneim(SUB)",
+          "#28 Axel Witsel(SUB)",
+          "#39 Djibril Coulibaly(SUB)",
+          "#7 Gauthier Hein(SUB)",
+          "#36 Alidu Seidu(SUB)",
+          "#27 Niels Nkounkou(SUB)",
+          "#11 Elye Wahi(SUB)",
+          "#92 Jonathan Clauss(SUB)",
+          "#55 Youssouf Ndayishimiye(SUB)"
+        ],
+        "bench": [
+          "#21 Isak Jansson(SUB)",
+          "#2 Ali Abdi(SUB)",
+          "#87 Everton Pereira(SUB)",
+          "#84 Hamza Koutoune(SUB)",
+          "#8 Morgan Sanson(SUB)",
+          "#77 Teddy Boulhendi(SUB)",
+          "#38 Aboulaye Camara(SUB)",
+          "#35 Xavier Junior Mandza Tsiendi(SUB)",
+          "#29 Nathan N'Goumou(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#40 Robin Risser(G)",
+          "#20 Jean-Clair Todibo(D)",
+          "#25 Pierre Ganiou(D)",
+          "#6 Samson Baidoo(D)",
+          "#5 Andrija Bulatovic(M)",
+          "#23 Saud Abdulhamid(M)",
+          "#14 Matthieu Udol(M)",
+          "#8 Yassine Titraoui(M)",
+          "#10 Florian Thauvin(M)",
+          "#7 Florian Sotoca(M)",
+          "#29 Franjo Ivanovic(F)"
+        ],
+        "bench": [
+          "#16 Mathieu Gorgelin(SUB)",
+          "#21 Amadou Haidara(SUB)",
+          "#24 Jonathan Gradit(SUB)",
+          "#27 Michaël Cuisance(SUB)",
+          "#32 Kyllian Antonio(SUB)",
+          "#19 Abdallah Sima(SUB)",
+          "#22 Michal Skoras(SUB)",
+          "#38 Mezian Soares(SUB)",
+          "#2 Ruben Aguilar(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15735,7 +16021,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-13 03:45",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401875515": {
     "state": "pre",
@@ -15783,7 +16069,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-13 04:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401877507": {
     "state": "pre",
@@ -15831,7 +16117,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-13 12:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401877506": {
     "state": "pre",
@@ -15879,7 +16165,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-13 13:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401877517": {
     "state": "pre",
@@ -15927,7 +16213,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-13 13:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401877505": {
     "state": "pre",
@@ -15975,7 +16261,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-13 13:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401877504": {
     "state": "pre",
@@ -16023,7 +16309,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-13 14:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401877518": {
     "state": "pre",
@@ -16071,7 +16357,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-13 14:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401877508": {
     "state": "pre",
@@ -16119,7 +16405,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-13 14:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401892123": {
     "state": "pre",
@@ -16167,7 +16453,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-13 16:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:07"
   },
   "401875007": {
     "state": "pre",
@@ -16215,7 +16501,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-13 19:30",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401875514": {
     "state": "pre",
@@ -16263,7 +16549,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-13 19:15",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401882776": {
     "state": "pre",
@@ -16311,7 +16597,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-13 21:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401878746": {
     "state": "pre",
@@ -16359,7 +16645,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-13 22:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401878745": {
     "state": "pre",
@@ -16407,7 +16693,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-13 22:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401878741": {
     "state": "pre",
@@ -16455,7 +16741,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-13 22:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401874766": {
     "state": "pre",
@@ -16503,7 +16789,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-13 22:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401876372": {
     "state": "pre",
@@ -16551,7 +16837,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-13 22:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401875518": {
     "state": "pre",
@@ -16599,7 +16885,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-13 21:30",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401875512": {
     "state": "pre",
@@ -16647,7 +16933,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-13 21:30",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401884706": {
     "state": "pre",
@@ -16695,7 +16981,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-13 22:30",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401882774": {
     "state": "pre",
@@ -16743,7 +17029,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-13 23:15",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401875519": {
     "state": "pre",
@@ -16791,7 +17077,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-13 23:45",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401879208": {
     "state": "pre",
@@ -16839,7 +17125,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-14 00:30",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401874761": {
     "state": "pre",
@@ -16887,7 +17173,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-14 01:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401884707": {
     "state": "pre",
@@ -16935,7 +17221,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-14 00:30",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401876369": {
     "state": "pre",
@@ -16983,7 +17269,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-14 00:15",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401882768": {
     "state": "pre",
@@ -17031,7 +17317,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-14 01:30",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401879207": {
     "state": "pre",
@@ -17079,7 +17365,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-14 03:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401884702": {
     "state": "pre",
@@ -17127,7 +17413,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-14 02:30",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401875520": {
     "state": "pre",
@@ -17175,7 +17461,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-14 03:00",
-    "updated_at_cst": "2026-12-13 02:01:11"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401882769": {
     "state": "pre",
@@ -17223,7 +17509,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-14 04:00",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401875028": {
     "state": "pre",
@@ -17271,7 +17557,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-14 03:45",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   },
   "401876368": {
     "state": "pre",
@@ -17319,6 +17605,6 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-14 03:45",
-    "updated_at_cst": "2026-12-13 02:01:10"
+    "updated_at_cst": "2026-12-13 03:01:06"
   }
 }

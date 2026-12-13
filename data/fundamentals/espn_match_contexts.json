@@ -15457,20 +15457,20 @@
     "updated_at_cst": "2026-12-14 04:00:55"
   },
   "401879207": {
-    "state": "in",
+    "state": "post",
     "venue": "Selhurst Park",
     "teams": {
       "home": {
         "team_id": "384",
         "team_name": "Crystal Palace",
         "ht_score": 1,
-        "ft_score": 1
+        "ft_score": 2
       },
       "away": {
         "team_id": "360",
         "team_name": "Manchester United",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -15556,10 +15556,10 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-14 03:00",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:56"
   },
   "401884702": {
-    "state": "in",
+    "state": "post",
     "venue": "Weserstadion",
     "teams": {
       "home": {
@@ -15572,7 +15572,7 @@
         "team_id": "131",
         "team_name": "Bayer Leverkusen",
         "ht_score": 1,
-        "ft_score": 2
+        "ft_score": 3
       }
     },
     "form_and_rest": {
@@ -15649,32 +15649,38 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
-    "home_red_cards": 0,
+    "red_cards": [
+      {
+        "side": "home",
+        "minute": 74,
+        "player": "Marco Friedl"
+      }
+    ],
+    "home_red_cards": 1,
     "away_red_cards": 0,
-    "earliest_red_minute": null,
+    "earliest_red_minute": 74,
     "is_early_red_tainted": false,
     "espn_event_id": "401884702",
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-14 02:30",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:57"
   },
   "401875520": {
-    "state": "in",
+    "state": "post",
     "venue": "Johan Cruijff Arena",
     "teams": {
       "home": {
         "team_id": "139",
         "team_name": "Ajax Amsterdam",
         "ht_score": 1,
-        "ft_score": 1
+        "ft_score": 2
       },
       "away": {
         "team_id": "3736",
         "team_name": "SC Cambuur",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -15756,32 +15762,38 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 84,
+        "player": "Ismaël Baouf"
+      }
+    ],
     "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
+    "away_red_cards": 1,
+    "earliest_red_minute": 84,
     "is_early_red_tainted": false,
     "espn_event_id": "401875520",
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-14 03:00",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:57"
   },
   "401882769": {
-    "state": "pre",
+    "state": "in",
     "venue": "Santiago Bernabéu",
     "teams": {
       "home": {
         "team_id": "86",
         "team_name": "Real Madrid",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 1,
+        "ft_score": 1
       },
       "away": {
         "team_id": "97",
         "team_name": "Osasuna",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -15832,19 +15844,19 @@
       },
       "away": {
         "confirmed": true,
-        "formation": "3-4-2-1",
+        "formation": "5-3-2",
         "starters": [
           "#1 Sergio Herrera(G)",
           "#24 Alejandro Catena(CD)",
           "#5 Jorge Herrando(CD-L)",
           "#22 Enzo Boyomo(CD-R)",
-          "#6 Lucas Torró(CM-L)",
+          "#15 Diego Rico(LB)",
+          "#19 Valentin Rosier(RB)",
+          "#6 Lucas Torró(CM)",
+          "#10 Aimar Oroz(CM-L)",
           "#7 Jon Moncayola(CM-R)",
-          "#15 Diego Rico(LM)",
-          "#19 Valentin Rosier(RM)",
-          "#17 Ante Budimir(F)",
           "#18 Raúl Moro(CF-L)",
-          "#10 Aimar Oroz(CF-R)"
+          "#17 Ante Budimir(CF-R)"
         ],
         "bench": [
           "#29 Asier Osambela(SUB)",
@@ -15864,16 +15876,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
-    "home_red_cards": 0,
+    "red_cards": [
+      {
+        "side": "home",
+        "minute": 23,
+        "player": "Goal! Real Madrid 1, Osasuna 0. Kylian Mbappé (Real Madrid) converts the penalty with a right footed shot to the bottom left corner."
+      }
+    ],
+    "home_red_cards": 1,
     "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "earliest_red_minute": 23,
+    "is_early_red_tainted": true,
     "espn_event_id": "401882769",
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-14 04:00",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:56"
   },
   "401875028": {
     "state": "in",
@@ -15883,13 +15901,13 @@
         "team_id": "114",
         "team_name": "Napoli",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 1
       },
       "away": {
         "team_id": "103",
         "team_name": "AC Milan",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -15907,18 +15925,18 @@
     "lineups": {
       "home": {
         "confirmed": true,
-        "formation": "3-4-3",
+        "formation": "3-4-2-1",
         "starters": [
           "#32 Vanja Milinkovic-Savic(G)",
           "#13 Amir Rrahmani(CD)",
           "#17 Mathías Olivera(CD-L)",
           "#31 Sam Beukema(CD-R)",
-          "#8 Scott McTominay(CM-L)",
-          "#11 Kevin De Bruyne(CM-R)",
+          "#6 Billy Gilmour(CM-L)",
+          "#8 Scott McTominay(CM-R)",
           "#70 Noa Lang(LM)",
           "#22 Giovanni Di Lorenzo(RM)",
           "#19 Rasmus Højlund(F)",
-          "#6 Billy Gilmour(CF-L)",
+          "#11 Kevin De Bruyne(CF-L)",
           "#23 Giovane(CF-R)"
         ],
         "bench": [
@@ -15946,8 +15964,8 @@
           "#5 Koni De Winter(CD)",
           "#31 Strahinja Pavlovic(CD-L)",
           "#34 Mario Gila(CD-R)",
-          "#14 Luka Modric(CM-L)",
-          "#80 Yunus Musah(CM-R)",
+          "#80 Yunus Musah(CM-L)",
+          "#14 Luka Modric(CM-R)",
           "#22 Diego Moreira(LM)",
           "#23 Fikayo Tomori(RM)",
           "#9 Gonçalo Ramos(F)",
@@ -15980,7 +15998,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-14 03:45",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:56"
   },
   "401876368": {
     "state": "in",
@@ -15989,14 +16007,14 @@
       "home": {
         "team_id": "167",
         "team_name": "Lyon",
-        "ht_score": 0,
-        "ft_score": 0
+        "ht_score": 1,
+        "ft_score": 1
       },
       "away": {
         "team_id": "176",
         "team_name": "Marseille",
-        "ht_score": 0,
-        "ft_score": 0
+        "ht_score": 2,
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -16018,11 +16036,11 @@
         "starters": [
           "#1 Dominik Greif(G)",
           "#19 Moussa Niakhaté(CD)",
-          "#16 Abner(CD-L)",
+          "#3 Nicolás Tagliafico(CD-L)",
           "#20 Felix Bacher(CD-R)",
           "#8 Corentin Tolisso(CM-L)",
           "#6 Tanner Tessmann(CM-R)",
-          "#3 Nicolás Tagliafico(LM)",
+          "#16 Abner(LM)",
           "#13 Zachary Athekame(RM)",
           "#18 Khalis Merah(F)",
           "#11 Keito Nakamura(CF-L)",
@@ -16073,16 +16091,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 35,
+        "player": "Goal! Lyon 1, Marseille 2. Amine Gouiri (Marseille) converts the penalty with a right footed shot to the bottom left corner."
+      }
+    ],
     "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "away_red_cards": 1,
+    "earliest_red_minute": 35,
+    "is_early_red_tainted": true,
     "espn_event_id": "401876368",
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-14 03:45",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:57"
   },
   "401875032": {
     "state": "pre",
@@ -16130,7 +16154,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-15 01:30",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:57"
   },
   "401879205": {
     "state": "pre",
@@ -16178,7 +16202,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-15 04:00",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:57"
   },
   "401882772": {
     "state": "pre",
@@ -16226,7 +16250,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-15 04:00",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:57"
   },
   "401874783": {
     "state": "pre",
@@ -16274,6 +16298,54 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-15 03:45",
-    "updated_at_cst": "2026-12-14 04:00:55"
+    "updated_at_cst": "2026-12-14 05:00:57"
+  },
+  "401892157": {
+    "state": "pre",
+    "venue": "Hindmarsh Stadium",
+    "teams": {
+      "home": {
+        "team_id": "5321",
+        "team_name": "Adelaide United FC",
+        "ht_score": null,
+        "ft_score": null
+      },
+      "away": {
+        "team_id": "5326",
+        "team_name": "Brisbane Roar FC",
+        "ht_score": null,
+        "ft_score": null
+      }
+    },
+    "form_and_rest": {
+      "home": {
+        "form_str": "L-W-L-L-L",
+        "rest_days": 4.0,
+        "prev_was_cup_or_ continental": true
+      },
+      "away": {
+        "form_str": "W-D-W-D-W",
+        "rest_days": 3.1,
+        "prev_was_cup_or_ continental": false
+      }
+    },
+    "lineups": {
+      "home": {
+        "confirmed": false
+      },
+      "away": {
+        "confirmed": false
+      }
+    },
+    "red_cards": [],
+    "home_red_cards": 0,
+    "away_red_cards": 0,
+    "earliest_red_minute": null,
+    "is_early_red_tainted": false,
+    "espn_event_id": "401892157",
+    "league_slug": "aus.1",
+    "league_name": "澳超",
+    "kickoff_cst": "2026-12-15 16:30",
+    "updated_at_cst": "2026-12-14 05:00:57"
   }
 }

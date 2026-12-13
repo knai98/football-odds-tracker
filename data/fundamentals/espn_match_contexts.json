@@ -14925,7 +14925,7 @@
     "updated_at_cst": "2026-12-14 02:01:00"
   },
   "401879208": {
-    "state": "in",
+    "state": "post",
     "venue": "Coventry Building Society Arena",
     "teams": {
       "home": {
@@ -14938,7 +14938,7 @@
         "team_id": "362",
         "team_name": "Aston Villa",
         "ht_score": 2,
-        "ft_score": 3
+        "ft_score": 6
       }
     },
     "form_and_rest": {
@@ -15024,10 +15024,10 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-14 00:30",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401874761": {
-    "state": "in",
+    "state": "post",
     "venue": "Ennio Tardini",
     "teams": {
       "home": {
@@ -15129,17 +15129,17 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-14 01:00",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401884707": {
-    "state": "in",
+    "state": "post",
     "venue": "PreZero Arena",
     "teams": {
       "home": {
         "team_id": "7911",
         "team_name": "TSG Hoffenheim",
         "ht_score": 1,
-        "ft_score": 2
+        "ft_score": 3
       },
       "away": {
         "team_id": "132",
@@ -15237,10 +15237,10 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-14 00:30",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401876369": {
-    "state": "in",
+    "state": "post",
     "venue": "Roazhon Park",
     "teams": {
       "home": {
@@ -15339,7 +15339,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-14 00:15",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401882768": {
     "state": "in",
@@ -15348,8 +15348,8 @@
       "home": {
         "team_id": "89",
         "team_name": "Real Sociedad",
-        "ht_score": 0,
-        "ft_score": 0
+        "ht_score": 1,
+        "ft_score": 2
       },
       "away": {
         "team_id": "2922",
@@ -15434,16 +15434,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
-    "home_red_cards": 0,
+    "red_cards": [
+      {
+        "side": "home",
+        "minute": 63,
+        "player": "Goal! Real Sociedad 2, Getafe 0. Mikel Oyarzabal (Real Sociedad) converts the penalty with a left footed shot to the centre of the goal."
+      }
+    ],
+    "home_red_cards": 1,
     "away_red_cards": 0,
-    "earliest_red_minute": null,
+    "earliest_red_minute": 63,
     "is_early_red_tainted": false,
     "espn_event_id": "401882768",
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-14 01:30",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401879207": {
     "state": "pre",
@@ -15476,10 +15482,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#1 Dean Henderson(G)",
+          "#26 Chris Richards(D)",
+          "#6 Jaydee Canvot(D)",
+          "#5 Axel Disasi(D)",
+          "#10 Yéremy Pino(M)",
+          "#30 Óscar Mingueza(M)",
+          "#18 Daichi Kamada(M)",
+          "#24 Darío Osorio(M)",
+          "#20 Adam Wharton(M)",
+          "#33 Ben Chilwell(M)",
+          "#14 Jean-Philippe Mateta(F)"
+        ],
+        "bench": [
+          "#31 Remi Matthews(SUB)",
+          "#9 Eddie Nketiah(SUB)",
+          "#17 Takehiro Tomiyasu(SUB)",
+          "#22 Jørgen Strand Larsen(SUB)",
+          "#8 Jefferson Lerma(SUB)",
+          "#19 Will Hughes(SUB)",
+          "#25 Anan Khalaili(SUB)",
+          "#23 Quinten Timber(SUB)",
+          "#11 Dwight McNeil(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Senne Lammens(G)",
+          "#23 Luke Shaw(D)",
+          "#26 Ayden Heaven(D)",
+          "#5 Harry Maguire(D)",
+          "#2 Diogo Dalot(D)",
+          "#8 Bruno Fernandes(M)",
+          "#19 Bryan Mbeumo(M)",
+          "#7 Mason Mount(M)",
+          "#18 Youri Tielemans(M)",
+          "#17 Andrey Santos(M)",
+          "#11 Joshua Zirkzee(F)"
+        ],
+        "bench": [
+          "#57 Daniel Armer(SUB)",
+          "#31 Shea Lacey(SUB)",
+          "#37 Kobbie Mainoo(SUB)",
+          "#13 Patrick Dorgu(SUB)",
+          "#41 Harry Amass(SUB)",
+          "#16 Amad Diallo(SUB)",
+          "#3 Noussair Mazraoui(SUB)",
+          "#12 Karl Darlow(SUB)",
+          "#9 Marcus Rashford(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15491,23 +15551,23 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-14 03:00",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401884702": {
-    "state": "pre",
+    "state": "in",
     "venue": "Weserstadion",
     "teams": {
       "home": {
         "team_id": "137",
         "team_name": "Werder Bremen",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "131",
         "team_name": "Bayer Leverkusen",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 1,
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -15528,16 +15588,16 @@
         "formation": "4-2-3-1",
         "starters": [
           "#1 Karl Hein(G)",
-          "#32 Marco Friedl(D)",
-          "#5 Amos Pieper(D)",
-          "#13 Arthur(D)",
-          "#33 Mick Schmetgens(D)",
-          "#18 Eren Dinkci(M)",
-          "#20 Chuki(M)",
-          "#44 Youri Regeer(M)",
-          "#15 Ludovit Reis(M)",
-          "#17 Marco Grüll(M)",
-          "#10 Niclas Füllkrug(F)"
+          "#32 Marco Friedl(CD-L)",
+          "#5 Amos Pieper(CD-R)",
+          "#33 Mick Schmetgens(LB)",
+          "#13 Arthur(RB)",
+          "#20 Chuki(AM)",
+          "#44 Youri Regeer(LM)",
+          "#15 Ludovit Reis(RM)",
+          "#10 Niclas Füllkrug(F)",
+          "#17 Marco Grüll(AM-L)",
+          "#18 Eren Dinkci(AM-R)"
         ],
         "bench": [
           "#34 Darwin Kaan Soylu(SUB)",
@@ -15558,16 +15618,16 @@
         "formation": "4-2-3-1",
         "starters": [
           "#1 Mark Flekken(G)",
-          "#4 Jarell Quansah(D)",
-          "#3 Miguel Gutiérrez(D)",
-          "#5 Loïc Badé(D)",
-          "#12 Edmond Tapsoba(D)",
-          "#24 Aleix García(M)",
-          "#30 Ibrahim Maza(M)",
-          "#19 Moussa Diaby(M)",
-          "#9 Afonso Moreira(M)",
-          "#6 Ezequiel Fernández(M)",
-          "#35 Christian Kofane(F)"
+          "#12 Edmond Tapsoba(CD-L)",
+          "#5 Loïc Badé(CD-R)",
+          "#3 Miguel Gutiérrez(LB)",
+          "#4 Jarell Quansah(RB)",
+          "#30 Ibrahim Maza(AM)",
+          "#24 Aleix García(LM)",
+          "#6 Ezequiel Fernández(RM)",
+          "#35 Christian Kofane(F)",
+          "#9 Afonso Moreira(AM-L)",
+          "#19 Moussa Diaby(AM-R)"
         ],
         "bench": [
           "#14 Patrik Schick(SUB)",
@@ -15593,7 +15653,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-14 02:30",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401875520": {
     "state": "pre",
@@ -15626,10 +15686,69 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#26 Maarten Paes(G)",
+          "#15 Youri Baas(CD-L)",
+          "#30 Aaron Bouwman(CD-R)",
+          "#2 Lucas Rosa(LB)",
+          "#3 Anton Gaaei(RB)",
+          "#4 Sofyan Amrabat(CM)",
+          "#8 Julian Brandt(LM)",
+          "#18 Davy Klaassen(RM)",
+          "#99 Tolu Arokodare(F)",
+          "#10 Oscar Gloukh(LF)",
+          "#43 Rayane Bounida(RF)"
+        ],
+        "bench": [
+          "#6 Thilo Kehrer(SUB)",
+          "#7 Simon Adingra(SUB)",
+          "#20 Oliver Edvardsen(SUB)",
+          "#67 Mohamed Abdalla(SUB)",
+          "#12 Caio Henrique(SUB)",
+          "#28 Yves Bissouma(SUB)",
+          "#68 Abdellah Ouazane(SUB)",
+          "#49 Diego Pugno(SUB)",
+          "#22 Joeri Heerkens(SUB)",
+          "#21 Jofre Torrents(SUB)",
+          "#11 Viktor Tsygankov(SUB)",
+          "#51 Charlie Setford(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Thijs Jansen(G)",
+          "#14 Billy Van Duijl(CD-L)",
+          "#4 Ismaël Baouf(CD-R)",
+          "#28 Morgan Costarelli(LB)",
+          "#2 Devid Eugene Bouah(RB)",
+          "#10 Rafik El Arguioui(AM)",
+          "#33 Mathieu Maertens(LM)",
+          "#20 Daan Visser(RM)",
+          "#13 Nicolas Binder(F)",
+          "#29 Iwan Henstra(AM-L)",
+          "#30 Jason Ceka(AM-R)"
+        ],
+        "bench": [
+          "#5 Wout Asselman(SUB)",
+          "#16 Rik Mulders(SUB)",
+          "#22 Luca Plogmann(SUB)",
+          "#24 Matthijs Kalisvaart(SUB)",
+          "#45 Buddy Vogelzang(SUB)",
+          "#23 Lucas Jetten(SUB)",
+          "#17 Ethan Apkakou(SUB)",
+          "#7 Sami Bouhoudane(SUB)",
+          "#42 Reen Zandstra(SUB)",
+          "#27 Wiebe Kooistra(SUB)",
+          "#15 Fabian Kvam(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15641,7 +15760,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-14 03:00",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401882769": {
     "state": "pre",
@@ -15689,7 +15808,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-14 04:00",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401875028": {
     "state": "pre",
@@ -15722,10 +15841,69 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#23 Giovane(SUB)",
+          "#32 Vanja Milinkovic-Savic(SUB)",
+          "#17 Mathías Olivera(SUB)",
+          "#6 Billy Gilmour(SUB)",
+          "#13 Amir Rrahmani(SUB)",
+          "#31 Sam Beukema(SUB)",
+          "#8 Scott McTominay(SUB)",
+          "#11 Kevin De Bruyne(SUB)",
+          "#22 Giovanni Di Lorenzo(SUB)",
+          "#19 Rasmus Højlund(SUB)",
+          "#70 Noa Lang(SUB)"
+        ],
+        "bench": [
+          "#37 Leonardo Spinazzola(SUB)",
+          "#12 Claudio Pugliese(SUB)",
+          "#99 Frank Anguissa(SUB)",
+          "#2 Costantino Favasuli(SUB)",
+          "#21 Matteo Politano(SUB)",
+          "#5 Benoît Badiashile(SUB)",
+          "#68 Stanislav Lobotka(SUB)",
+          "#35 Luca Marianucci(SUB)",
+          "#16 Rafa Marín(SUB)",
+          "#20 Lorenzo Lucca(SUB)",
+          "#27 Alisson Santos(SUB)",
+          "#14 Nikita Contini(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#16 Mike Maignan(G)",
+          "#5 Koni De Winter(D)",
+          "#31 Strahinja Pavlovic(D)",
+          "#34 Mario Gila(D)",
+          "#14 Luka Modric(M)",
+          "#80 Yunus Musah(M)",
+          "#11 Christian Pulisic(M)",
+          "#23 Fikayo Tomori(M)",
+          "#20 Omari Hutchinson(M)",
+          "#22 Diego Moreira(M)",
+          "#9 Gonçalo Ramos(F)"
+        ],
+        "bench": [
+          "#28 Christian Comotto(SUB)",
+          "#96 Lorenzo Torriani(SUB)",
+          "#40 Lorenzo Ossola(SUB)",
+          "#13 Sankhoun Diawara(SUB)",
+          "#37 Matteo Pittarella(SUB)",
+          "#33 Davide Bartesaghi(SUB)",
+          "#35 Valeri Vladimirov(SUB)",
+          "#70 Alphadjo Cissè(SUB)",
+          "#73 Francesco Camarda(SUB)",
+          "#30 Ardon Jashari(SUB)",
+          "#42 Filippo Terracciano(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15737,7 +15915,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-14 03:45",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401876368": {
     "state": "pre",
@@ -15785,7 +15963,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2026-12-14 03:45",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401875032": {
     "state": "pre",
@@ -15833,7 +16011,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-15 01:30",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401879205": {
     "state": "pre",
@@ -15881,7 +16059,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-15 04:00",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401882772": {
     "state": "pre",
@@ -15929,7 +16107,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-15 04:00",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   },
   "401874783": {
     "state": "pre",
@@ -15977,6 +16155,6 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-15 03:45",
-    "updated_at_cst": "2026-12-14 02:01:00"
+    "updated_at_cst": "2026-12-14 03:00:56"
   }
 }

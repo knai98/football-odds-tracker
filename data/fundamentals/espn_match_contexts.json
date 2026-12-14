@@ -15147,14 +15147,14 @@
     "updated_at_cst": "2026-12-14 06:00:54"
   },
   "401875032": {
-    "state": "in",
+    "state": "post",
     "venue": "New Balance Arena",
     "teams": {
       "home": {
         "team_id": "105",
         "team_name": "Atalanta",
         "ht_score": 1,
-        "ft_score": 2
+        "ft_score": 3
       },
       "away": {
         "team_id": "3263",
@@ -15254,7 +15254,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-15 01:30",
-    "updated_at_cst": "2026-12-15 03:01:14"
+    "updated_at_cst": "2026-12-15 04:01:02"
   },
   "401879205": {
     "state": "pre",
@@ -15287,10 +15287,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "5-3-2",
+        "starters": [
+          "#19 Konstantinos Tzolakis(G)",
+          "#15 John Egan(D)",
+          "#3 Ryan Giles(D)",
+          "#2 Lewie Coyle(D)",
+          "#6 Semi Ajayi(D)",
+          "#32 Nobel Mendy(D)",
+          "#29 Lucas Gourna-Douath(M)",
+          "#25 Matt Crooks(M)",
+          "#27 Regan Slater(M)",
+          "#7 Sorba Thomas(F)",
+          "#9 Oliver McBurnie(F)"
+        ],
+        "bench": [
+          "#18 Brooke Norton-Cuffy(SUB)",
+          "#14 Jens Hjerto Dahl(SUB)",
+          "#11 Joe Gelhardt(SUB)",
+          "#28 Ilyas Ansah(SUB)",
+          "#50 Mohamed-Ali Cho(SUB)",
+          "#22 Lucas Herrington(SUB)",
+          "#4 Charlie Hughes(SUB)",
+          "#10 Mohamed Belloumi(SUB)",
+          "#1 Jack Butland(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#31 Antonín Kinsky(G)",
+          "#23 Pedro Porro(D)",
+          "#3 Andy Robertson(D)",
+          "#4 Tosin Adarabioyo(D)",
+          "#37 Micky van de Ven(D)",
+          "#68 Luca Williams-Barnett(M)",
+          "#10 James Maddison(M)",
+          "#30 Rodrigo Bentancur(M)",
+          "#14 Archie Gray(M)",
+          "#20 Mohammed Kudus(M)",
+          "#19 Dominic Solanke(F)"
+        ],
+        "bench": [
+          "#46 Luca Gunter(SUB)",
+          "#15 Lucas Bergvall(SUB)",
+          "#13 Destiny Udogie(SUB)",
+          "#11 Mathys Tel(SUB)",
+          "#21 Dejan Kulusevski(SUB)",
+          "#18 Mateus Fernandes(SUB)",
+          "#22 Omar Marmoush(SUB)",
+          "#8 Conor Gallagher(SUB)",
+          "#5 Marcos Senesi(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15302,7 +15356,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-15 04:00",
-    "updated_at_cst": "2026-12-15 03:01:14"
+    "updated_at_cst": "2026-12-15 04:01:02"
   },
   "401882772": {
     "state": "pre",
@@ -15410,23 +15464,23 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-15 04:00",
-    "updated_at_cst": "2026-12-15 03:01:14"
+    "updated_at_cst": "2026-12-15 04:01:02"
   },
   "401874783": {
-    "state": "pre",
+    "state": "in",
     "venue": "Allianz Stadium",
     "teams": {
       "home": {
         "team_id": "111",
         "team_name": "Juventus",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "4007",
         "team_name": "Monza",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -15446,17 +15500,17 @@
         "confirmed": true,
         "formation": "3-4-2-1",
         "starters": [
-          "#25 Guglielmo Vicario(SUB)",
-          "#26 Jhon Lucumí(SUB)",
-          "#2 Zeki Çelik(SUB)",
-          "#7 Francisco Conceição(SUB)",
-          "#17 Kerim Alajbegovic(SUB)",
-          "#27 Nick Woltemade(SUB)",
-          "#8 Teun Koopmeiners(SUB)",
-          "#20 Andrea Cambiaso(SUB)",
-          "#15 Pierre Kalulu(SUB)",
-          "#3 Bremer(SUB)",
-          "#22 Weston McKennie(SUB)"
+          "#25 Guglielmo Vicario(G)",
+          "#3 Bremer(CD)",
+          "#26 Jhon Lucumí(CD-L)",
+          "#15 Pierre Kalulu(CD-R)",
+          "#8 Teun Koopmeiners(CM-L)",
+          "#22 Weston McKennie(CM-R)",
+          "#20 Andrea Cambiaso(LM)",
+          "#2 Zeki Çelik(RM)",
+          "#27 Nick Woltemade(F)",
+          "#17 Kerim Alajbegovic(CF-L)",
+          "#7 Francisco Conceição(CF-R)"
         ],
         "bench": [
           "#13 Jérémie Boga(SUB)",
@@ -15476,7 +15530,38 @@
         "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#20 Demba Thiam(G)",
+          "#4 Jan Ziólkowski(CD)",
+          "#44 Andrea Carboni(CD-L)",
+          "#60 Eddy Kouadio(CD-R)",
+          "#32 Matteo Pessina(CM-L)",
+          "#21 Leonardo Colombo(CM-R)",
+          "#7 Ricardo Mangas(LM)",
+          "#27 Idrissa Touré(RM)",
+          "#9 Gustavo Varela(F)",
+          "#46 Jay Robinson(CF-L)",
+          "#47 Dany Mota(CF-R)"
+        ],
+        "bench": [
+          "#10 Patrick Cutrone(SUB)",
+          "#24 Adam Bakoune(SUB)",
+          "#6 Valentin Antov(SUB)",
+          "#5 Yvan Maye(SUB)",
+          "#8 Manga Foe Ondoa(SUB)",
+          "#2 Saba Goglichidze(SUB)",
+          "#28 Andrea Colpani(SUB)",
+          "#43 Aljaz Strajnar(SUB)",
+          "#22 Exequiel Zeballos(SUB)",
+          "#90 Michael Folorunsho(SUB)",
+          "#14 Ebenezer Akinsanmiro(SUB)",
+          "#80 Mathis Mout(SUB)",
+          "#1 Noel Törnqvist(SUB)"
+        ],
+        "bench_count": 13,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15488,7 +15573,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-15 03:45",
-    "updated_at_cst": "2026-12-15 03:01:14"
+    "updated_at_cst": "2026-12-15 04:01:02"
   },
   "401892157": {
     "state": "pre",
@@ -15536,6 +15621,6 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-15 16:30",
-    "updated_at_cst": "2026-12-15 03:01:14"
+    "updated_at_cst": "2026-12-15 04:01:02"
   }
 }

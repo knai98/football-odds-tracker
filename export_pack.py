@@ -31,6 +31,7 @@ from config import (
 )
 from fetch_correct_score import SCORE_COLUMNS
 from fetch_fundamentals import teams_match
+from team_names_zh import translate_team_name
 from fetch_oddssafari import pick_benchmark_bookmaker
 from generate_brief import (
     SCORE_COL_LABEL,
@@ -86,7 +87,9 @@ def filter_target_matches(
         ko_str = str(m.get("kickoff_cst") or "")
         h_name = str(m.get("home_team") or "")
         a_name = str(m.get("away_team") or "")
-        pair_lower = f"{h_name} {a_name}".lower()
+        h_zh = translate_team_name(h_name, "football")
+        a_zh = translate_team_name(a_name, "football")
+        pair_lower = f"{h_name} {a_name} {h_zh} {a_zh}".lower()
 
         if lg_tokens and not any(tok in lg_name or lg_name in tok for tok in lg_tokens):
             continue

@@ -56,6 +56,7 @@ from fetch_oddssafari import (
     request_json,
 )
 from odds_math import remove_margin_power, summarize_two_way_consensus
+from team_names_zh import translate_team_name
 
 CN_TZ = timezone(timedelta(hours=8))
 
@@ -514,6 +515,8 @@ def build_nba_enriched_and_brief(
             for bk in all_bks
         ]
 
+        h_zh = translate_team_name(m["home_team"], "nba")
+        a_zh = translate_team_name(m["away_team"], "nba")
         cards.append(
             {
                 "event_id": eid,
@@ -521,6 +524,8 @@ def build_nba_enriched_and_brief(
                 "kickoff_cst": m["kickoff_cst"],
                 "home_team": m["home_team"],
                 "away_team": m["away_team"],
+                "home_team_zh": h_zh,
+                "away_team_zh": a_zh,
                 "consensus": cons,
                 "open_consensus": open_cons,
                 "spread_line": m_sp.get("main_line", ""),
@@ -550,12 +555,12 @@ def build_nba_enriched_and_brief(
         if sharp_r["has_alert"]:
             tags.append("🎯领防")
         md_lines.append(
-            f"| {m['kickoff_cst']} | {m['home_team']} vs {m['away_team']} | {c_str} | {m_sp.get('main_line') or '—'} | {m_ou.get('main_line') or '—'} | {' '.join(tags) or '—'} |"
+            f"| {m['kickoff_cst']} | {h_zh} vs {a_zh} | {c_str} | {m_sp.get('main_line') or '—'} | {m_ou.get('main_line') or '—'} | {' '.join(tags) or '—'} |"
         )
 
     md_lines.append("")
     for idx, c in enumerate(cards, 1):
-        md_lines.append(f"### {idx}. {c['home_team']} vs {c['away_team']}（`{c['kickoff_cst']}`）")
+        md_lines.append(f"### {idx}. {c.get('home_team_zh') or c['home_team']} vs {c.get('away_team_zh') or c['away_team']}（`{c['kickoff_cst']}`）")
         if c["home_standing"] and c["away_standing"]:
             hs, as_ = c["home_standing"], c["away_standing"]
             md_lines.append(

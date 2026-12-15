@@ -375,7 +375,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           <div class="card-top">
             <div class="match-title">
               <span class="league-pill">${m.league_name}</span>
-              <span>${m.home_team} vs ${m.away_team}</span>
+              <span>${m.home_team_zh || m.home_team} vs ${m.away_team_zh || m.away_team}</span>
               ${badges.join('')}
             </div>
             <div style="font-size:0.86rem;font-weight:600;color:var(--accent);">${m.kickoff_cst}</div>
@@ -430,7 +430,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       const q = document.getElementById('team-search').value.trim().toLowerCase();
       const filtered = matches.filter(m => {
         if (lg !== 'ALL' && m.league_name !== lg) return false;
-        if (q && !(`${m.home_team} ${m.away_team}`.toLowerCase().includes(q))) return false;
+        if (q && !(`${m.home_team} ${m.away_team} ${m.home_team_zh || ''} ${m.away_team_zh || ''}`.toLowerCase().includes(q))) return false;
         if (activeFilters.has('core') && !m.is_core) return false;
         if (activeFilters.has('steam') && !(m.steam_radar && m.steam_radar.has_alert)) return false;
         if (activeFilters.has('sharp') && !(m.sharp_radar && m.sharp_radar.has_alert)) return false;
@@ -530,7 +530,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           <div class="card-top">
             <div class="match-title">
               <span class="league-pill">NBA</span>
-              <span>${m.home_team} vs ${m.away_team}</span>
+              <span>${m.home_team_zh || m.home_team} vs ${m.away_team_zh || m.away_team}</span>
               ${badges.join('')}
             </div>
             <div style="font-size:0.86rem;font-weight:600;color:var(--accent);">${m.kickoff_cst}</div>
@@ -562,7 +562,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     function applyNbaFilters() {
       const q = document.getElementById('nba-search').value.trim().toLowerCase();
       const filtered = nbaMatches.filter(m => {
-        if (q && !(`${m.home_team} ${m.away_team}`.toLowerCase().includes(q))) return false;
+        if (q && !(`${m.home_team} ${m.away_team} ${m.home_team_zh || ''} ${m.away_team_zh || ''}`.toLowerCase().includes(q))) return false;
         if (nbaFilters.has('steam') && !(m.steam_radar && m.steam_radar.has_alert)) return false;
         if (nbaFilters.has('sharp') && !(m.sharp_radar && m.sharp_radar.has_alert)) return false;
         if (nbaFilters.has('b2b') && !(m.home_b2b || m.away_b2b)) return false;

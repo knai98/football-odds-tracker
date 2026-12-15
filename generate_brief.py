@@ -45,6 +45,7 @@ from storage_db import (
     get_archive_overview_stats,
     query_similar_pattern_stats,
 )
+from team_names_zh import translate_team_name
 
 CN_TZ = timezone(timedelta(hours=8))
 
@@ -677,8 +678,10 @@ def render_markdown_brief(
             if a["sharp_radar"].get("has_alert"):
                 badges.append(f"🎯领防+{a['sharp_radar']['max_lead']*100:.1f}%")
             badge_str = " ".join(badges) if badges else "—"
+            h_zh = translate_team_name(m["home_team"], "football")
+            a_zh = translate_team_name(m["away_team"], "football")
             lines.append(
-                f"| {kickoff} | {m['league_name']} | {m['home_team']} vs {m['away_team']} | {cons_str} | {ah_l} | {ou_l} | {badge_str} |"
+                f"| {kickoff} | {m['league_name']} | {h_zh} vs {a_zh} | {cons_str} | {ah_l} | {ou_l} | {badge_str} |"
             )
     lines.append("")
     lines.append("---")
@@ -827,7 +830,9 @@ def render_markdown_brief(
             cons = a["latest_consensus"]
             venue_str = f" ｜ 场地：`{a['espn_context']['venue']}`" if (a.get("espn_context") and a["espn_context"].get("venue")) else ""
 
-            lines.append(f"#### {seq}. {m['league_name']} · {m['home_team']} vs {m['away_team']}")
+            h_zh = translate_team_name(m["home_team"], "football")
+            a_zh = translate_team_name(m["away_team"], "football")
+            lines.append(f"#### {seq}. {m['league_name']} · {h_zh} vs {a_zh}")
             lines.append("")
             lines.append(f"- 开球：北京时间 `{m['kickoff_cst']}`（EventID: `{m['event_id']}`）{venue_str}。")
 
@@ -1036,6 +1041,8 @@ def build_dashboard_payload(
                 "kickoff_cst": m["kickoff_cst"],
                 "home_team": m["home_team"],
                 "away_team": m["away_team"],
+                "home_team_zh": translate_team_name(m["home_team"], "football"),
+                "away_team_zh": translate_team_name(m["away_team"], "football"),
                 "venue": (a.get("espn_context") or {}).get("venue", ""),
                 "open_consensus": a["open_consensus"],
                 "consensus": a["latest_consensus"],

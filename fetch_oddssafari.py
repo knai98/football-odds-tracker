@@ -431,7 +431,7 @@ def fetch_league_upcoming_events(
     events_out: List[Dict[str, Any]] = []
     seen_ids = set()
     grouped = payload.get("EventsGroupDate") or {}
-    if isinstance(grouped, list):
+    if not isinstance(grouped, dict):
         return []
 
     for _, day_block in grouped.items():

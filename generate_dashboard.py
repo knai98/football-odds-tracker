@@ -49,6 +49,22 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     }
     h1 { font-size: 1.45rem; font-weight: 700; letter-spacing: 0.3px; }
     .sub { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
+    .sport-tabs {
+      display: flex; gap: 10px; margin-bottom: 16px;
+    }
+    .sport-tab {
+      background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px 20px; font-size: 0.96rem; font-weight: 700;
+      cursor: pointer; transition: all 0.15s;
+    }
+    .sport-tab.active {
+      background: rgba(56, 189, 248, 0.16); color: var(--accent); border-color: var(--accent);
+    }
+    .b-b2b { background: rgba(244, 63, 94, 0.22); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.45); }
+    .inj-box {
+      font-size: 0.79rem; color: #e2e8f0; background: #0f172a;
+      border-left: 3px solid #818cf8; padding: 6px 10px; border-radius: 4px; margin-top: 8px;
+    }
     .kpi-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       gap: 12px; margin-bottom: 18px;
@@ -148,28 +164,55 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         <h1>足球实时盘口与微观异动研判台</h1>
         <div class="sub" id="meta-subtitle">加载中...</div>
       </div>
-      <div class="sub">去水共识演化 · 机构极值领防 · 交易所挂单深度 · 原生xG事实 · 11v11 历史回测（不含主观推荐）</div>
+      <div class="sub">足球 / NBA 双专区 · 去水共识演化 · 机构极值领防 · 伤病与背靠背 · 11v11 历史回测（不含主观推荐）</div>
     </header>
 
-    <div class="kpi-grid" id="kpi-grid"></div>
-
-    <div class="toolbar">
-      <select id="league-filter"><option value="ALL">全部联赛</option></select>
-      <input type="search" id="team-search" placeholder="搜索主客队名..." />
-      <span class="chip" data-filter="core">仅核心精加工联赛</span>
-      <span class="chip" data-filter="steam">🔥 强势去水变盘 (≥3% / 跨线)</span>
-      <span class="chip" data-filter="sharp">🎯 机构极值领防 (≥2.2%)</span>
-      <span class="chip" data-filter="lineup">✅ 已出正式首发</span>
+    <div class="sport-tabs">
+      <button class="sport-tab active" id="tab-football" onclick="switchSport('football')">⚽ 足球专区</button>
+      <button class="sport-tab" id="tab-nba" onclick="switchSport('nba')">🏀 NBA 专区</button>
     </div>
 
-    <div class="cards" id="cards-root"></div>
+    <div id="section-football">
+      <div class="kpi-grid" id="kpi-grid"></div>
+      <div class="toolbar">
+        <select id="league-filter"><option value="ALL">全部联赛</option></select>
+        <input type="search" id="team-search" placeholder="搜索主客队名..." />
+        <span class="chip" data-filter="core">仅核心精加工联赛</span>
+        <span class="chip" data-filter="steam">🔥 强势去水变盘 (≥3% / 跨线)</span>
+        <span class="chip" data-filter="sharp">🎯 机构极值领防 (≥2.2%)</span>
+        <span class="chip" data-filter="lineup">✅ 已出正式首发</span>
+      </div>
+      <div class="cards" id="cards-root"></div>
+    </div>
+
+    <div id="section-nba" style="display:none;">
+      <div class="kpi-grid" id="nba-kpi-grid"></div>
+      <div class="toolbar">
+        <input type="search" id="nba-search" placeholder="搜索 NBA 球队..." />
+        <span class="chip nba-chip" data-nbafilter="steam">🔥 强势变盘 / 跨线</span>
+        <span class="chip nba-chip" data-nbafilter="sharp">🎯 机构极值领防</span>
+        <span class="chip nba-chip" data-nbafilter="b2b">⚡ 背靠背 (B2B)</span>
+        <span class="chip nba-chip" data-nbafilter="inj">🏥 含官方伤病</span>
+      </div>
+      <div class="cards" id="nba-cards-root"></div>
+    </div>
   </div>
 
   <script id="dashboard-data" type="application/json">__PAYLOAD_JSON__</script>
   <script>
     const DATA = JSON.parse(document.getElementById('dashboard-data').textContent || '{}');
     const matches = DATA.matches || [];
+    const nbaData = DATA.nba || { matches: [] };
+    const nbaMatches = nbaData.matches || [];
     const activeFilters = new Set();
+    const nbaFilters = new Set();
+
+    function switchSport(sp) {
+      document.getElementById('section-football').style.display = sp === 'football' ? 'block' : 'none';
+      document.getElementById('section-nba').style.display = sp === 'nba' ? 'block' : 'none';
+      document.getElementById('tab-football').classList.toggle('active', sp === 'football');
+      document.getElementById('tab-nba').classList.toggle('active', sp === 'nba');
+    }
 
     function pct(v) { return v != null ? (v * 100).toFixed(1) + '%' : '—'; }
     function num(v) { return v != null && v !== '' ? Number(v).toFixed(2) : '—'; }
@@ -400,7 +443,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         : '<div class="empty">当前筛选条件下暂无匹配赛事</div>';
     }
 
-    document.querySelectorAll('.chip').forEach(el => {
+    document.querySelectorAll('.chip:not(.nba-chip)').forEach(el => {
       el.addEventListener('click', () => {
         const f = el.dataset.filter;
         if (activeFilters.has(f)) { activeFilters.delete(f); el.classList.remove('active'); }
@@ -411,8 +454,140 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     document.getElementById('league-filter').addEventListener('change', applyFilters);
     document.getElementById('team-search').addEventListener('input', applyFilters);
 
+    function initNbaSection() {
+      document.getElementById('tab-football').textContent = `⚽ 足球专区 (${matches.length})`;
+      document.getElementById('tab-nba').textContent = `🏀 NBA 专区 (${nbaMatches.length})`;
+
+      const nSteam = nbaMatches.filter(m => m.steam_radar && m.steam_radar.has_alert).length;
+      const nSharp = nbaMatches.filter(m => m.sharp_radar && m.sharp_radar.has_alert).length;
+      const nB2b = nbaMatches.filter(m => m.home_b2b || m.away_b2b).length;
+      const nKpis = [
+        { label: 'NBA 待开赛监控场次', val: nbaMatches.length },
+        { label: '🔥 强势变盘 / 让分总分跨线', val: nSteam },
+        { label: '🎯 机构极值领防预警', val: nSharp },
+        { label: '⚡ 涉及背靠背 (B2B) 场次', val: nB2b },
+      ];
+      document.getElementById('nba-kpi-grid').innerHTML = nKpis.map(k => `
+        <div class="kpi"><div class="kpi-label">${k.label}</div><div class="kpi-val">${k.val}</div></div>
+      `).join('');
+    }
+
+    function renderNbaCard(m) {
+      const c = m.consensus || {};
+      const oc = m.open_consensus || {};
+      const st = m.steam_radar || {};
+      const sh = m.sharp_radar || {};
+      const hs = m.home_standing, as = m.away_standing;
+      const badges = [];
+      if (m.home_b2b) badges.push('<span class="badge b-b2b">⚡ 主队背靠背</span>');
+      if (m.away_b2b) badges.push('<span class="badge b-b2b">⚡ 客队背靠背</span>');
+      if (st.has_alert) badges.push('<span class="badge b-steam">🔥 强势变盘</span>');
+      if (sh.has_alert) badges.push(`<span class="badge b-sharp">🎯 领防 +${(sh.max_lead*100).toFixed(1)}%</span>`);
+
+      const rankTxt = (hs && as)
+        ? `主 ${hs.conference}#${hs.seed} (${hs.wins}胜${hs.losses}负, 场均${hs.ppg}/${hs.oppg}, ${hs.streak}) vs 客 ${as.conference}#${as.seed} (${as.wins}胜${as.losses}负, 场均${as.ppg}/${as.oppg}, ${as.streak})`
+        : 'NBA 常规赛 / 杯赛';
+
+      const shiftHtml = (c.fair_home && oc.fair_home) ? `
+        <div class="shift-row">
+          <span>相对基线独赢去水位移：</span>
+          <span>主 ${fmtShift(c.fair_home - oc.fair_home)}</span>
+          <span>客 ${fmtShift(c.fair_away - oc.fair_away)}</span>
+        </div>
+      ` : '';
+
+      const mktBar = c.fair_home ? `
+        <div class="scale-box">
+          <div style="display:flex;justify-content:space-between;">
+            <span>2-Way 独赢去水共识 (${c.count}家, 抽水${pct(c.avg_margin)})</span>
+            <strong>主 ${pct(c.fair_home)} / 客 ${pct(c.fair_away)}</strong>
+          </div>
+          <div class="bar-wrap">
+            <div class="bar-1" style="width:${(c.fair_home*100).toFixed(1)}%"></div>
+            <div class="bar-2" style="width:${(c.fair_away*100).toFixed(1)}%"></div>
+          </div>
+          ${shiftHtml}
+        </div>
+      ` : '<div class="sub">暂无独赢去水共识</div>';
+
+      const fmtInj = list => (list || []).slice(0, 6).map(x => `${x.player}(<strong>${x.status}</strong>${x.reason ? '·'+x.reason : ''})`).join('、');
+      const injHtml = ((m.home_injuries && m.home_injuries.length) || (m.away_injuries && m.away_injuries.length)) ? `
+        <div class="inj-box">
+          🏥 <strong>ESPN 官方伤病</strong>：
+          ${m.home_injuries && m.home_injuries.length ? `<div>主队：${fmtInj(m.home_injuries)}</div>` : ''}
+          ${m.away_injuries && m.away_injuries.length ? `<div>客队：${fmtInj(m.away_injuries)}</div>` : ''}
+        </div>
+      ` : '';
+
+      const steamHtml = st.has_alert ? `<div class="steam-box">🔥 <strong>变盘雷达</strong>：${(st.notes || []).join('；')}</div>` : '';
+      const sharpHtml = sh.has_alert ? `<div class="sharp-box">🎯 <strong>机构领防</strong>：${(sh.notes || []).join('；')}</div>` : '';
+      const bkRows = (m.bookmakers_table || []).map(b => `
+        <tr><td>${b.name}</td><td>${num(b.ml_h)}</td><td>${num(b.ml_a)}</td><td>${num(b.sp_h)}</td><td>${num(b.sp_a)}</td><td>${num(b.ou_o)}</td><td>${num(b.ou_u)}</td></tr>
+      `).join('');
+
+      return `
+        <div class="card">
+          <div class="card-top">
+            <div class="match-title">
+              <span class="league-pill">NBA</span>
+              <span>${m.home_team} vs ${m.away_team}</span>
+              ${badges.join('')}
+            </div>
+            <div style="font-size:0.86rem;font-weight:600;color:var(--accent);">${m.kickoff_cst}</div>
+          </div>
+          <div class="meta-row"><span>${rankTxt}</span></div>
+          <div class="grid-mid">
+            ${mktBar}
+            <div class="odds-pills">
+              <div class="opill">让分主线：<strong>${m.spread_line || '—'}</strong></div>
+              <div class="opill">总分大小分：<strong>${m.total_line || '—'}</strong></div>
+            </div>
+          </div>
+          ${steamHtml}
+          ${sharpHtml}
+          ${injHtml}
+          <details>
+            <summary>展开 NBA 全公司独赢 / 让分 / 总分明细表</summary>
+            <div style="margin-top:10px;overflow-x:auto;">
+              <table>
+                <thead><tr><th>机构</th><th>独赢主</th><th>独赢客</th><th>让分主</th><th>让分客</th><th>大分</th><th>小分</th></tr></thead>
+                <tbody>${bkRows || '<tr><td colspan="7">暂无明细</td></tr>'}</tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+      `;
+    }
+
+    function applyNbaFilters() {
+      const q = document.getElementById('nba-search').value.trim().toLowerCase();
+      const filtered = nbaMatches.filter(m => {
+        if (q && !(`${m.home_team} ${m.away_team}`.toLowerCase().includes(q))) return false;
+        if (nbaFilters.has('steam') && !(m.steam_radar && m.steam_radar.has_alert)) return false;
+        if (nbaFilters.has('sharp') && !(m.sharp_radar && m.sharp_radar.has_alert)) return false;
+        if (nbaFilters.has('b2b') && !(m.home_b2b || m.away_b2b)) return false;
+        if (nbaFilters.has('inj') && !((m.home_injuries && m.home_injuries.length) || (m.away_injuries && m.away_injuries.length))) return false;
+        return true;
+      });
+      document.getElementById('nba-cards-root').innerHTML = filtered.length
+        ? filtered.map(renderNbaCard).join('')
+        : '<div class="empty">当前暂无匹配的 NBA 赛事</div>';
+    }
+
+    document.querySelectorAll('.nba-chip').forEach(el => {
+      el.addEventListener('click', () => {
+        const f = el.dataset.nbafilter;
+        if (nbaFilters.has(f)) { nbaFilters.delete(f); el.classList.remove('active'); }
+        else { nbaFilters.add(f); el.classList.add('active'); }
+        applyNbaFilters();
+      });
+    });
+    document.getElementById('nba-search').addEventListener('input', applyNbaFilters);
+
     initHeaderAndKpis();
     applyFilters();
+    initNbaSection();
+    applyNbaFilters();
   </script>
 </body>
 </html>

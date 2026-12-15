@@ -415,8 +415,35 @@ def export_study_pack(
     db_path: Path = Path(SQLITE_DB_PATH),
     reports_dir: Path = Path(REPORTS_DIR),
 ) -> Tuple[Path, List[Dict[str, Any]]]:
-    """按筛选条件导出零删减全窗口研判底稿，返回 (输出文件路径, 命中的比赛列表)。"""
+    """按筛选条件导出零删减全窗口研判底稿（支持足球各联赛及 NBA 篮球），返回 (输出路径, 命中列表)。"""
     now_cst = datetime.now(CN_TZ)
+    # 若筛选目标为 NBA，自动切换至独立的 NBA 专稿导出通道
+    if leagues_filter and "nba" in leagues_filter.lower():
+        from config import NBA_SNAPSHOT_DIR
+        from fetch_nba import build_nba_enriched_and_brief
+
+        nba_payload = build_nba_enriched_and_brief(
+            nba_snapshot_dir=Path(NBA_SNAPSHOT_DIR),
+            fund_dir=fund_dir,
+            data_dir=data_dir,
+            reports_dir=reports_dir,
+        )
+        nba_matches = nba_payload.get("matches") or []
+        if team_filter:
+            tf = team_filter.lower()
+            nba_matches = [m for m in nba_matches if tf in f"{m['home_team']} {m['away_team']}".lower()]
+        reports_dir.mkdir(parents=True, exist_ok=True)
+        out_p = output_path or (reports_dir / f"ai_pack_NBA_{now_cst.strftime('%Y%m%d_%H%M')}.md")
+        src_brief = reports_dir / "nba_latest_brief.md"
+        base_txt = src_brief.read_text(encoding="utf-8") if src_brief.exists() else "# NBA 研判底稿\n\n暂无数据。\n"
+        slot_lines = [base_txt, "", "## 临场伤停与轮休核验槽位", ""]
+        for m in nba_matches:
+            slot_lines.append(
+                f"- **官方临场出战确认**（`[FLASH_NEWS_SLOT:{m['home_team']} vs {m['away_team']}]`）：待补核最新球星 Questionable 赛前热身状态与首发。"
+            )
+        out_p.write_text("\n".join(slot_lines), encoding="utf-8")
+        return out_p, nba_matches
+
     snapshots = load_recent_snapshots(snapshot_dir, max_windows=48)
     if not snapshots:
         raise RuntimeError("当前 snapshot 目录无快照数据，请先运行 run_pipeline.py。")

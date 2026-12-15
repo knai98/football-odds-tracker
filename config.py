@@ -157,10 +157,18 @@ MAX_RETRIES = 2
 # 数据、数据库、报告与静态看板目录
 DATA_DIR = "data"
 SNAPSHOT_DIR = "data/snapshots"
+NBA_SNAPSHOT_DIR = "data/nba_snapshots"
 FUNDAMENTALS_CACHE_DIR = "data/fundamentals"
 SQLITE_DB_PATH = "data/football_history.db"
 REPORTS_DIR = "reports"
 DOCS_DIR = "docs"
+
+# NBA 独立采集配置（OddsSafari LeagueID=282, ScopeID=204 含加时 + ESPN NBA 公开伤病与榜单）
+NBA_ODDSSAFARI_LEAGUE_ID = 282
+NBA_ODDSSAFARI_SCOPE_ID = 204
+NBA_ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
+NBA_ESPN_SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={event_id}"
+NBA_ESPN_STANDINGS_URL = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
 
 # 自动保留的原始大体积 JSON 快照天数（精华生命周期特征已永久存入 SQLite）
 SNAPSHOT_RETENTION_DAYS = 5

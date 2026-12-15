@@ -40,6 +40,7 @@ from fetch_fundamentals import (
     estimate_match_expected_goals,
     refresh_macro_fundamentals,
 )
+from fetch_nba import run_nba_collection
 from fetch_odds import run_collection as run_espn_odds_collection
 from fetch_oddssafari import run_oddssafari_collection
 from generate_brief import match_espn_context, run_brief_generation
@@ -236,6 +237,16 @@ def execute_pipeline(
             output_dir=data_dir,
             dry_run=dry_run,
         )
+        try:
+            run_nba_collection(
+                lookahead_days=lookahead_days,
+                data_dir=data_dir,
+                fund_dir=fund_dir,
+                reports_dir=reports_dir,
+                dry_run=dry_run,
+            )
+        except Exception as exc:
+            print(f"[警告] NBA 独立采集异常（不影响足球主流程）: {exc}")
     else:
         snapshot = run_oddssafari_collection(
             lookahead_days=1,

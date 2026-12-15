@@ -1129,8 +1129,17 @@ def run_brief_generation(
     latest_path.write_text(md_text, encoding="utf-8")
     daily_path.write_text(md_text, encoding="utf-8")
 
-    # 同步导出结构化 JSON 与静态交互看板（若开启 docs_dir）
+    # 同步导出结构化 JSON 与双专区静态交互看板（足球 + NBA 独立数据）
     dash_payload = build_dashboard_payload(snapshots, cs_index, sm_depth, fund_bundle, db_path=db_path)
+    nba_json_path = data_dir / "latest_nba_enriched.json"
+    if nba_json_path.exists():
+        try:
+            dash_payload["nba"] = json.loads(nba_json_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            dash_payload["nba"] = {"matches": []}
+    else:
+        dash_payload["nba"] = {"matches": []}
+
     data_dir.mkdir(parents=True, exist_ok=True)
     (data_dir / "latest_enriched_matches.json").write_text(
         json.dumps(dash_payload, ensure_ascii=False, indent=2), encoding="utf-8"

@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-16 11:01:29",
+  "updated_at_cst": "2026-12-16 12:01:06",
   "standings": {
     "milwaukee bucks": {
       "display_name": "Milwaukee Bucks",
@@ -45,6 +45,17 @@
       "diff": "-5.5",
       "streak": "W1"
     },
+    "cleveland cavaliers": {
+      "display_name": "Cleveland Cavaliers",
+      "conference": "东",
+      "seed": "11",
+      "wins": "10",
+      "losses": "16",
+      "ppg": "114.8",
+      "oppg": "117.9",
+      "diff": "-3.1",
+      "streak": "L4"
+    },
     "toronto raptors": {
       "display_name": "Toronto Raptors",
       "conference": "东",
@@ -56,21 +67,10 @@
       "diff": "+0.8",
       "streak": "L2"
     },
-    "cleveland cavaliers": {
-      "display_name": "Cleveland Cavaliers",
-      "conference": "东",
-      "seed": "9",
-      "wins": "10",
-      "losses": "15",
-      "ppg": "114.9",
-      "oppg": "117.9",
-      "diff": "-3.0",
-      "streak": "L3"
-    },
     "chicago bulls": {
       "display_name": "Chicago Bulls",
       "conference": "东",
-      "seed": "10",
+      "seed": "9",
       "wins": "10",
       "losses": "15",
       "ppg": "114.5",
@@ -81,7 +81,7 @@
     "indiana pacers": {
       "display_name": "Indiana Pacers",
       "conference": "东",
-      "seed": "11",
+      "seed": "10",
       "wins": "10",
       "losses": "15",
       "ppg": "113.3",
@@ -324,53 +324,133 @@
       "display_name": "San Antonio Spurs",
       "conference": "西",
       "seed": "1",
-      "wins": "21",
+      "wins": "22",
       "losses": "5",
       "ppg": "117.2",
-      "oppg": "106.7",
-      "diff": "+10.5",
-      "streak": "W4"
+      "oppg": "107.0",
+      "diff": "+10.2",
+      "streak": "W5"
     }
   },
   "injuries": {
-    "boston celtics": [
+    "orlando magic": [
       {
-        "player": "Payton Pritchard",
-        "pos": "G",
-        "status": "Day-To-Day",
-        "reason": "Personal"
+        "player": "Noah Penda",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Hamstring Strain"
       },
       {
-        "player": "Derrick White",
-        "pos": "G",
-        "status": "Day-To-Day",
-        "reason": "Rest"
+        "player": "Jonathan Isaac",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Knee Not Specified"
+      },
+      {
+        "player": "Paolo Banchero",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Ankle Sprain"
+      },
+      {
+        "player": "Franz Wagner",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Ankle Sprain"
+      },
+      {
+        "player": "Izaiyah Nelson",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Ankle Surgery"
       }
     ],
-    "washington wizards": [
+    "cleveland cavaliers": [
       {
-        "player": "Alex Sarr",
-        "pos": "C",
+        "player": "Nae'Qwan Tomlin",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Back"
+      }
+    ],
+    "indiana pacers": [
+      {
+        "player": "Johnny Furphy",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Knee"
+      },
+      {
+        "player": "Tyrese Haliburton",
+        "pos": "G",
         "status": "Day-To-Day",
-        "reason": "Foot"
+        "reason": "Calf Soreness"
       },
       {
-        "player": "Tristan Vukcevic",
-        "pos": "F",
+        "player": "Quenton Jackson",
+        "pos": "G",
         "status": "Out",
-        "reason": "Hip Pinched Nerve"
+        "reason": "Foot Fracture"
       },
       {
-        "player": "Justin Champagnie",
-        "pos": "F",
+        "player": "Ben Sheppard",
+        "pos": "G",
         "status": "Out",
-        "reason": "Foot Not Specified"
+        "reason": "Knee"
+      }
+    ],
+    "golden state warriors": [
+      {
+        "player": "Draymond Green",
+        "pos": "F",
+        "status": "Day-To-Day",
+        "reason": "Shoulder"
       },
       {
-        "player": "Jamir Watkins",
+        "player": "Moses Moody",
         "pos": "G",
         "status": "Out",
         "reason": "Knee Surgery"
+      },
+      {
+        "player": "Jimmy Butler III",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Knee Surgery"
+      },
+      {
+        "player": "Kristaps Porzingis",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Illness"
+      }
+    ],
+    "charlotte hornets": [
+      {
+        "player": "Kon Knueppel",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Hamstring Strain"
+      }
+    ],
+    "los angeles clippers": [
+      {
+        "player": "Yanic Konan Niederhauser",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Toe Soreness"
+      },
+      {
+        "player": "Bradley Beal",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Knee Inflammation"
+      },
+      {
+        "player": "Jordan Miller",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Shoulder Surgery"
       }
     ],
     "detroit pistons": [
@@ -431,148 +511,44 @@
         "reason": "Shoulder Surgery"
       }
     ],
-    "indiana pacers": [
+    "boston celtics": [
       {
-        "player": "Johnny Furphy",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Knee"
-      },
-      {
-        "player": "Tyrese Haliburton",
+        "player": "Payton Pritchard",
         "pos": "G",
         "status": "Day-To-Day",
-        "reason": "Calf Soreness"
+        "reason": "Personal"
       },
       {
-        "player": "Quenton Jackson",
+        "player": "Derrick White",
         "pos": "G",
-        "status": "Out",
-        "reason": "Foot Fracture"
-      },
-      {
-        "player": "Ben Sheppard",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Knee"
+        "status": "Day-To-Day",
+        "reason": "Rest"
       }
     ],
-    "golden state warriors": [
+    "washington wizards": [
       {
-        "player": "Draymond Green",
-        "pos": "F",
+        "player": "Alex Sarr",
+        "pos": "C",
         "status": "Day-To-Day",
-        "reason": "Shoulder"
+        "reason": "Foot"
       },
       {
-        "player": "Moses Moody",
+        "player": "Tristan Vukcevic",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Hip Pinched Nerve"
+      },
+      {
+        "player": "Justin Champagnie",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Foot Not Specified"
+      },
+      {
+        "player": "Jamir Watkins",
         "pos": "G",
         "status": "Out",
         "reason": "Knee Surgery"
-      },
-      {
-        "player": "Jimmy Butler III",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Knee Surgery"
-      },
-      {
-        "player": "Kristaps Porzingis",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Illness"
-      }
-    ],
-    "orlando magic": [
-      {
-        "player": "Noah Penda",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Hamstring Strain"
-      },
-      {
-        "player": "Jonathan Isaac",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Knee Not Specified"
-      },
-      {
-        "player": "Paolo Banchero",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Ankle Sprain"
-      },
-      {
-        "player": "Franz Wagner",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Ankle Sprain"
-      },
-      {
-        "player": "Izaiyah Nelson",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Ankle Surgery"
-      }
-    ],
-    "cleveland cavaliers": [
-      {
-        "player": "Nae'Qwan Tomlin",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Back"
-      }
-    ],
-    "brooklyn nets": [
-      {
-        "player": "Day'Ron Sharpe",
-        "pos": "C",
-        "status": "Day-To-Day",
-        "reason": "Knee Soreness"
-      },
-      {
-        "player": "Moritz Wagner",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Knee Soreness"
-      },
-      {
-        "player": "Nolan Traore",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Hamstring Strain"
-      }
-    ],
-    "dallas mavericks": [
-      {
-        "player": "Sergio de Larrea",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Knee Strain"
-      },
-      {
-        "player": "P.J. Washington",
-        "pos": "F",
-        "status": "Day-To-Day",
-        "reason": "Hand Not Specified"
-      },
-      {
-        "player": "Kyrie Irving",
-        "pos": "G",
-        "status": "Day-To-Day",
-        "reason": "Thumb Not Specified"
-      },
-      {
-        "player": "Jett Howard",
-        "pos": "G",
-        "status": "Day-To-Day",
-        "reason": "Knee"
-      },
-      {
-        "player": "Dereck Lively II",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Foot Surgery"
       }
     ],
     "toronto raptors": [
@@ -627,6 +603,58 @@
         "reason": "Hamstring Strain"
       }
     ],
+    "brooklyn nets": [
+      {
+        "player": "Day'Ron Sharpe",
+        "pos": "C",
+        "status": "Day-To-Day",
+        "reason": "Knee Soreness"
+      },
+      {
+        "player": "Moritz Wagner",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Knee Soreness"
+      },
+      {
+        "player": "Nolan Traore",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Hamstring Strain"
+      }
+    ],
+    "dallas mavericks": [
+      {
+        "player": "Sergio de Larrea",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Knee Strain"
+      },
+      {
+        "player": "P.J. Washington",
+        "pos": "F",
+        "status": "Day-To-Day",
+        "reason": "Hand Not Specified"
+      },
+      {
+        "player": "Kyrie Irving",
+        "pos": "G",
+        "status": "Day-To-Day",
+        "reason": "Thumb Not Specified"
+      },
+      {
+        "player": "Jett Howard",
+        "pos": "G",
+        "status": "Day-To-Day",
+        "reason": "Knee"
+      },
+      {
+        "player": "Dereck Lively II",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Foot Surgery"
+      }
+    ],
     "chicago bulls": [
       {
         "player": "Leonard Miller",
@@ -653,114 +681,6 @@
         "pos": "G",
         "status": "Out",
         "reason": "Ankle Sprain"
-      }
-    ],
-    "charlotte hornets": [
-      {
-        "player": "Kon Knueppel",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Hamstring Strain"
-      }
-    ],
-    "los angeles clippers": [
-      {
-        "player": "Yanic Konan Niederhauser",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Toe Soreness"
-      },
-      {
-        "player": "Bradley Beal",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Knee Inflammation"
-      },
-      {
-        "player": "Jordan Miller",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Shoulder Surgery"
-      }
-    ],
-    "oklahoma city thunder": [
-      {
-        "player": "Isaiah Hartenstein",
-        "pos": "C",
-        "status": "Day-To-Day",
-        "reason": "Back Spasms"
-      },
-      {
-        "player": "Jalen Williams",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Leg Fracture"
-      },
-      {
-        "player": "Thomas Sorber",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Knee"
-      },
-      {
-        "player": "Cason Wallace",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Shoulder Surgery"
-      },
-      {
-        "player": "Chet Holmgren",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Knee"
-      }
-    ],
-    "sacramento kings": [
-      {
-        "player": "Keegan Murray",
-        "pos": "F",
-        "status": "Day-To-Day",
-        "reason": "Ankle"
-      },
-      {
-        "player": "Ben Simmons",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Achilles Surgery"
-      }
-    ],
-    "houston rockets": [
-      {
-        "player": "Alperen Sengun",
-        "pos": "C",
-        "status": "Day-To-Day",
-        "reason": "Illness"
-      }
-    ],
-    "milwaukee bucks": [
-      {
-        "player": "Nate Ament",
-        "pos": "F",
-        "status": "Day-To-Day",
-        "reason": "Back Spasms"
-      },
-      {
-        "player": "Jaime Jaquez Jr.",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Ankle Inflammation"
-      },
-      {
-        "player": "Kyle Kuzma",
-        "pos": "F",
-        "status": "Day-To-Day",
-        "reason": "Groin Soreness"
-      },
-      {
-        "player": "Myles Turner",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Knee Sprain"
       }
     ],
     "memphis grizzlies": [
@@ -837,36 +757,38 @@
         "reason": "Groin"
       }
     ],
-    "portland trail blazers": [
+    "houston rockets": [
       {
-        "player": "Damian Lillard",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Calf Soreness"
-      },
-      {
-        "player": "Yang Hansen",
+        "player": "Alperen Sengun",
         "pos": "C",
-        "status": "Out",
-        "reason": "Ankle Sprain"
-      },
-      {
-        "player": "Jrue Holiday",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Shoulder Strain"
-      },
-      {
-        "player": "Toumani Camara",
-        "pos": "F",
         "status": "Day-To-Day",
         "reason": "Illness"
+      }
+    ],
+    "milwaukee bucks": [
+      {
+        "player": "Nate Ament",
+        "pos": "F",
+        "status": "Day-To-Day",
+        "reason": "Back Spasms"
       },
       {
-        "player": "Vit Krejci",
-        "pos": "G",
+        "player": "Jaime Jaquez Jr.",
+        "pos": "F",
         "status": "Out",
-        "reason": "Ankle"
+        "reason": "Ankle Inflammation"
+      },
+      {
+        "player": "Kyle Kuzma",
+        "pos": "F",
+        "status": "Day-To-Day",
+        "reason": "Groin Soreness"
+      },
+      {
+        "player": "Myles Turner",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Knee Sprain"
       }
     ],
     "minnesota timberwolves": [
@@ -915,6 +837,38 @@
         "reason": "Calf Bruise"
       }
     ],
+    "portland trail blazers": [
+      {
+        "player": "Damian Lillard",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Calf Soreness"
+      },
+      {
+        "player": "Yang Hansen",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Ankle Sprain"
+      },
+      {
+        "player": "Jrue Holiday",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Shoulder Strain"
+      },
+      {
+        "player": "Vit Krejci",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Ankle"
+      },
+      {
+        "player": "Shaedon Sharpe",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Knee Surgery"
+      }
+    ],
     "philadelphia 76ers": [
       {
         "player": "Jaylen Brown",
@@ -931,6 +885,52 @@
       {
         "player": "Ariel Hukporti",
         "pos": "C",
+        "status": "Out",
+        "reason": "Achilles Surgery"
+      }
+    ],
+    "oklahoma city thunder": [
+      {
+        "player": "Isaiah Hartenstein",
+        "pos": "C",
+        "status": "Day-To-Day",
+        "reason": "Back Spasms"
+      },
+      {
+        "player": "Jalen Williams",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Leg Fracture"
+      },
+      {
+        "player": "Thomas Sorber",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Knee"
+      },
+      {
+        "player": "Cason Wallace",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Shoulder Surgery"
+      },
+      {
+        "player": "Chet Holmgren",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Knee"
+      }
+    ],
+    "sacramento kings": [
+      {
+        "player": "Keegan Murray",
+        "pos": "F",
+        "status": "Day-To-Day",
+        "reason": "Ankle"
+      },
+      {
+        "player": "Ben Simmons",
+        "pos": "G",
         "status": "Out",
         "reason": "Achilles Surgery"
       }

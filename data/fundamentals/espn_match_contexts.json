@@ -13592,13 +13592,13 @@
         "team_id": "3842",
         "team_name": "Cádiz",
         "ht_score": 1,
-        "ft_score": 1
+        "ft_score": 2
       },
       "away": {
         "team_id": "3788",
         "team_name": "Sporting Gijón",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -13680,16 +13680,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
-    "home_red_cards": 0,
+    "red_cards": [
+      {
+        "side": "home",
+        "minute": 83,
+        "player": "Borja Vázquez"
+      }
+    ],
+    "home_red_cards": 1,
     "away_red_cards": 0,
-    "earliest_red_minute": null,
+    "earliest_red_minute": 83,
     "is_early_red_tainted": false,
     "espn_event_id": "401938068",
     "league_slug": "esp.copa_del_rey",
     "league_name": "国王杯",
     "kickoff_cst": "2026-12-18 02:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401938073": {
     "state": "in",
@@ -13705,7 +13711,7 @@
         "team_id": "245",
         "team_name": "Tenerife",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -13795,7 +13801,7 @@
     "league_slug": "esp.copa_del_rey",
     "league_name": "国王杯",
     "kickoff_cst": "2026-12-18 02:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915731": {
     "state": "pre",
@@ -13832,18 +13838,19 @@
         "formation": "4-3-3",
         "starters": [
           "#1 Marc-André ter Stegen(G)",
-          "#36 Dies Janse(D)",
-          "#15 Youri Baas(D)",
-          "#6 Thilo Kehrer(D)",
-          "#2 Lucas Rosa(D)",
-          "#8 Julian Brandt(M)",
-          "#43 Rayane Bounida(M)",
-          "#4 Sofyan Amrabat(M)",
-          "#10 Oscar Gloukh(F)",
+          "#30 Aaron Bouwman(CD-L)",
+          "#6 Thilo Kehrer(CD-R)",
+          "#15 Youri Baas(LB)",
+          "#2 Lucas Rosa(RB)",
+          "#4 Sofyan Amrabat(CM)",
+          "#8 Julian Brandt(LM)",
+          "#43 Rayane Bounida(RM)",
           "#99 Tolu Arokodare(F)",
-          "#11 Viktor Tsygankov(F)"
+          "#10 Oscar Gloukh(LF)",
+          "#11 Viktor Tsygankov(RF)"
         ],
         "bench": [
+          "#36 Dies Janse(SUB)",
           "#26 Maarten Paes(SUB)",
           "#67 Mohamed Abdalla(SUB)",
           "#49 Diego Pugno(SUB)",
@@ -13853,7 +13860,6 @@
           "#3 Anton Gaaei(SUB)",
           "#12 Caio Henrique(SUB)",
           "#21 Jofre Torrents(SUB)",
-          "#30 Aaron Bouwman(SUB)",
           "#38 Marcos Leonardo(SUB)",
           "#18 Davy Klaassen(SUB)"
         ],
@@ -13861,7 +13867,36 @@
         "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-4-2",
+        "starters": [
+          "#13 David Soria(G)",
+          "#24 Zaid Romero(CD-L)",
+          "#15 Sebastián Boselli(CD-R)",
+          "#3 Davinchi(LB)",
+          "#5 Abdel Abqar(RB)",
+          "#6 Mario Martín(CM-L)",
+          "#16 Francho Serrano(CM-R)",
+          "#8 Nemanja Gudelj(LM)",
+          "#21 Andrés García(RM)",
+          "#20 Ivan Azón(CF-L)",
+          "#19 Enes Ünal(CF-R)"
+        ],
+        "bench": [
+          "#37 Sebastián Salazar Trujillo(SUB)",
+          "#35 Diego Ferrer(SUB)",
+          "#22 Johan Mojica(SUB)",
+          "#43 Adrián Riquelme(SUB)",
+          "#28 Alberto Risco(SUB)",
+          "#1 Jirí Letácek(SUB)",
+          "#4 Saba Sazonov(SUB)",
+          "#10 Martín Satriano(SUB)",
+          "#26 Jean Ives Valou(SUB)",
+          "#9 Borja Mayoral(SUB)",
+          "#29 Marcos Pachón Sánchez(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -13873,23 +13908,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:18"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915627": {
-    "state": "pre",
+    "state": "in",
     "venue": "Stade Louis II",
     "teams": {
       "home": {
         "team_id": "174",
         "team_name": "AS Monaco",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "17856",
         "team_name": "Lincoln Red Imps",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -13910,16 +13945,16 @@
         "formation": "4-4-2",
         "starters": [
           "#1 Lukas Hradecky(G)",
-          "#13 Christian Mawissa(D)",
-          "#4 Jordan Teze(D)",
-          "#6 Denis Zakaria(D)",
-          "#15 Eric Dier(D)",
-          "#7 Mathys Detourbet(M)",
-          "#48 Ilies Belmokhtar(M)",
-          "#37 Edan Diop(M)",
-          "#8 Lamine Camara(M)",
-          "#9 Folarin Balogun(F)",
-          "#11 Matthis Abline(F)"
+          "#15 Eric Dier(CD-L)",
+          "#6 Denis Zakaria(CD-R)",
+          "#13 Christian Mawissa(LB)",
+          "#4 Jordan Teze(RB)",
+          "#37 Edan Diop(CM-L)",
+          "#8 Lamine Camara(CM-R)",
+          "#7 Mathys Detourbet(LM)",
+          "#48 Ilies Belmokhtar(RM)",
+          "#11 Matthis Abline(CF-L)",
+          "#9 Folarin Balogun(CF-R)"
         ],
         "bench": [
           "#52 Melvin Gomes Da Veiga(SUB)",
@@ -13943,15 +13978,15 @@
         "formation": "4-5-1",
         "starters": [
           "#1 Nauzet Santana(G)",
-          "#21 Nano González(D)",
-          "#5 Gabri Cardozo(D)",
-          "#6 Bernardo Lopes(D)",
-          "#3 Christian Rutjens(D)",
-          "#8 Mandi(M)",
-          "#19 Yussef Flalhi Idrissi(M)",
-          "#10 Alejandro Mula(M)",
-          "#18 Toni(M)",
-          "#23 Joe(M)",
+          "#3 Christian Rutjens(CD-L)",
+          "#6 Bernardo Lopes(CD-R)",
+          "#21 Nano González(LB)",
+          "#5 Gabri Cardozo(RB)",
+          "#18 Toni(CM-L)",
+          "#23 Joe(CM-R)",
+          "#8 Mandi(AM)",
+          "#19 Yussef Flalhi Idrissi(LM)",
+          "#10 Alejandro Mula(RM)",
           "#9 Enrique Gómez(F)"
         ],
         "bench": [
@@ -13980,7 +14015,7 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:18"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915626": {
     "state": "pre",
@@ -14088,7 +14123,7 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915623": {
     "state": "pre",
@@ -14121,10 +14156,65 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#72 Mladen Jurkas(G)",
+          "#3 Abel Pascual(CD-L)",
+          "#6 Sinisa Sanicanin(CD-R)",
+          "#4 Branimir Cipetic(LB)",
+          "#20 Erik Riđan(RB)",
+          "#44 Ante Roguljic(CM)",
+          "#12 Amer Hiros(LM)",
+          "#18 Milos Jojic(RM)",
+          "#89 Matej Deket(F)",
+          "#10 David Vukovic(LF)",
+          "#17 Omar Sijaric(RF)"
+        ],
+        "bench": [
+          "#47 Amar Milak(SUB)",
+          "#98 Sandi Ogrinec(SUB)",
+          "#99 Daniel Romera(SUB)",
+          "#2 Bart Meijers(SUB)",
+          "#19 Viktor Rogan(SUB)",
+          "#21 Nikola Cetkovic(SUB)",
+          "#1 Damjan Siskovski(SUB)",
+          "#15 Srdjan Grahovac(SUB)",
+          "#23 Stojan Vranjes(SUB)",
+          "#22 Ivan Kukavica(SUB)"
+        ],
+        "bench_count": 10,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-1-4-1",
+        "starters": [
+          "#12 Kenan Piric(G)",
+          "#33 Paulo(D)",
+          "#5 Karl Wassom(D)",
+          "#23 Maksims Tonisevs(D)",
+          "#17 Andrés Salazar(D)",
+          "#15 Samuel Pedro(M)",
+          "#40 Ahmed Ankrah(M)",
+          "#4 Orlando Galo(M)",
+          "#8 Iago Siqueira(M)",
+          "#22 Meissa Diop(M)",
+          "#19 Muhammed Badamosi(F)"
+        ],
+        "bench": [
+          "#11 Caio Martins(SUB)",
+          "#21 Baba Musah(SUB)",
+          "#44 Marcis Kazainis(SUB)",
+          "#91 Frenks Orols(SUB)",
+          "#18 Salah-Eddine Oulad(SUB)",
+          "#13 Raivis Andris Jurkovskis(SUB)",
+          "#6 Coli Saco(SUB)",
+          "#7 Raki Aouani(SUB)",
+          "#10 Reginaldo Ramires(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14136,23 +14226,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:18"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915614": {
-    "state": "pre",
+    "state": "in",
     "venue": "Estádio Municipal de Braga",
     "teams": {
       "home": {
         "team_id": "2994",
         "team_name": "Braga",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "21943",
         "team_name": "Egnatia",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14169,10 +14259,68 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#31 Bernardo(G)",
+          "#22 Sergio Barcia(CD-L)",
+          "#26 Bright Arrey-Mbi(CD-R)",
+          "#7 Diogo Travassos(LB)",
+          "#2 Víctor Gómez(RB)",
+          "#21 Ricardo Horta(AM)",
+          "#8 João Moutinho(LM)",
+          "#29 Gorby(RM)",
+          "#17 Jovan Milosevic(F)",
+          "#77 Gabri Martínez(AM-L)",
+          "#10 Pau Víctor(AM-R)"
+        ],
+        "bench": [
+          "#12 Tiago Sá(SUB)",
+          "#78 João Carvalho(SUB)",
+          "#9 Fran Navarro(SUB)",
+          "#96 Afonso Sousa(SUB)",
+          "#23 Denis Huseinbasic(SUB)",
+          "#11 Gabriel Silva(SUB)",
+          "#98 Flinto Augusto Patrão Da Costa(SUB)",
+          "#44 Adrian Bajrami(SUB)",
+          "#6 Vítor Carvalho(SUB)",
+          "#20 Mario Dorgeles(SUB)",
+          "#50 Diego Rodrigues(SUB)",
+          "#34 Demir Ege Tiknaz(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#98 Mario Dajsinani(G)",
+          "#24 Numan Ajetovikj(CD-L)",
+          "#33 Enea Bitri(CD-R)",
+          "#29 Andrey Yago(LB)",
+          "#22 Guillem Jaime(RB)",
+          "#6 Albano Aleksi(CM)",
+          "#20 Karim Loukili(LM)",
+          "#7 Fernando Medeiros(RM)",
+          "#2 Daniel Claude Junior Adjessa(F)",
+          "#77 Ildi Gruda(LF)",
+          "#10 Alessandro Albanese(RF)"
+        ],
+        "bench": [
+          "#55 Geralb Smajli(SUB)",
+          "#8 Ibrahim Diabaté(SUB)",
+          "#1 Levan Tandilashvili(SUB)",
+          "#13 Alessandro Kacbufi(SUB)",
+          "#12 Bruno Puja(SUB)",
+          "#99 Jurguens Montenegro(SUB)",
+          "#4 Zamiq Aliyev(SUB)",
+          "#80 Ledio Beqja(SUB)",
+          "#17 Altin Kryeziu(SUB)",
+          "#16 Edison Ndreca(SUB)"
+        ],
+        "bench_count": 10,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14184,23 +14332,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915615": {
-    "state": "pre",
+    "state": "in",
     "venue": "Balgarska Armia Stadium",
     "teams": {
       "home": {
         "team_id": "10834",
         "team_name": "CSKA Sofia",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "3024",
         "team_name": "FC Thun",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14217,10 +14365,70 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-1-3-2",
+        "starters": [
+          "#21 Fedor Lapoukhov(G)",
+          "#32 Facundo Rodríguez(CD-L)",
+          "#4 Dinis Almeida(CD-R)",
+          "#5 Jean-Philippe Gbamin(SW)",
+          "#17 Ángelo Martino(LB)",
+          "#3 Tamimou Ouorou(RB)",
+          "#6 Bruno Jordão(CM)",
+          "#8 Stefano Sensi(LM)",
+          "#7 Max Ebong(RM)",
+          "#28 Ioannis Pittas(CF-L)",
+          "#9 Santiago Godoy(CF-R)"
+        ],
+        "bench": [
+          "#34 Vasil Stanislavov Kaymakanov",
+          "#91 Aleks Aleksandrov Tunchev",
+          "#25 Dimitar Evtimov",
+          "#94 Isaac Solet",
+          "#19 Andrey Yordanov",
+          "#99 James Eto'o",
+          "#2 Pastor",
+          "#10 Joël Zwarts",
+          "#30 Petko Panayotov",
+          "#14 Teodor Ivanov",
+          "#11 Mohamed Amine Brahimi",
+          "#67 Catalin Itu"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-4-2",
+        "starters": [
+          "#25 Tim Spycher(G)",
+          "#23 Marco Bürki(CD-L)",
+          "#5 Nicolas Bürgy(CD-R)",
+          "#18 Tom Strannegard(LB)",
+          "#47 Fabio Fehr(RB)",
+          "#13 Nassim Zoukit(CM-L)",
+          "#16 Justin Roth(CM-R)",
+          "#30 Nico Mai(LM)",
+          "#15 Patrik Kristal(RM)",
+          "#9 Furkan Dursun(CF-L)",
+          "#20 Riccardo Braschi(CF-R)"
+        ],
+        "bench": [
+          "#17 Ashvin Balaruban(SUB)",
+          "#96 Brighton Labeau(SUB)",
+          "#70 Nils Reichmuth(SUB)",
+          "#1 Niklas Steffen(SUB)",
+          "#2 Olivier Mambwa(SUB)",
+          "#58 Amir Maaroufi(SUB)",
+          "#52 Adam Ilic(SUB)",
+          "#21 Dorian Derbaci(SUB)",
+          "#80 Simon Lengen(SUB)",
+          "#24 Mats Seiler(SUB)",
+          "#33 Marc Gutbub(SUB)",
+          "#54 Louis Immanuel Passavant(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14232,7 +14440,7 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915625": {
     "state": "pre",
@@ -14241,14 +14449,14 @@
       "home": {
         "team_id": "7672",
         "team_name": "FC Lugano",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "936",
         "team_name": "Sint-Truidense",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14337,23 +14545,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915730": {
-    "state": "pre",
+    "state": "in",
     "venue": "MCH Arena",
     "teams": {
       "home": {
         "team_id": "572",
         "team_name": "FC Midtjylland",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "489",
         "team_name": "Hajduk Split",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14370,10 +14578,69 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-1-2",
+        "starters": [
+          "#1 Elias Ólafsson(G)",
+          "#6 Martin Erlic(CD)",
+          "#22 Mads Bech Sørensen(CD-L)",
+          "#3 Magnus Jensen(CD-R)",
+          "#41 Mikel Gogorza(CM-L)",
+          "#8 Philip Billing(CM-R)",
+          "#29 Kjell-Arik Wätjen(AM)",
+          "#55 Viktor Bak(LM)",
+          "#5 Rasmus Kristensen(RM)",
+          "#90 Friday Etim(CF-L)",
+          "#10 Cho Gue-Sung(CF-R)"
+        ],
+        "bench": [
+          "#25 Nordin Bakker(SUB)",
+          "#21 Denil Castillo(SUB)",
+          "#27 Sofus Johannesen(SUB)",
+          "#18 Stanley Iheanacho(SUB)",
+          "#9 Mileta Rajovic(SUB)",
+          "#34 Abdou Ndiaye(SUB)",
+          "#15 Djé Beni(SUB)",
+          "#30 Ovie Ejeheri(SUB)",
+          "#19 Pedro Bravo(SUB)",
+          "#17 Mikkel Uhre(SUB)",
+          "#38 Julius Emefile(SUB)",
+          "#4 Ousmane Diao(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#33 Toni Silic(G)",
+          "#14 Ron Raqi(CD-L)",
+          "#15 Dario Maresic(CD-R)",
+          "#32 Simun Hrgovic(LB)",
+          "#17 Dario Melnjak(RB)",
+          "#8 Khalil Fayad(AM)",
+          "#4 Adrion Pajaziti(LM)",
+          "#20 Alberto Del Moral(RM)",
+          "#11 Michele Sego(F)",
+          "#18 Leander Dendoncker(AM-L)",
+          "#77 Carlos Martín(AM-R)"
+        ],
+        "bench": [
+          "#22 Mathieu Acapandié(SUB)",
+          "#3 Roko Gabric(SUB)",
+          "#38 Luka Hodak(SUB)",
+          "#19 Etnik Brruti(SUB)",
+          "#5 Alec Van Hoorenbeeck(SUB)",
+          "#9 Dali(SUB)",
+          "#26 Adam Abdelilah Guram(SUB)",
+          "#42 Peter Nnaemeka Ugwuodo(SUB)",
+          "#16 Anđelo Šutalo(SUB)",
+          "#44 Dante Stipica(SUB)",
+          "#99 Davyd Fesyuk(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14385,7 +14652,7 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915729": {
     "state": "pre",
@@ -14418,10 +14685,65 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-3",
+        "starters": [
+          "#13 Andreas Hansen(G)",
+          "#3 Tobias Salquist(D)",
+          "#25 Victor Nelsson(D)",
+          "#2 Peter Ankersen(D)",
+          "#18 Justin Janssen(M)",
+          "#5 Juho Lähteenmäki(M)",
+          "#23 Runar Norheim(M)",
+          "#6 Mark Brink Christensen(M)",
+          "#14 Ibrahim Adel(F)",
+          "#40 Hjalte Boe Rasmussen(F)",
+          "#10 Prince Amoako(F)"
+        ],
+        "bench": [
+          "#28 Markus Walker(SUB)",
+          "#35 Villads Rutkjær(SUB)",
+          "#31 Andreas Søndenbroe(SUB)",
+          "#32 Victor Gustafsen(SUB)",
+          "#49 William Suljemani Faber(SUB)",
+          "#42 Matej Tuka(SUB)",
+          "#29 Villum Berthelsen(SUB)",
+          "#22 Carljohan Eriksson(SUB)",
+          "#21 Malte Heyde(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Johannes Kreidl(G)",
+          "#6 Saku Savolainen(D)",
+          "#4 Kasim Nuhu(D)",
+          "#30 Ricardo Araujo(D)",
+          "#23 Arttu Lotjonen(D)",
+          "#16 Tommi Jyry(M)",
+          "#10 Valentín Gasc(M)",
+          "#21 Joslyn Luyeye-Lutumba(M)",
+          "#15 Ayman Aiki(M)",
+          "#34 Julius Eskesen(M)",
+          "#20 Piotr Parzyszek(F)"
+        ],
+        "bench": [
+          "#25 Clinton Antwi(SUB)",
+          "#29 Akseli Puukko(SUB)",
+          "#12 Hemmo Riihimäki(SUB)",
+          "#17 Arttu Heinonen(SUB)",
+          "#22 Saikou Touray(SUB)",
+          "#11 Jaime Moreno(SUB)",
+          "#13 Niilo Kujasalo(SUB)",
+          "#33 Taneli Hämäläinen(SUB)",
+          "#9 Gustav Engvall(SUB)",
+          "#3 Saku Heiskanen(SUB)"
+        ],
+        "bench_count": 10,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14433,7 +14755,7 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915624": {
     "state": "pre",
@@ -14466,10 +14788,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#16 Joel Drommel(SUB)",
+          "#27 Sondre Ørjasaeter(SUB)",
+          "#25 Lucas Vennegoor Of Hesselink(SUB)",
+          "#24 Krzysztof Kurowski(SUB)",
+          "#2 Michal Rosiak(SUB)",
+          "#23 Stav Lemkin(SUB)",
+          "#10 Younes Taha(SUB)",
+          "#8 Daouda Weidmann(SUB)",
+          "#6 Ramiz Zerrouki(SUB)",
+          "#7 Marko Pjaca(SUB)",
+          "#3 Robin Pröpper(SUB)"
+        ],
+        "bench": [
+          "#36 Nigel Groenewald(SUB)",
+          "#14 Kristian Hlynsson(SUB)",
+          "#41 Gijs Besselink(SUB)",
+          "#22 Remko Pasveer(SUB)",
+          "#18 Jordy Bawuah(SUB)",
+          "#31 Yannick Gerritsen(SUB)",
+          "#39 Jip Meilink(SUB)",
+          "#33 Bjorn Titulaer(SUB)",
+          "#17 Filip Thorvaldsen(SUB)",
+          "#26 Benjamin Nagel(SUB)"
+        ],
+        "bench_count": 10,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "5-3-2",
+        "starters": [
+          "#1 Temirlan Anarbekov(G)",
+          "#3 Luis Mata(D)",
+          "#4 Damir Kasabulat(D)",
+          "#14 Alyaksandr Martynovich(D)",
+          "#24 Aleksandr Mrynskiy(D)",
+          "#25 Aleksandr Shirobokov(D)",
+          "#13 Jaakko Oksanen(M)",
+          "#17 Azamat Tuyakbayev(M)",
+          "#22 Gustavo Mendonça(M)",
+          "#19 Oiva Jukkola(F)",
+          "#9 Edmilson(F)"
+        ],
+        "bench": [
+          "#15 Mansur Birkurmanov(SUB)",
+          "#59 Daniyar Tashpulatov(SUB)",
+          "#32 Adlan Nurgaliev(SUB)",
+          "#73 Akezhan Kalikulov(SUB)",
+          "#82 Sherkhan Kalmurza(SUB)",
+          "#6 Adilet Sadybekov(SUB)",
+          "#81 Ismail Bekbolat(SUB)",
+          "#8 Olzhas Baybek(SUB)"
+        ],
+        "bench_count": 8,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14481,7 +14857,7 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:20"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915619": {
     "state": "pre",
@@ -14514,10 +14890,65 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#13 Javier Díaz(G)",
+          "#2 Anwar Hernández(CD-L)",
+          "#4 Álex Sánchez(CD-R)",
+          "#3 Jilmar Torres(LB)",
+          "#24 Maurizio Pochettino(RB)",
+          "#23 Mamadou Diaby(CM)",
+          "#8 David López(LM)",
+          "#19 Pablo Molina(RM)",
+          "#9 Faysal Choaib(F)",
+          "#99 Rafinha(LF)",
+          "#11 Domi Berlanga(RF)"
+        ],
+        "bench": [
+          "#18 Robin Lafarge(SUB)",
+          "#1 Pol(SUB)",
+          "#70 Borja Arellano Monedero(SUB)",
+          "#6 Victor Alonso(SUB)",
+          "#44 Alex Prelado Leitao(SUB)",
+          "#27 Rodrigo Rosária Fernandes(SUB)",
+          "#21 Marc Rodríguez(SUB)"
+        ],
+        "bench_count": 7,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-3",
+        "starters": [
+          "#21 Mads Hedenstad Christiansen(G)",
+          "#14 Tobias Henriksen(D)",
+          "#19 Eric Kahl(D)",
+          "#25 Colin Rösler(D)",
+          "#39 Frederik Emmery(M)",
+          "#26 Jacob Andersen(M)",
+          "#4 Magnus Knudsen(M)",
+          "#10 Kristian Malt Arnstad(M)",
+          "#18 Callum McCowatt(F)",
+          "#31 Tobias Bech(F)",
+          "#28 James Bogere(F)"
+        ],
+        "bench": [
+          "#16 Jens Jonsson(SUB)",
+          "#41 Otto Andreas Neergaard Lyhne(SUB)",
+          "#42 Marius Van Der Raad(SUB)",
+          "#44 Mouhammade Camara(SUB)",
+          "#20 Tómas Kristjánsson(SUB)",
+          "#23 Mikkel Anderson(SUB)",
+          "#27 Stefen Tchamche(SUB)",
+          "#33 Luka Callo(SUB)",
+          "#7 Markus Solbakken(SUB)",
+          "#11 Gift Links(SUB)",
+          "#8 Sebastian Jorgensen(SUB)",
+          "#29 Rasmus Carstensen(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14529,7 +14960,7 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915621": {
     "state": "pre",
@@ -14635,23 +15066,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915618": {
-    "state": "pre",
+    "state": "in",
     "venue": "Ghelamco Arena",
     "teams": {
       "home": {
         "team_id": "3611",
         "team_name": "KAA Gent",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "620",
         "team_name": "SK Brann",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14668,10 +15099,69 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#33 Davy Roef(G)",
+          "#44 Siebe van der Heyden(CD-L)",
+          "#3 Maksim Paskotši(CD-R)",
+          "#20 Tiago Araújo(LB)",
+          "#57 Matties Volckaert(RB)",
+          "#22 Leo Da Silva Lopes(CM)",
+          "#17 Mathias Delorge-Knieper(LM)",
+          "#45 Hyllarion Goore(RM)",
+          "#75 Ibrahima Cisse(F)",
+          "#11 Momodou Sonko(LF)",
+          "#10 Aime Omgba(RF)"
+        ],
+        "bench": [
+          "#8 László Bénes(SUB)",
+          "#47 Josué Yamir Vergara Ortega(SUB)",
+          "#59 El Hadji Seck(SUB)",
+          "#28 Mohammed El Adfaoui(SUB)",
+          "#30 Kjell Peersman(SUB)",
+          "#18 Matisse Samoise(SUB)",
+          "#37 Abdelkahar Kadri(SUB)",
+          "#35 Gilles De Meyer(SUB)",
+          "#71 Preben Blondeel(SUB)",
+          "#56 Mamadou Diallo(SUB)",
+          "#39 Abdul Ayinde(SUB)",
+          "#14 Kyrell Wilson(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#12 Simen Vidtun Nilsen(G)",
+          "#21 Neraysho Kasanwirjo(CD-L)",
+          "#3 Fredrik Knudsen(CD-R)",
+          "#20 Vetle Dragsnes(LB)",
+          "#2 Leo Cornic(RB)",
+          "#25 Niklas Jensen(CM)",
+          "#19 Eggert Aron Gudmundsson(LM)",
+          "#14 Ulrick Mathisen(RM)",
+          "#29 Noah Holm(F)",
+          "#9 Niklas Castro(LF)",
+          "#10 Kristall Máni Ingason(RF)"
+        ],
+        "bench": [
+          "#1 Matias Dyngeland(SUB)",
+          "#36 Håkon Melås Hellesøy(SUB)",
+          "#39 Julian Laegreid(SUB)",
+          "#11 Bard Finne(SUB)",
+          "#37 Sondre Blumenfeldt Vindenes(SUB)",
+          "#15 Jonas Torsvik(SUB)",
+          "#22 Saevar Atli Magnússon(SUB)",
+          "#48 Torjus Østervold Mellingen(SUB)",
+          "#17 Joachim Soltvedt(SUB)",
+          "#43 Brage Berg Haugen(SUB)",
+          "#16 Kristian Eriksen(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14683,23 +15173,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915620": {
-    "state": "pre",
+    "state": "in",
     "venue": "S. Darius and S. Gireno Stadium",
     "teams": {
       "home": {
         "team_id": "20028",
         "team_name": "Kauno Zalgiris",
         "ht_score": null,
-        "ft_score": null
+        "ft_score": 0
       },
       "away": {
         "team_id": "126",
         "team_name": "SC Freiburg",
         "ht_score": null,
-        "ft_score": null
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14716,10 +15206,67 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-1-4-1",
+        "starters": [
+          "#55 Tomas Svedkauskas(G)",
+          "#23 Aldayr Hernández(CD-L)",
+          "#77 Rokas Lekiatas(CD-R)",
+          "#8 Yukiyoshi Karashima(DM)",
+          "#3 Anton Tolordava(LB)",
+          "#45 Joris Moutachy(RB)",
+          "#14 Vykintas Slivka(CM-L)",
+          "#20 Anthony Kalik(CM-R)",
+          "#37 Nosa Iyobosa Edokpolor(LM)",
+          "#24 Motiejus Burba(RM)",
+          "#27 Gabriel Debeljuh(F)"
+        ],
+        "bench": [
+          "#17 Ivan Fiolic(SUB)",
+          "#19 Renan Oliveira(SUB)",
+          "#22 Deividas Mikelionis(SUB)",
+          "#9 Leon Krekovic(SUB)",
+          "#47 Vėjas Pocius(SUB)",
+          "#10 Gratas Sirgedas(SUB)",
+          "#32 Franco Baldassarra(SUB)",
+          "#74 Adomas Užkurnys(SUB)",
+          "#33 Marko Konatar(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Mio Backhaus(G)",
+          "#37 Max Rosenfelder(CD-L)",
+          "#28 Matthias Ginter(CD-R)",
+          "#33 Jordy Makengo(LB)",
+          "#29 Philipp Treu(RB)",
+          "#14 Yuito Suzuki(AM)",
+          "#16 Yannick Engelhardt(LM)",
+          "#8 Maximilian Eggestein(RM)",
+          "#9 Lucas Höler(F)",
+          "#32 Vincenzo Grifo(AM-L)",
+          "#22 Cyriaque Irié(AM-R)"
+        ],
+        "bench": [
+          "#20 Rihito Yamamoto(SUB)",
+          "#27 Berkay Yilmaz(SUB)",
+          "#19 Niklas Beste(SUB)",
+          "#24 Jannik Huth(SUB)",
+          "#3 Philipp Lienhart(SUB)",
+          "#17 Lukas Kübler(SUB)",
+          "#42 Keisuke Goto(SUB)",
+          "#30 Christian Günter(SUB)",
+          "#6 Patrick Osterhage(SUB)",
+          "#21 Florian Müller(SUB)",
+          "#5 Anthony Jung(SUB)",
+          "#40 Mateo Zelic(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14731,23 +15278,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915617": {
-    "state": "pre",
+    "state": "in",
     "venue": "Alphamega Stadium",
     "teams": {
       "home": {
         "team_id": "22281",
         "team_name": "Pafos",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "262",
         "team_name": "Heart of Midlothian",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14768,16 +15315,16 @@
         "formation": "4-3-3",
         "starters": [
           "#99 Radoslaw Majecki(G)",
-          "#4 David Luiz(D)",
-          "#3 Samy Mmaee(D)",
-          "#12 Ken Sema(D)",
-          "#5 David Goldar(D)",
-          "#88 Pêpê(M)",
-          "#50 Alexandre Brito(M)",
-          "#8 Domingos Quina(M)",
+          "#4 David Luiz(CD-L)",
+          "#3 Samy Mmaee(CD-R)",
+          "#5 David Goldar(LB)",
+          "#12 Ken Sema(RB)",
+          "#88 Pêpê(CM)",
+          "#8 Domingos Quina(LM)",
+          "#50 Alexandre Brito(RM)",
           "#18 Lelê(F)",
-          "#20 Gabriel Teixeira(F)",
-          "#77 João Correia(F)"
+          "#20 Gabriel Teixeira(LF)",
+          "#77 João Correia(RF)"
         ],
         "bench": [
           "#33 Anderson Silva(SUB)",
@@ -14798,16 +15345,16 @@
         "formation": "4-3-3",
         "starters": [
           "#1 Beau Reus(G)",
-          "#5 Jamie McCart(D)",
-          "#2 Christian Borchgrevink(D)",
-          "#23 Jordi Altena(D)",
-          "#17 Stuart Findlay(D)",
-          "#29 Sabah Kerjota(M)",
-          "#78 Laurent Mendy(M)",
-          "#22 Tómas Magnússon(M)",
-          "#11 Pierre Landry Kabore(F)",
-          "#15 Joshua McPake(F)",
-          "#10 Cláudio Braga(F)"
+          "#5 Jamie McCart(CD-L)",
+          "#17 Stuart Findlay(CD-R)",
+          "#2 Christian Borchgrevink(LB)",
+          "#23 Jordi Altena(RB)",
+          "#22 Tómas Magnússon(CM)",
+          "#78 Laurent Mendy(LM)",
+          "#29 Sabah Kerjota(RM)",
+          "#10 Cláudio Braga(F)",
+          "#15 Joshua McPake(LF)",
+          "#11 Pierre Landry Kabore(RF)"
         ],
         "bench": [
           "#19 Severin Sabri Guendouz(SUB)",
@@ -14833,23 +15380,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915616": {
-    "state": "pre",
+    "state": "in",
     "venue": "Athens Olympic Stadium",
     "teams": {
       "home": {
         "team_id": "443",
         "team_name": "Panathinaikos",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "331",
         "team_name": "Brighton & Hove Albion",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14866,10 +15413,69 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Iñaki Peña(G)",
+          "#14 Erik Palmer-Brown(CD-L)",
+          "#6 Stefan de Vrij(CD-R)",
+          "#34 Victor Kristiansen(LB)",
+          "#2 Davide Calabria(RB)",
+          "#8 Adriano Jagusic(AM)",
+          "#42 Kings Kangwa(LM)",
+          "#26 Imran Louza(RM)",
+          "#74 Elmin Rastoder(F)",
+          "#28 Facundo Pellistri(AM-L)",
+          "#20 Vicente Taborda(AM-R)"
+        ],
+        "bench": [
+          "#70 Konstantinos Kotsaris(SUB)",
+          "#9 Cyriel Dessers(SUB)",
+          "#19 Triantafyllos Tsapras(SUB)",
+          "#4 Pedro Chirivella(SUB)",
+          "#3 Georgios Katris(SUB)",
+          "#77 Georgios Kyriakopoulos(SUB)",
+          "#53 Iason Nempis(SUB)",
+          "#22 Etienne Camara(SUB)",
+          "#71 Christos Geitonas(SUB)",
+          "#7 Andrews Tetteh(SUB)",
+          "#99 Levi García(SUB)",
+          "#18 Sotiris Kontouris(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Bart Verbruggen(G)",
+          "#21 Olivier Boscagli(CD-L)",
+          "#44 Luka Vuskovic(CD-R)",
+          "#3 Jaouen Hadjam(LB)",
+          "#20 Costinha(RB)",
+          "#26 Yasin Ayari(AM)",
+          "#14 Chema Andrés(LM)",
+          "#13 Pascal Gross(RM)",
+          "#19 Charalambos Kostoulas(F)",
+          "#15 Ibrahim Osman(AM-L)",
+          "#10 Georginio Rutter(AM-R)"
+        ],
+        "bench": [
+          "#33 Matt O'Riley(SUB)",
+          "#23 Jason Steele(SUB)",
+          "#8 Jack Hinshelwood(SUB)",
+          "#29 Maxim De Cuyper(SUB)",
+          "#39 Femi Azeez(SUB)",
+          "#38 Tom McGill(SUB)",
+          "#69 Tate Ferdinand(SUB)",
+          "#25 Diego Gómez(SUB)",
+          "#30 Michael Svoboda(SUB)",
+          "#24 Ferdi Kadioglu(SUB)",
+          "#12 Promise David(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14881,23 +15487,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915622": {
-    "state": "pre",
+    "state": "in",
     "venue": "Rajko Mitic Stadium",
     "teams": {
       "home": {
         "team_id": "2290",
         "team_name": "Red Star Belgrade",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "997",
         "team_name": "Trabzonspor",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14918,16 +15524,16 @@
         "formation": "4-4-2",
         "starters": [
           "#77 Ivan Guteša(G)",
-          "#45 Stefan Gudelj(D)",
-          "#60 Matej Gashtarov(D)",
-          "#21 Timi Elsnik(D)",
-          "#3 Yuta Nakayama(D)",
-          "#37 Vladimir Lucic(M)",
-          "#20 Tomás Händel(M)",
-          "#14 Osman Bukari(M)",
-          "#33 Rade Krunic(M)",
-          "#22 Vasilije Kostov(F)",
-          "#9 Bamba Dieng(F)"
+          "#45 Stefan Gudelj(CD-L)",
+          "#60 Matej Gashtarov(CD-R)",
+          "#3 Yuta Nakayama(LB)",
+          "#21 Timi Elsnik(RB)",
+          "#20 Tomás Händel(CM-L)",
+          "#33 Rade Krunic(CM-R)",
+          "#37 Vladimir Lucic(LM)",
+          "#14 Osman Bukari(RM)",
+          "#22 Vasilije Kostov(CF-L)",
+          "#9 Bamba Dieng(CF-R)"
         ],
         "bench": [
           "#4 Mirko Ivanic(SUB)",
@@ -14950,16 +15556,16 @@
         "formation": "4-3-3",
         "starters": [
           "#24 André Onana(G)",
-          "#39 Cenk Özkacar(D)",
-          "#20 Wagner Pina(D)",
-          "#4 Samet Akaydin(D)",
-          "#55 Sidny Lopes Cabral(D)",
-          "#26 Tim Jabol-Folcarelli(M)",
-          "#7 Ernest Muçi(M)",
-          "#19 Mustafa Eskihellac(M)",
-          "#70 Noah Saviolo(F)",
-          "#57 Melih Kabasakal(F)",
-          "#30 Paul Onuachu(F)"
+          "#39 Cenk Özkacar(CD-L)",
+          "#4 Samet Akaydin(CD-R)",
+          "#55 Sidny Lopes Cabral(LB)",
+          "#20 Wagner Pina(RB)",
+          "#19 Mustafa Eskihellac(CM)",
+          "#7 Ernest Muçi(LM)",
+          "#26 Tim Jabol-Folcarelli(RM)",
+          "#30 Paul Onuachu(F)",
+          "#70 Noah Saviolo(LF)",
+          "#57 Melih Kabasakal(RF)"
         ],
         "bench": [
           "#27 Chibuike Nwaiwu(SUB)",
@@ -14986,23 +15592,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401915613": {
-    "state": "pre",
+    "state": "in",
     "venue": "Stadionul Ion Oblemenco",
     "teams": {
       "home": {
         "team_id": "8089",
         "team_name": "Universitatea Craiova",
         "ht_score": null,
-        "ft_score": null
+        "ft_score": 0
       },
       "away": {
         "team_id": "909",
         "team_name": "F.C. København",
         "ht_score": null,
-        "ft_score": null
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -15090,23 +15696,23 @@
     "league_slug": "uefa.europa.conf",
     "league_name": "欧协联",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401932186": {
-    "state": "pre",
+    "state": "in",
     "venue": "Highbury Stadium",
     "teams": {
       "home": {
         "team_id": "3891",
         "team_name": "Fleetwood Town",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "368",
         "team_name": "Everton",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -15127,27 +15733,27 @@
         "formation": "3-1-4-2",
         "starters": [
           "#1 Jay Lynch(G)",
-          "#16 Conor Haughey(D)",
-          "#26 Shaun Rooney(D)",
-          "#6 Rhys Bennett(D)",
-          "#27 Crispin Mclean(M)",
-          "#14 Lewis Mccann(M)",
-          "#10 Mark Helm(M)",
-          "#24 Jake Batty(M)",
-          "#15 Adam Murphy(M)",
-          "#19 Ronan Coughlan(F)",
-          "#20 Aaron Loupalo-Bi(F)"
+          "#6 Rhys Bennett(CD)",
+          "#16 Conor Haughey(CD-L)",
+          "#26 Shaun Rooney(CD-R)",
+          "#27 Crispin Mclean(SW)",
+          "#10 Mark Helm(CM-L)",
+          "#15 Adam Murphy(CM-R)",
+          "#24 Jake Batty(LM)",
+          "#14 Lewis Mccann(RM)",
+          "#20 Aaron Loupalo-Bi(CF-L)",
+          "#19 Ronan Coughlan(CF-R)"
         ],
         "bench": [
-          "#7 Andrew Cannon(SUB)",
-          "#11 Josh Thomas(SUB)",
-          "#28 Josh Robertson(SUB)",
-          "#32 Kayden Hughes(SUB)",
-          "#22 James Pradic(SUB)",
-          "#17 Ched Evans(SUB)",
-          "#9 Will Davies(SUB)",
-          "#3 Danny Andrew(SUB)",
-          "#29 Rafaele Cirino(SUB)"
+          "#7 Andrew Cannon",
+          "#11 Josh Thomas",
+          "#28 Josh Robertson",
+          "#32 Kayden Hughes",
+          "#22 James Pradic",
+          "#17 Ched Evans",
+          "#9 Will Davies",
+          "#3 Danny Andrew",
+          "#29 Rafaele Cirino"
         ],
         "bench_count": 9,
         "short_bench_warning": false
@@ -15157,16 +15763,16 @@
         "formation": "4-2-3-1",
         "starters": [
           "#1 Jordan Pickford(G)",
-          "#16 Vitaliy Mykolenko(D)",
-          "#34 Merlin Röhl(D)",
-          "#5 Michael Keane(D)",
-          "#6 James Tarkowski(D)",
-          "#8 Kiernan Dewsbury-Hall(M)",
-          "#45 Harrison Armstrong(M)",
-          "#37 James Garner(M)",
-          "#19 Tyrique George(M)",
-          "#20 Tyler Dibling(M)",
-          "#11 Thierno Barry(F)"
+          "#5 Michael Keane(CD-L)",
+          "#6 James Tarkowski(CD-R)",
+          "#16 Vitaliy Mykolenko(LB)",
+          "#34 Merlin Röhl(RB)",
+          "#8 Kiernan Dewsbury-Hall(AM)",
+          "#37 James Garner(LM)",
+          "#45 Harrison Armstrong(RM)",
+          "#11 Thierno Barry(F)",
+          "#19 Tyrique George(AM-L)",
+          "#20 Tyler Dibling(AM-R)"
         ],
         "bench": [
           "#10 Jack Grealish(SUB)",
@@ -15192,7 +15798,7 @@
     "league_slug": "eng.league_cup",
     "league_name": "英联杯",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401938070": {
     "state": "pre",
@@ -15225,10 +15831,69 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#13 Raúl Lizoain(G)",
+          "#3 Diego Hormigo(D)",
+          "#31 Pablo Jimenez Valverde(D)",
+          "#23 Benedikt Gimber(D)",
+          "#35 Bourama Dembelé(D)",
+          "#32 Dylan Rodríguez Vellisca(M)",
+          "#27 Mario Jiménez Gambin(M)",
+          "#6 Gerard Gumbau(M)",
+          "#19 Chinaza Marvellous Onouha Okonyia(F)",
+          "#17 Kader Bamba(F)",
+          "#9 Alejandro Marqués(F)"
+        ],
+        "bench": [
+          "#11 José Arnaiz(SUB)",
+          "#18 Sergio López(SUB)",
+          "#30 Juanjo(SUB)",
+          "#22 Baila Diallo(SUB)",
+          "#36 Owen Emeka(SUB)",
+          "#34 Manuel Maza Barranco(SUB)",
+          "#8 Pedro Alemañ(SUB)",
+          "#4 Rubén Alcaraz(SUB)",
+          "#1 Alberto Flores(SUB)",
+          "#10 Jorge Pascual Medina(SUB)",
+          "#5 Manu Lama(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#13 Álex Padilla(G)",
+          "#17 Yuri Berchiche(D)",
+          "#15 Hugo Rincón(D)",
+          "#3 Dani Vivian(D)",
+          "#24 Beñat Gerenabarrena(D)",
+          "#18 Mikel Jauregizar(M)",
+          "#20 Alejandro Rego(M)",
+          "#28 Peio Canales(M)",
+          "#10 Nico Williams(M)",
+          "#23 Robert Navarro(M)",
+          "#9 Iñaki Williams(F)"
+        ],
+        "bench": [
+          "#33 Christian Imga(SUB)",
+          "#8 Oihan Sancet(SUB)",
+          "#31 Johaneko Louis Jean(SUB)",
+          "#4 Aitor Paredes(SUB)",
+          "#12 Jesús Areso(SUB)",
+          "#1 Unai Simón(SUB)",
+          "#7 Álex Berenguer(SUB)",
+          "#22 Nico Serrano(SUB)",
+          "#14 Aymeric Laporte(SUB)",
+          "#21 Maroan Sannadi(SUB)",
+          "#6 Beñat Prados(SUB)",
+          "#16 Iñigo Ruiz de Galarreta(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15240,7 +15905,7 @@
     "league_slug": "esp.copa_del_rey",
     "league_name": "国王杯",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401938083": {
     "state": "pre",
@@ -15273,10 +15938,69 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-3",
+        "starters": [
+          "#1 Álvaro Cortés(G)",
+          "#15 Boubacar Bonfing Diallo(CD)",
+          "#5 Jesús Del Amo(CD-L)",
+          "#14 Óscar De Frutos(CD-R)",
+          "#4 Miguel De La Peña(CM-L)",
+          "#8 Diego González(CM-R)",
+          "#17 Alejandro Muñiz García(LM)",
+          "#23 Asier Grande(RM)",
+          "#9 Mouhamed Ndiaye Sarr(F)",
+          "#28 Mamadou Sarr(CF-L)",
+          "#19 Antonio Molina(CF-R)"
+        ],
+        "bench": [
+          "#22 Fernando Díaz(SUB)",
+          "#27 Pape Aliou Mbaye(SUB)",
+          "#21 Darius Fustos(SUB)",
+          "#2 Carlos Luengo(SUB)",
+          "#29 Gahyeong Joo(SUB)",
+          "#6 Adilson Fernandes(SUB)",
+          "#20 Alejandro Millán Coutiño(SUB)",
+          "#7 Guillermo Castrillejo Manso(SUB)",
+          "#24 Bless Aniekan(SUB)",
+          "#13 Klavs Lauva(SUB)",
+          "#11 Luis Forcen(SUB)",
+          "#3 Oier Kortazar Eskauriaza(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#13 Andriy Lunin(G)",
+          "#3 Éder Militão(CD-L)",
+          "#14 Aurélien Tchouaméni(CD-R)",
+          "#18 Álvaro Carreras(LB)",
+          "#24 Denzel Dumfries(RB)",
+          "#21 Brahim Díaz(AM)",
+          "#27 Thiago Pitarch(LM)",
+          "#12 Trent Alexander-Arnold(RM)",
+          "#19 Carlos Espí(F)",
+          "#7 Vinícius Júnior(AM-L)",
+          "#9 Endrick(AM-R)"
+        ],
+        "bench": [
+          "#22 Antonio Rüdiger(SUB)",
+          "#31 Javier Navarro(SUB)",
+          "#25 Yan Diomande(SUB)",
+          "#29 Jorge Cestero(SUB)",
+          "#6 Eduardo Camavinga(SUB)",
+          "#20 Bernardo Silva(SUB)",
+          "#26 Sergio Mestre(SUB)",
+          "#15 Arda Güler(SUB)",
+          "#23 Ferland Mendy(SUB)",
+          "#41 Ángel Carvajal(SUB)",
+          "#40 Oscar Naasei Oppong(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15288,7 +16012,7 @@
     "league_slug": "esp.copa_del_rey",
     "league_name": "国王杯",
     "kickoff_cst": "2026-12-18 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401892122": {
     "state": "pre",
@@ -15336,7 +16060,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-18 16:40",
-    "updated_at_cst": "2026-12-18 03:02:20"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401937565": {
     "state": "pre",
@@ -15384,7 +16108,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-19 01:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401937562": {
     "state": "pre",
@@ -15432,7 +16156,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-19 01:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401937597": {
     "state": "pre",
@@ -15480,7 +16204,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-19 01:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401875016": {
     "state": "pre",
@@ -15528,7 +16252,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-19 01:30",
-    "updated_at_cst": "2026-12-18 03:02:18"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401875503": {
     "state": "pre",
@@ -15576,7 +16300,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-19 03:00",
-    "updated_at_cst": "2026-12-18 03:02:18"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401874996": {
     "state": "pre",
@@ -15624,7 +16348,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-19 03:45",
-    "updated_at_cst": "2026-12-18 03:02:18"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401884700": {
     "state": "pre",
@@ -15672,7 +16396,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-19 03:30",
-    "updated_at_cst": "2026-12-18 03:02:18"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401937569": {
     "state": "pre",
@@ -15720,7 +16444,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-19 03:45",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401937571": {
     "state": "pre",
@@ -15768,7 +16492,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-19 03:45",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401937581": {
     "state": "pre",
@@ -15816,7 +16540,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-19 03:45",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401937579": {
     "state": "pre",
@@ -15864,7 +16588,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-19 03:45",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401937593": {
     "state": "pre",
@@ -15912,7 +16636,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-19 03:45",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401937563": {
     "state": "pre",
@@ -15960,7 +16684,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-19 04:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401877501": {
     "state": "pre",
@@ -16008,7 +16732,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 12:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401877498": {
     "state": "pre",
@@ -16056,7 +16780,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 12:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401892121": {
     "state": "pre",
@@ -16104,7 +16828,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-19 12:00",
-    "updated_at_cst": "2026-12-18 03:02:20"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401877502": {
     "state": "pre",
@@ -16152,7 +16876,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 13:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:33"
   },
   "401877499": {
     "state": "pre",
@@ -16200,7 +16924,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 13:00",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401877492": {
     "state": "pre",
@@ -16248,7 +16972,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 13:30",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401877497": {
     "state": "pre",
@@ -16296,7 +17020,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 13:30",
-    "updated_at_cst": "2026-12-18 03:02:19"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401877503": {
     "state": "pre",
@@ -16344,7 +17068,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 14:00",
-    "updated_at_cst": "2026-12-18 03:02:20"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401877493": {
     "state": "pre",
@@ -16392,7 +17116,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 14:00",
-    "updated_at_cst": "2026-12-18 03:02:20"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401892120": {
     "state": "pre",
@@ -16440,7 +17164,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-19 14:00",
-    "updated_at_cst": "2026-12-18 03:02:20"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401877494": {
     "state": "pre",
@@ -16488,7 +17212,7 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 15:00",
-    "updated_at_cst": "2026-12-18 03:02:20"
+    "updated_at_cst": "2026-12-18 04:01:34"
   },
   "401877500": {
     "state": "pre",
@@ -16536,6 +17260,6 @@
     "league_slug": "jpn.1",
     "league_name": "日职联",
     "kickoff_cst": "2026-12-19 15:00",
-    "updated_at_cst": "2026-12-18 03:02:20"
+    "updated_at_cst": "2026-12-18 04:01:34"
   }
 }

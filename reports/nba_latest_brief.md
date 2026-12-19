@@ -1,21 +1,36 @@
-# 2026-12-19 NBA 2 场实时盘口、伤病与背靠背整理稿
+# 2026-12-19 NBA 4 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`190101` → `191301`（共 12 窗）
+- **对比窗口**：`190201` → `191401`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-20 08:00 | 老鹰 vs 魔术 | 63.4% / 36.6% | -4.5 | 218 | 客B2B 伤病主5/客5 |
-| 2026-12-20 09:00 | 独行侠 vs 公牛 | 68.5% / 31.5% | -6.5 | 228.5 | 客B2B 伤病主5/客2 |
+| 2026-12-20 07:00 | 黄蜂 vs 开拓者 | 36.9% / 63.1% | +4.5 | 212 | 主B2B 伤病主2/客5 🎯领防 |
+| 2026-12-20 08:00 | 老鹰 vs 魔术 | 63.2% / 36.8% | -4.5 | 217.5 | 客B2B 伤病主5/客5 |
+| 2026-12-20 09:00 | 独行侠 vs 公牛 | 68.4% / 31.6% | -6 | 228.5 | 客B2B 伤病主5/客2 |
+| 2026-12-20 10:00 | 掘金 vs 湖人 | 62.0% / 38.0% | -4.5 | 231.5 | 客B2B 伤病主4/客2 |
 
-### 1. 老鹰 vs 魔术（`2026-12-20 08:00`）
+### 1. 黄蜂 vs 开拓者（`2026-12-20 07:00`）
+- **战绩与攻防**：主队 东#13（9胜17负, 场均 103.7/108.5, W4） vs 客队 西#6（16胜11负, 场均 113.6/110.5, W1）
+- **⚡ 背靠背预警**：主队背靠背 
+- **主队官方伤病**：Brandon Miller(Day-To-Day,Head)、Kon Knueppel(Out,Hamstring Strain)
+- **客队官方伤病**：Yang Hansen(Out,Ankle Sprain)、Jrue Holiday(Out,Shoulder Strain)、Damian Lillard(Out,Calf Soreness)、Vit Krejci(Out,Ankle)、Shaedon Sharpe(Out,Knee Surgery)
+- **🎯 机构领防**：Novibet 领防客胜（赔率 1.48，去水 65.3%，高于均价 +2.2%）
+
+### 2. 老鹰 vs 魔术（`2026-12-20 08:00`）
 - **战绩与攻防**：主队 东#4（16胜10负, 场均 114.4/112.3, W1） vs 客队 东#6（14胜12负, 场均 109.1/109.1, W1）
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Aaron Wiggins(Out,Achilles Tendinitis)、Mouhamed Gueye(Out,Foot Fracture)、CJ McCollum(Out,Calf Strain)、Jalen Johnson(Out,Ankle Sprain)、Asa Newell(Out,Toe)
 - **客队官方伤病**：Wendell Carter Jr.(Day-To-Day,Ankle Sprain)、Noah Penda(Out,Hamstring Strain)、Jonathan Isaac(Out,Knee Not Specified)、Paolo Banchero(Out,Ankle Sprain)、Franz Wagner(Out,Ankle Sprain)
 
-### 2. 独行侠 vs 公牛（`2026-12-20 09:00`）
+### 3. 独行侠 vs 公牛（`2026-12-20 09:00`）
 - **战绩与攻防**：主队 西#7（15胜11负, 场均 113.2/111.8, L1） vs 客队 东#8（12胜15负, 场均 115.0/118.5, W2）
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jett Howard(Out,Knee Sprain)、Sergio de Larrea(Out,Knee Strain)、Tarik Biberovic(Out,Heel Inflammation)、Kyrie Irving(Out,Knee Not Specified)、P.J. Washington(Out,Finger Sprain)
-- **客队官方伤病**：Noa Essengue(Out,Neck)、Caleb Wilson(Out,Hand)
+- **客队官方伤病**：Noa Essengue(Day-To-Day,Neck)、Caleb Wilson(Out,Hand)
+
+### 4. 掘金 vs 湖人（`2026-12-20 10:00`）
+- **战绩与攻防**：主队 西#8（14胜11负, 场均 115.5/116.2, L1） vs 客队 西#2（21胜6负, 场均 117.8/112.1, W3）
+- **⚡ 背靠背预警**：客队背靠背
+- **主队官方伤病**：Derrick Jones Jr.(Day-To-Day,Not Injury Related)、Rui Hachimura(Day-To-Day,Not Injury Related)、Trevon Brazile(Out,Thumb Sprain)、Kris Dunn(Day-To-Day,Not Injury Related)
+- **客队官方伤病**：Matisse Thybulle(Day-To-Day,Knee Bruise)、Bronny James(Out,Illness)

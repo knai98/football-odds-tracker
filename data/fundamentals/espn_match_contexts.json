@@ -16204,7 +16204,7 @@
         "team_id": "107",
         "team_name": "Bologna",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -16285,16 +16285,27 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
-    "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "red_cards": [
+      {
+        "side": "home",
+        "minute": 54,
+        "player": "Christ Inao Oulaï"
+      },
+      {
+        "side": "away",
+        "minute": 66,
+        "player": "Goal! Fiorentina 1, Bologna 2. Roberto Piccoli (Bologna) converts the penalty with a right footed shot to the centre of the goal."
+      }
+    ],
+    "home_red_cards": 1,
+    "away_red_cards": 1,
+    "earliest_red_minute": 54,
+    "is_early_red_tainted": true,
     "espn_event_id": "401874836",
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-20 19:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401875506": {
     "state": "in",
@@ -16304,7 +16315,7 @@
         "team_id": "147",
         "team_name": "NEC Nijmegen",
         "ht_score": 1,
-        "ft_score": 1
+        "ft_score": 3
       },
       "away": {
         "team_id": "2726",
@@ -16407,7 +16418,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-20 19:15",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401882759": {
     "state": "pre",
@@ -16514,7 +16525,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-20 21:00",
-    "updated_at_cst": "2026-12-20 20:45:45"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401878739": {
     "state": "pre",
@@ -16547,10 +16558,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Bart Verbruggen(G)",
+          "#24 Ferdi Kadioglu(D)",
+          "#4 Pascal Struijk(D)",
+          "#44 Luka Vuskovic(D)",
+          "#21 Olivier Boscagli(D)",
+          "#29 Maxim De Cuyper(M)",
+          "#25 Diego Gómez(M)",
+          "#13 Pascal Gross(M)",
+          "#14 Chema Andrés(M)",
+          "#8 Jack Hinshelwood(M)",
+          "#19 Charalambos Kostoulas(F)"
+        ],
+        "bench": [
+          "#26 Yasin Ayari(SUB)",
+          "#27 Mats Wieffer(SUB)",
+          "#10 Georginio Rutter(SUB)",
+          "#3 Jaouen Hadjam(SUB)",
+          "#20 Costinha(SUB)",
+          "#30 Michael Svoboda(SUB)",
+          "#15 Ibrahim Osman(SUB)",
+          "#11 Yankuba Minteh(SUB)",
+          "#23 Jason Steele(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#28 Christian Walton(G)",
+          "#24 Jacob Greaves(D)",
+          "#26 Dara O'Shea(D)",
+          "#6 Issa Diop(D)",
+          "#42 Abdoul Ouattara(M)",
+          "#10 Julio Enciso(M)",
+          "#12 Florentino(M)",
+          "#3 Leif Davis(M)",
+          "#5 Azor Matusiwa(M)",
+          "#38 Daizen Maeda(M)",
+          "#9 Zian Flemming(F)"
+        ],
+        "bench": [
+          "#7 Fatawu Issahaku(SUB)",
+          "#32 Marcelino Núñez(SUB)",
+          "#33 Anis Mehmeti(SUB)",
+          "#23 Sasa Lukic(SUB)",
+          "#37 Kjell Scherpen(SUB)",
+          "#4 Cedric Kipre(SUB)",
+          "#29 Chuba Akpom(SUB)",
+          "#47 Jack Clarke(SUB)",
+          "#19 Emersonn(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -16562,7 +16627,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-20 22:00",
-    "updated_at_cst": "2026-12-20 20:01:06"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401879198": {
     "state": "pre",
@@ -16595,10 +16660,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#26 Matz Sels(G)",
+          "#31 Nikola Milenkovic(D)",
+          "#2 Ousmane Diomande(D)",
+          "#23 Jair Cunha(D)",
+          "#21 Xaver Schlager(M)",
+          "#14 Dan Ndoye(M)",
+          "#25 Luca Netz(M)",
+          "#27 Daniel Muñoz(M)",
+          "#6 Ibrahim Sangaré(M)",
+          "#10 Morgan Gibbs-White(M)",
+          "#19 Liam Delap(F)"
+        ],
+        "bench": [
+          "#49 Grady Mcdonnell(SUB)",
+          "#11 Igor Jesus(SUB)",
+          "#7 Callum Hudson-Odoi(SUB)",
+          "#22 Ryan Yates(SUB)",
+          "#12 John Victor(SUB)",
+          "#15 Arnaud Kalimuendo(SUB)",
+          "#34 Ola Aina(SUB)",
+          "#33 Steven Benda(SUB)",
+          "#3 Neco Williams(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-2-3-1",
+        "starters": [
+          "#1 Jordan Pickford(G)",
+          "#34 Merlin Röhl(D)",
+          "#6 James Tarkowski(D)",
+          "#4 Jarrad Branthwaite(D)",
+          "#16 Vitaliy Mykolenko(D)",
+          "#20 Tyler Dibling(M)",
+          "#30 Hayden Hackney(M)",
+          "#19 Tyrique George(M)",
+          "#37 James Garner(M)",
+          "#8 Kiernan Dewsbury-Hall(M)",
+          "#11 Thierno Barry(F)"
+        ],
+        "bench": [
+          "#10 Jack Grealish(SUB)",
+          "#58 Braiden Graham(SUB)",
+          "#15 Jake O'Brien(SUB)",
+          "#24 Charly Alcaraz(SUB)",
+          "#12 Mark Travers(SUB)",
+          "#45 Harrison Armstrong(SUB)",
+          "#22 Brennan Johnson(SUB)",
+          "#2 Ainsley Maitland-Niles(SUB)",
+          "#5 Michael Keane(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -16610,7 +16729,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-20 22:00",
-    "updated_at_cst": "2026-12-20 20:01:06"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401878738": {
     "state": "pre",
@@ -16643,10 +16762,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#22 Robin Roefs(G)",
+          "#20 Nordi Mukiele(D)",
+          "#13 Luke O'Nien(D)",
+          "#4 Kevin Danso(D)",
+          "#17 Reinildo Mandava(M)",
+          "#10 Nilson Angulo(M)",
+          "#19 Habib Diarra(M)",
+          "#12 Thomas Meunier(M)",
+          "#32 Trai Hume(M)",
+          "#29 Jules Ahoka(M)",
+          "#57 Tymur Tutierov(F)"
+        ],
+        "bench": [
+          "#48 Jenson Arron Jones(SUB)",
+          "#31 Melker Ellborg(SUB)",
+          "#40 Jack Whittaker(SUB)",
+          "#77 Tom Proctor(SUB)",
+          "#27 Noah Sadiki(SUB)",
+          "#6 Dayann Methalie(SUB)",
+          "#39 Malick Fofana(SUB)",
+          "#37 Jocelin Ta Bi(SUB)",
+          "#50 Juan Angulo(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#1 Dean Henderson(G)",
+          "#8 Jefferson Lerma(D)",
+          "#26 Chris Richards(D)",
+          "#5 Axel Disasi(D)",
+          "#24 Darío Osorio(M)",
+          "#33 Ben Chilwell(M)",
+          "#30 Óscar Mingueza(M)",
+          "#20 Adam Wharton(M)",
+          "#10 Yéremy Pino(M)",
+          "#18 Daichi Kamada(M)",
+          "#14 Jean-Philippe Mateta(F)"
+        ],
+        "bench": [
+          "#19 Will Hughes(SUB)",
+          "#31 Remi Matthews(SUB)",
+          "#11 Dwight McNeil(SUB)",
+          "#81 Lucca Benetton(SUB)",
+          "#9 Eddie Nketiah(SUB)",
+          "#29 Evann Guessand(SUB)",
+          "#12 Zavier Gozo(SUB)",
+          "#22 Jørgen Strand Larsen(SUB)",
+          "#25 Anan Khalaili(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -16658,7 +16831,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-20 22:00",
-    "updated_at_cst": "2026-12-20 20:01:06"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401874785": {
     "state": "pre",
@@ -16706,7 +16879,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-20 22:00",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401875118": {
     "state": "pre",
@@ -16754,7 +16927,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-20 22:00",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401875509": {
     "state": "pre",
@@ -16860,7 +17033,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-20 21:30",
-    "updated_at_cst": "2026-12-20 20:45:45"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401875504": {
     "state": "pre",
@@ -16968,7 +17141,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-20 21:30",
-    "updated_at_cst": "2026-12-20 20:45:45"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937566": {
     "state": "pre",
@@ -17016,7 +17189,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-20 21:45",
-    "updated_at_cst": "2026-12-20 20:45:45"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937584": {
     "state": "pre",
@@ -17064,7 +17237,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-20 21:45",
-    "updated_at_cst": "2026-12-20 20:45:45"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937599": {
     "state": "pre",
@@ -17112,7 +17285,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-20 21:45",
-    "updated_at_cst": "2026-12-20 20:45:45"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937568": {
     "state": "pre",
@@ -17160,7 +17333,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-20 21:45",
-    "updated_at_cst": "2026-12-20 20:45:45"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937596": {
     "state": "pre",
@@ -17208,7 +17381,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-20 21:45",
-    "updated_at_cst": "2026-12-20 20:45:45"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401884697": {
     "state": "pre",
@@ -17256,7 +17429,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-20 22:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401882764": {
     "state": "pre",
@@ -17304,7 +17477,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-20 23:15",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401875507": {
     "state": "pre",
@@ -17352,7 +17525,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-20 23:45",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401879204": {
     "state": "pre",
@@ -17400,7 +17573,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-20 20:01:06"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401875045": {
     "state": "pre",
@@ -17448,7 +17621,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-21 01:00",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401884694": {
     "state": "pre",
@@ -17496,7 +17669,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937570": {
     "state": "pre",
@@ -17544,7 +17717,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937578": {
     "state": "pre",
@@ -17592,7 +17765,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937583": {
     "state": "pre",
@@ -17640,7 +17813,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937573": {
     "state": "pre",
@@ -17688,7 +17861,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937574": {
     "state": "pre",
@@ -17736,7 +17909,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401882766": {
     "state": "pre",
@@ -17784,7 +17957,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-21 01:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401882761": {
     "state": "pre",
@@ -17832,7 +18005,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-21 01:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401884693": {
     "state": "pre",
@@ -17880,7 +18053,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-21 02:30",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401875505": {
     "state": "pre",
@@ -17928,7 +18101,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-21 03:00",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401882763": {
     "state": "pre",
@@ -17976,7 +18149,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-21 04:00",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401874777": {
     "state": "pre",
@@ -18024,7 +18197,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-21 03:45",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401937580": {
     "state": "pre",
@@ -18072,7 +18245,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 04:00",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401892117": {
     "state": "pre",
@@ -18120,7 +18293,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-21 16:00",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401879202": {
     "state": "pre",
@@ -18168,7 +18341,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-22 04:00",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   },
   "401882765": {
     "state": "pre",
@@ -18216,6 +18389,6 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-22 04:00",
-    "updated_at_cst": "2026-12-20 20:01:07"
+    "updated_at_cst": "2026-12-20 21:01:27"
   }
 }

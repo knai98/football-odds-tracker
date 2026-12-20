@@ -1,26 +1,26 @@
 # 2026-12-20 NBA 10 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`200801` → `201900`（共 12 窗）
+- **对比窗口**：`200900` → `202001`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-21 04:00 | 篮网 vs 奇才 | 58.6% / 41.4% | -3 | 224 | 伤病主1/客5 🔥变盘 |
+| 2026-12-21 04:00 | 篮网 vs 奇才 | 58.5% / 41.5% | -3 | 224 | 伤病主1/客5 🔥变盘 |
 | 2026-12-21 04:30 | 猛龙 vs 火箭 | 28.1% / 71.9% | +7.5 | 223 | 伤病主5/客1 |
-| 2026-12-21 05:00 | 灰熊 vs 太阳 | 62.8% / 37.2% | -4.5 | 221.5 | 伤病主5/客5 |
-| 2026-12-21 07:00 | 热火 vs 国王 | 86.3% / 13.7% | -13.5 | 233.5 | 伤病主2/客2 🎯领防 |
+| 2026-12-21 05:00 | 灰熊 vs 太阳 | 63.4% / 36.6% | -4.5 | 221.5 | 伤病主5/客5 🎯领防 |
+| 2026-12-21 07:00 | 热火 vs 国王 | 86.5% / 13.5% | -13.5 | 233.5 | 伤病主2/客2 🎯领防 |
 | 2026-12-21 07:00 | 骑士 vs 爵士 | 73.0% / 27.0% | -7.5 | 238.5 | 伤病主1/客2 |
-| 2026-12-21 08:00 | 鹈鹕 vs 马刺 | 19.9% / 80.1% | +10 | 226 | 伤病主5/客4 |
-| 2026-12-21 08:00 | 老鹰 vs 雷霆 | 49.5% / 50.5% | +1 | 224.5 | 主B2B 伤病主5/客5 |
-| 2026-12-21 09:00 | 凯尔特人 vs 活塞 | 72.2% / 27.8% | -7.5 | 213 | 伤病主1/客5 |
+| 2026-12-21 08:00 | 鹈鹕 vs 马刺 | 20.3% / 79.7% | +10 | 226 | 伤病主5/客4 🎯领防 |
+| 2026-12-21 08:00 | 老鹰 vs 雷霆 | 49.4% / 50.6% | +1 | 224.5 | 主B2B 伤病主5/客5 |
+| 2026-12-21 09:00 | 凯尔特人 vs 活塞 | 72.8% / 27.2% | -7.5 | 213 | 伤病主1/客5 🎯领防 |
 | 2026-12-21 09:00 | 雄鹿 vs 勇士 | 33.7% / 66.3% | +5.5 | 232.5 | 伤病主4/客5 |
-| 2026-12-21 11:00 | 快船 vs 步行者 | 38.9% / 61.1% | +4 | 223.5 | 伤病主5/客5 |
+| 2026-12-21 11:00 | 快船 vs 步行者 | 38.8% / 61.2% | +4 | 223.5 | 伤病主5/客5 |
 
 ### 1. 篮网 vs 奇才（`2026-12-21 04:00`）
 - **战绩与攻防**：主队 东#13（9胜18负, 场均 110.7/116.1, L2） vs 客队 东#12（10胜18负, 场均 109.0/115.5, W1）
 - **主队官方伤病**：Nolan Traore(Out,Hamstring Strain)
 - **客队官方伤病**：Tre Johnson(Day-To-Day,Knee Bruise)、Anthony Davis(Day-To-Day,Back)、Tristan Vukcevic(Out,Hip Pinched Nerve)、Justin Champagnie(Out,Foot Not Specified)、Jamir Watkins(Out,Knee Surgery)
-- **🔥 变盘雷达**：独赢主胜去水概率变化 +4.1%
+- **🔥 变盘雷达**：独赢主胜去水概率变化 +4.0%
 
 ### 2. 猛龙 vs 火箭（`2026-12-21 04:30`）
 - **战绩与攻防**：主队 东#9（11胜16负, 场均 112.0/111.7, W1） vs 客队 西#3（21胜7负, 场均 118.5/109.5, W2）
@@ -31,12 +31,13 @@
 - **战绩与攻防**：主队 西#5（19胜10负, 场均 115.8/109.7, L1） vs 客队 西#11（13胜14负, 场均 113.1/114.4, W3）
 - **主队官方伤病**：Karim Lopez(Out,Hamstring Strain)、Quinten Post(Out,Ankle Sprain)、Cameron Boozer(Out,Ankle Sprain)、Lawson Lovering(Day-To-Day,Toe Sprain)、Ty Jerome(Out,Hamstring Strain)
 - **客队官方伤病**：Luke Kennard(Out,Back Sprain)、Koa Peat(Out,Ankle Soreness)、Collin Gillespie(Out,Ankle Sprain)、Dillon Brooks(Day-To-Day,Knee Soreness)、Mark Williams(Out,Shoulder Surgery)
+- **🎯 机构领防**：Fonbet 领防主胜（赔率 1.46，去水 66.3%，高于均价 +2.9%）
 
 ### 4. 热火 vs 国王（`2026-12-21 07:00`）
 - **战绩与攻防**：主队 东#3（18胜9负, 场均 118.4/116.0, W1） vs 客队 西#15（4胜22负, 场均 106.8/118.1, W1）
 - **主队官方伤病**：Andrew Wiggins(Day-To-Day,Personal)、Davion Mitchell(Day-To-Day,Hamstring Soreness)
 - **客队官方伤病**：Keegan Murray(Out,Ankle)、Ben Simmons(Out,Achilles Surgery)
-- **🎯 机构领防**：Novibet 领防主胜（赔率 1.1，去水 89.4%，高于均价 +3.0%）
+- **🎯 机构领防**：Novibet 领防主胜（赔率 1.1，去水 89.4%，高于均价 +2.9%）
 
 ### 5. 骑士 vs 爵士（`2026-12-21 07:00`）
 - **战绩与攻防**：主队 东#11（11胜17负, 场均 115.1/117.7, L1） vs 客队 西#13（7胜22负, 场均 110.7/117.4, L4）
@@ -47,6 +48,7 @@
 - **战绩与攻防**：主队 西#12（8胜21负, 场均 114.2/119.9, L3） vs 客队 西#1（23胜6负, 场均 116.4/106.6, L1）
 - **主队官方伤病**：Bennedict Mathurin(Out,Foot Plantar Fasciitis)、Karlo Matkovic(Out,Achilles Soreness)、Bryce McGowens(Day-To-Day,Illness)、Trendon Watford(Day-To-Day,Ankle Sprain)、AJ Johnson(Day-To-Day,Knee Soreness)
 - **客队官方伤病**：Tobias Harris(Out,Calf)、Jayden Quaintance(Out,Knee Surgery)、De'Aaron Fox(Out,Hamstring Strain)、Keldon Johnson(Out,Hamstring Strain)
+- **🎯 机构领防**：Novibet 领防客胜（赔率 1.19，去水 82.2%，高于均价 +2.4%）
 
 ### 7. 老鹰 vs 雷霆（`2026-12-21 08:00`）
 - **战绩与攻防**：主队 东#4（17胜10负, 场均 113.9/111.5, W2） vs 客队 西#9（14胜13负, 场均 113.0/110.7, L1）
@@ -58,6 +60,7 @@
 - **战绩与攻防**：主队 东#1（20胜8负, 场均 113.7/104.1, W8） vs 客队 东#5（16胜11负, 场均 110.9/106.9, W1）
 - **主队官方伤病**：Neemias Queta(Day-To-Day,Knee Bruise)
 - **客队官方伤病**：Javonte Green(Out,Groin Strain)、Paul Reed(Out,Ankle Sprain)、Jalen Duren(Day-To-Day,Hamstring)、Cade Cunningham(Out,Knee)、Taurean Prince(Out,Knee Surgery)
+- **🎯 机构领防**：Fonbet 领防主胜（赔率 1.3，去水 75.0%，高于均价 +2.2%）
 
 ### 9. 雄鹿 vs 勇士（`2026-12-21 09:00`）
 - **战绩与攻防**：主队 东#15（5胜24负, 场均 110.1/120.6, L6） vs 客队 西#10（14胜13负, 场均 113.1/113.7, L3）

@@ -14154,14 +14154,14 @@
     "updated_at_cst": "2026-12-21 00:01:21"
   },
   "401884697": {
-    "state": "in",
+    "state": "post",
     "venue": "Europa-Park Stadion",
     "teams": {
       "home": {
         "team_id": "126",
         "team_name": "SC Freiburg",
         "ht_score": 1,
-        "ft_score": 1
+        "ft_score": 2
       },
       "away": {
         "team_id": "134",
@@ -14244,16 +14244,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 89,
+        "player": "Angelo Stiller"
+      }
+    ],
     "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
+    "away_red_cards": 1,
+    "earliest_red_minute": 89,
     "is_early_red_tainted": false,
     "espn_event_id": "401884697",
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-20 22:30",
-    "updated_at_cst": "2026-12-21 00:01:20"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401882764": {
     "state": "in",
@@ -14268,8 +14274,8 @@
       "away": {
         "team_id": "1068",
         "team_name": "Atlético Madrid",
-        "ht_score": 0,
-        "ft_score": 0
+        "ht_score": 1,
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -14359,7 +14365,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-20 23:15",
-    "updated_at_cst": "2026-12-21 00:01:20"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401875507": {
     "state": "in",
@@ -14467,23 +14473,23 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-20 23:45",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401879204": {
-    "state": "pre",
+    "state": "in",
     "venue": "Emirates Stadium",
     "teams": {
       "home": {
         "team_id": "359",
         "team_name": "Arsenal",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 1,
+        "ft_score": 1
       },
       "away": {
         "team_id": "360",
         "team_name": "Manchester United",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14504,16 +14510,16 @@
         "formation": "4-2-3-1",
         "starters": [
           "#1 David Raya(G)",
-          "#4 Ben White(D)",
-          "#6 Gabriel Magalhães(D)",
-          "#5 Piero Hincapié(D)",
-          "#15 Ezri Konsa(D)",
-          "#8 Martin Ødegaard(M)",
-          "#20 Noni Madueke(M)",
-          "#41 Declan Rice(M)",
-          "#39 Bruno Guimarães(M)",
-          "#17 Christos Tzolis(M)",
-          "#29 Kai Havertz(F)"
+          "#6 Gabriel Magalhães(CD-L)",
+          "#15 Ezri Konsa(CD-R)",
+          "#5 Piero Hincapié(LB)",
+          "#4 Ben White(RB)",
+          "#8 Martin Ødegaard(AM)",
+          "#39 Bruno Guimarães(LM)",
+          "#41 Declan Rice(RM)",
+          "#29 Kai Havertz(F)",
+          "#17 Christos Tzolis(AM-L)",
+          "#20 Noni Madueke(AM-R)"
         ],
         "bench": [
           "#10 Eberechi Eze(SUB)",
@@ -14534,16 +14540,16 @@
         "formation": "4-2-3-1",
         "starters": [
           "#1 Senne Lammens(G)",
-          "#23 Luke Shaw(D)",
-          "#3 Noussair Mazraoui(D)",
-          "#5 Harry Maguire(D)",
-          "#2 Diogo Dalot(D)",
-          "#37 Kobbie Mainoo(M)",
-          "#7 Mason Mount(M)",
-          "#19 Bryan Mbeumo(M)",
-          "#8 Bruno Fernandes(M)",
-          "#17 Andrey Santos(M)",
-          "#9 Marcus Rashford(F)"
+          "#23 Luke Shaw(CD-L)",
+          "#5 Harry Maguire(CD-R)",
+          "#2 Diogo Dalot(LB)",
+          "#3 Noussair Mazraoui(RB)",
+          "#8 Bruno Fernandes(AM)",
+          "#17 Andrey Santos(LM)",
+          "#37 Kobbie Mainoo(RM)",
+          "#9 Marcus Rashford(F)",
+          "#7 Mason Mount(AM-L)",
+          "#19 Bryan Mbeumo(AM-R)"
         ],
         "bench": [
           "#10 Matheus Cunha(SUB)",
@@ -14569,7 +14575,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-21 00:01:20"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401875045": {
     "state": "pre",
@@ -14602,10 +14608,76 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#1 Justin Bijlow(G)",
+          "#27 Alessandro Marcandalli(CD)",
+          "#22 Johan Vásquez(CD-L)",
+          "#3 Kingsley Ehizibue(CD-R)",
+          "#97 Djibril Sow(CM-L)",
+          "#32 Morten Frendrup(CM-R)",
+          "#2 Mario Mitaj(LM)",
+          "#77 Mikael Ellertsson(RM)",
+          "#18 Milutin Osmajic(F)",
+          "#25 Hamed Traoré(CF-L)",
+          "#10 Junior Messias(CF-R)"
+        ],
+        "bench": [
+          "#9 Vitinha(SUB)",
+          "#20 Stefano Sabelli(SUB)",
+          "#31 David Puczka(SUB)",
+          "#11 Ethan Meichtry(SUB)",
+          "#99 Franz Stolz(SUB)",
+          "#92 Stephan El Shaarawy(SUB)",
+          "#16 Cody Drameh(SUB)",
+          "#39 Daniele Sommariva(SUB)",
+          "#76 Lorenzo Venturino(SUB)",
+          "#4 Alexsandro Amorim(SUB)",
+          "#17 Elias Havel(SUB)",
+          "#8 Tommaso Baldanzi(SUB)",
+          "#5 Leo Østigard(SUB)",
+          "#71 Samuel Wiafe(SUB)",
+          "#34 Sebastian Otoa(SUB)"
+        ],
+        "bench_count": 15,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-5-2",
+        "starters": [
+          "#40 Maduka Okoye(G)",
+          "#27 Christian Kabasele(CD)",
+          "#28 Oumar Solet(CD-L)",
+          "#16 Matteo Palma(CD-R)",
+          "#32 Jurgen Ekkelenkamp(CM-L)",
+          "#4 Sandi Lovric(CM-R)",
+          "#8 Jesper Karlström(AM)",
+          "#11 Hassane Kamara(LM)",
+          "#14 James Abankwah(RM)",
+          "#15 Bayo Youssouf(CF-L)",
+          "#10 Nicolò Zaniolo(CF-R)"
+        ],
+        "bench": [
+          "#23 Mërgim Vojvoda(SUB)",
+          "#20 Juan David Arizala(SUB)",
+          "#38 Lennon Miller(SUB)",
+          "#30 Giorgi Chakvetadze(SUB)",
+          "#41 Bartosz Mrozek(SUB)",
+          "#45 Giulio Vinciati(SUB)",
+          "#46 Unai Gómez(SUB)",
+          "#13 Nicolò Bertola(SUB)",
+          "#93 Daniele Padelli(SUB)",
+          "#91 Lazar Jovanovic(SUB)",
+          "#7 Idrissa Gueye(SUB)",
+          "#24 Jakub Piotrowski(SUB)",
+          "#77 Enzo Ebosse(SUB)",
+          "#5 David Alaba(SUB)",
+          "#6 Oier Zarraga(SUB)"
+        ],
+        "bench_count": 15,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14617,23 +14689,23 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-21 01:00",
-    "updated_at_cst": "2026-12-21 00:01:20"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401884694": {
-    "state": "pre",
+    "state": "in",
     "venue": "Stadion An der Alten Försterei",
     "teams": {
       "home": {
         "team_id": "598",
         "team_name": "1. FC Union Berlin",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "7911",
         "team_name": "TSG Hoffenheim",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 2,
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -14655,8 +14727,8 @@
         "starters": [
           "#1 Frederik Ronnow(G)",
           "#14 Leopold Querfeld(CD)",
-          "#4 Zeno Van Den Bosch(CD-L)",
-          "#5 Marvin Friedrich(CD-R)",
+          "#5 Marvin Friedrich(CD-L)",
+          "#4 Zeno Van Den Bosch(CD-R)",
           "#6 Aljoscha Kemlein(CM-L)",
           "#11 Jeong Woo-Yeong(CM-R)",
           "#20 Michel Aebischer(AM)",
@@ -14719,23 +14791,23 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401937570": {
-    "state": "pre",
+    "state": "in",
     "venue": "Stade Alain Metayer",
     "teams": {
       "home": {
         "team_id": "16925",
         "team_name": "Bressuire",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "17621",
         "team_name": "Anglet Genets",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14752,10 +14824,63 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "5-3-2",
+        "starters": [
+          "#1 Maxence Serra(G)",
+          "#6 Enzo Barreira(CD)",
+          "#5 Louison Billeau(CD-L)",
+          "#4 Latif Saïd(CD-R)",
+          "#3 Romain Robert(LB)",
+          "#2 Axel Babonneau(RB)",
+          "#8 Mathurin Maudet(CM)",
+          "#11 Jordan Battais(CM-L)",
+          "#10 Jules Rambaud(CM-R)",
+          "#9 Anatole Dabin(CF-L)",
+          "#7 Mehoue Traore(CF-R)"
+        ],
+        "bench": [
+          "#20 Emilien Bodin Paulet(SUB)",
+          "#15 Armand Tellier(SUB)",
+          "#12 Seydou Ibrahim Doumbia(SUB)",
+          "#17 Albert Roulet(SUB)",
+          "#13 Noah Liaigre(SUB)",
+          "#19 David Charif(SUB)",
+          "#16 Inan Kosan(SUB)",
+          "#14 Maxime Bacle(SUB)",
+          "#18 Ali Babouzid Larbas(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "5-4-1",
+        "starters": [
+          "#1 Thomas Secchi(G)",
+          "#6 Bixente Vincent Mendiburu(CD)",
+          "#5 Mathis Lapeyre(CD-L)",
+          "#4 Loan Husson(CD-R)",
+          "#3 Enzo Martinez(LB)",
+          "#2 Valentin Picoulet Sonder(RB)",
+          "#8 Jimmy Estève(CM-L)",
+          "#7 Nicolas Hervy(CM-R)",
+          "#10 Thibault Lapeyre(LM)",
+          "#11 Hugo Dellas(RM)",
+          "#9 Xan Daguerre(F)"
+        ],
+        "bench": [
+          "#13 Malick Diane Gastdorf(SUB)",
+          "#15 Elhadji Issa Sarr(SUB)",
+          "#14 Lucas Laplace-Palette(SUB)",
+          "#19 Tom Tidas(SUB)",
+          "#16 Valentin Da Ros(SUB)",
+          "#17 Kalusivikako Luanda Luvunu(SUB)",
+          "#12 Enzo Daguerre(SUB)",
+          "#18 Ibrahim Taounti(SUB)"
+        ],
+        "bench_count": 8,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14767,23 +14892,23 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401937578": {
-    "state": "pre",
+    "state": "in",
     "venue": "Stade Robert Bobin",
     "teams": {
       "home": {
         "team_id": "18400",
         "team_name": "FC Fleury 91",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "7718",
         "team_name": "Concarneau",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 1,
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -14800,38 +14925,96 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-4-2",
+        "starters": [
+          "#1 Antoine Petit(G)",
+          "#5 Hamadou Karamoko(CD-L)",
+          "#4 Freddy Colombo(CD-R)",
+          "#3 Jean-Pierre Morgan(LB)",
+          "#2 Cheikhou Cissé(RB)",
+          "#6 Cyril Khetir(CM-L)",
+          "#8 Titouan Thomas(CM-R)",
+          "#11 Nadir Homssa(LM)",
+          "#10 Yoann Le Mehaute(RM)",
+          "#9 Souleymane Anne(CF-L)",
+          "#7 Yannis Verdier(CF-R)"
+        ],
+        "bench": [
+          "#14 Jovanie Tchouatcha(SUB)",
+          "#18 Ali Rouba(SUB)",
+          "#13 Heraba Gassama(SUB)",
+          "#17 Valentin Lavigne(SUB)",
+          "#16 Gael Alette(SUB)",
+          "#20 Jonathan Rivas Marouani(SUB)",
+          "#15 Gregoire Lefebvre(SUB)",
+          "#12 Quentin Vogt(SUB)",
+          "#19 Kevin Farade(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "5-4-1",
+        "starters": [
+          "#1 Pierre Patron(G)",
+          "#4 Demba Yatera(CD)",
+          "#5 Djessine Seba(CD-L)",
+          "#6 Raimane Daou(CD-R)",
+          "#2 Kaïs Benabdelouahed(LB)",
+          "#3 Jimmy Halby Touré(RB)",
+          "#8 Nabil Homssa(CM-L)",
+          "#10 Thibault Sinquin(CM-R)",
+          "#11 Baptiste Macon(LM)",
+          "#7 Aly Sidibé(RM)",
+          "#9 Stan Janno(F)"
+        ],
+        "bench": [
+          "#15 Diego Rudent(SUB)",
+          "#14 Glenn Hocquet(SUB)",
+          "#17 Jules Varvat(SUB)",
+          "#18 Flavio Da Silva(SUB)",
+          "#12 Garland Gbelle(SUB)",
+          "#16 Vincent Viot(SUB)",
+          "#13 Théïs Caro(SUB)"
+        ],
+        "bench_count": 7,
+        "short_bench_warning": false
       }
     },
-    "red_cards": [],
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 28,
+        "player": "Raimane Daou"
+      }
+    ],
     "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "away_red_cards": 1,
+    "earliest_red_minute": 28,
+    "is_early_red_tainted": true,
     "espn_event_id": "401937578",
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401937583": {
-    "state": "pre",
+    "state": "in",
     "venue": "Stade Gaston Bonnet",
     "teams": {
       "home": {
         "team_id": "134101",
         "team_name": "Pays de Saint-Omer",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "18064",
         "team_name": "Racing Besancon",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 2,
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -14848,10 +15031,62 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "5-4-1",
+        "starters": [
+          "#1 Julien Brefort(G)",
+          "#6 Maxime Leblond(CD)",
+          "#5 Clément Brasseur(CD-L)",
+          "#4 Raphaël Flahaut(CD-R)",
+          "#3 Sacha Strobbe(LB)",
+          "#2 Lucas Telliez(RB)",
+          "#8 Asik Hasib(CM-L)",
+          "#10 Viktor Vermersch-Julien(CM-R)",
+          "#7 Gregor Geru(LM)",
+          "#11 Luca Strobbe(RM)",
+          "#9 Enzo Hairion(F)"
+        ],
+        "bench": [
+          "#19 Argjend Mernica(SUB)",
+          "#18 Rémi Lebigot(SUB)",
+          "#17 Julien Kostrzewa(SUB)",
+          "#12 Louis Beaucamp(SUB)",
+          "#20 Julien Perrault(SUB)",
+          "#14 Hugo Dubreucq(SUB)",
+          "#16 Éliot Martel(SUB)",
+          "#13 Clément Clabaux(SUB)",
+          "#15 Gabin Dumenil(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-1-2",
+        "starters": [
+          "#1 Théo Louis(G)",
+          "#4 Safwan Mbae(CD)",
+          "#5 Maka Gakou(CD-L)",
+          "#2 Roman Minary(CD-R)",
+          "#6 Samuel Robert(CM-L)",
+          "#8 Maramadou-Lamine Kaba(CM-R)",
+          "#10 Kévin Hoggas(AM)",
+          "#3 Bruno Sambo(LM)",
+          "#7 Mattéo Fenollar(RM)",
+          "#9 Alexis Chaillet(CF-L)",
+          "#11 Naïm-Karim Cissokho(CF-R)"
+        ],
+        "bench": [
+          "#15 Kalpi Ouattara(SUB)",
+          "#14 Dariel Alberto Bernal Madruga(SUB)",
+          "#13 Victor Tilliez(SUB)",
+          "#17 Rolys N'Ganzi(SUB)",
+          "#12 Maxence Verquin(SUB)",
+          "#16 Ibrahim Diarra(SUB)",
+          "#18 Elian Chambon(SUB)"
+        ],
+        "bench_count": 7,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14863,23 +15098,23 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401937573": {
-    "state": "pre",
+    "state": "in",
     "venue": "Stade Charles Ehrmann",
     "teams": {
       "home": {
         "team_id": "134135",
         "team_name": "Riviera",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "174",
         "team_name": "AS Monaco",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 2,
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -14896,10 +15131,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-1-4-1",
+        "starters": [
+          "#1 Mathis Poleri Alunno(G)",
+          "#5 Ernest N'Sengo(CD-L)",
+          "#4 Ludovic Ouedraogo(CD-R)",
+          "#6 Maxime Bertin(DM)",
+          "#3 Iheb Lahouel(LB)",
+          "#2 Davidson Guéguen(RB)",
+          "#8 Florian Baranik(CM-L)",
+          "#7 Enzo Peirano(CM-R)",
+          "#11 Akram El Mardi(LM)",
+          "#10 Hatmen Reibec(RM)",
+          "#9 Cédric Backoula Nkouta(F)"
+        ],
+        "bench": [
+          "#15 Youssef Ajroud(SUB)",
+          "#17 Rocco Carracoi(SUB)",
+          "#18 Zakaria Grich(SUB)",
+          "#14 Wassim Mohamed Felfoul(SUB)",
+          "#20 Mathis Jules(SUB)",
+          "#16 Antoine Maiffret(SUB)",
+          "#13 Shaym Moussa(SUB)",
+          "#19 Loïc Guilvic Gagnon(SUB)",
+          "#12 Enzo Baglieri(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-1-4-1",
+        "starters": [
+          "#1 Philipp Köhn(G)",
+          "#5 Eric Dier(CD-L)",
+          "#2 Sadibou Sané(CD-R)",
+          "#8 Lamine Camara(DM)",
+          "#3 Názinho(LB)",
+          "#4 Jordan Teze(RB)",
+          "#6 Edan Diop(CM-L)",
+          "#10 Matthis Abline(CM-R)",
+          "#7 Mathys Detourbet(LM)",
+          "#11 Ilies Belmokhtar(RM)",
+          "#9 Folarin Balogun(F)"
+        ],
+        "bench": [
+          "#18 Takumi Minamino(SUB)",
+          "#20 Mamadou Coulibaly(SUB)",
+          "#17 Stanis Idumbo(SUB)",
+          "#19 Ilane Touré(SUB)",
+          "#12 Ansu Fati(SUB)",
+          "#14 Aleksandr Golovin(SUB)",
+          "#13 Christian Mawissa(SUB)",
+          "#16 Lukas Hradecky(SUB)",
+          "#15 Denis Zakaria(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14911,23 +15200,23 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401937574": {
-    "state": "pre",
+    "state": "in",
     "venue": "Stade Malpasse",
     "teams": {
       "home": {
         "team_id": "17623",
         "team_name": "US Marseille Endoume",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "11895",
         "team_name": "Bourg-Peronnas",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -14944,10 +15233,63 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "5-3-2",
+        "starters": [
+          "#1 Fabien Pasqualini(G)",
+          "#4 Toufik Saber(CD)",
+          "#3 Djibril Diarra(CD-L)",
+          "#5 Lucas Leporini(CD-R)",
+          "#10 Guillaume Bosca(LB)",
+          "#2 Redouane Bennezzar(RB)",
+          "#8 Dylan Sylvain Devadoss(CM)",
+          "#6 Taoufik El Faqyh(CM-L)",
+          "#7 Jordan De Santi(CM-R)",
+          "#11 Kadour Belabid(CF-L)",
+          "#9 Samih Hadji(CF-R)"
+        ],
+        "bench": [
+          "#15 Gabriel Dutertre(SUB)",
+          "#19 Salim Korid(SUB)",
+          "#17 Jonathan Philippe Gilles Parpeix(SUB)",
+          "#14 Christian Oddoumba(SUB)",
+          "#20 Cyril Alberghi(SUB)",
+          "#16 Frederic Manfredi(SUB)",
+          "#18 Alexandre Mangoni(SUB)",
+          "#13 Fakri Boina(SUB)",
+          "#12 Abdlatif Hachimi(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#1 Pierre Popp(G)",
+          "#5 Quentin Lacour(CD)",
+          "#3 Noah Dede-Lhomme(CD-L)",
+          "#4 Adam Dihad(CD-R)",
+          "#10 Tom Gomes(CM-L)",
+          "#6 Alvin Krizoua(CM-R)",
+          "#2 Victor Lebas(LM)",
+          "#7 Grégory Coelho(RM)",
+          "#9 Mathis Lainé(F)",
+          "#11 Thibaut-André Ehling(CF-L)",
+          "#8 Tom Frayssinous(CF-R)"
+        ],
+        "bench": [
+          "#16 Lenny Montfort(SUB)",
+          "#19 Mathéo Tyburn(SUB)",
+          "#18 Aymen Sabri(SUB)",
+          "#14 Yassine Abraou(SUB)",
+          "#12 Mahmoud El Wakil(SUB)",
+          "#13 Mounir El Hajjami(SUB)",
+          "#20 Esteban Alberto(SUB)",
+          "#15 Romain Muro(SUB)"
+        ],
+        "bench_count": 8,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -14959,7 +15301,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 00:30",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401882766": {
     "state": "pre",
@@ -14992,10 +15334,69 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-4-2",
+        "starters": [
+          "#13 Adrián Rodríguez(G)",
+          "#14 Nahuel Tenaglia(D)",
+          "#17 Jonny(D)",
+          "#16 Ville Koski(D)",
+          "#21 Abde Rebbach(D)",
+          "#8 Antonio Blanco(M)",
+          "#7 Ángel Pérez(M)",
+          "#4 Denis Suárez(M)",
+          "#19 Pablo Ibáñez(M)",
+          "#11 Toni Martínez(F)",
+          "#15 Lucas Boyé(F)"
+        ],
+        "bench": [
+          "#20 Aitor Mañas(SUB)",
+          "#33 Rúben Montero(SUB)",
+          "#31 Grégoire Swiderski(SUB)",
+          "#22 Miguel Rodríguez(SUB)",
+          "#23 Carlos Protesoni(SUB)",
+          "#10 Carles Aleñá(SUB)",
+          "#2 Nicolás Valentini(SUB)",
+          "#9 Mariano Díaz(SUB)",
+          "#3 Youssef Lekhedim(SUB)",
+          "#27 Xanet Oláiz(SUB)",
+          "#24 Selu Diallo(SUB)"
+        ],
+        "bench_count": 11,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#1 Matías Dituro(G)",
+          "#23 Víctor Chust(D)",
+          "#2 Buba Sangaré(D)",
+          "#6 Pedro Bigas(D)",
+          "#3 Roy Revivo(D)",
+          "#16 Martim Neto(M)",
+          "#8 Marc Aguado(M)",
+          "#47 Javier Morcillo(M)",
+          "#14 Fer Niño(F)",
+          "#20 José Antonio Morente(F)",
+          "#11 Germán Valera(F)"
+        ],
+        "bench": [
+          "#19 Grady Diangana(SUB)",
+          "#29 Ali Houary(SUB)",
+          "#13 Alejandro Iturbe(SUB)",
+          "#9 Ezequiel Ponce(SUB)",
+          "#24 Abiel Osorio(SUB)",
+          "#17 Josan(SUB)",
+          "#26 Matia Barzic(SUB)",
+          "#27 Adam Boayar(SUB)",
+          "#22 Rubén Sánchez(SUB)",
+          "#15 Kevin Lomónaco(SUB)",
+          "#12 Gonzalo Villar(SUB)",
+          "#4 Bambo Diaby(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15007,7 +15408,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-21 01:30",
-    "updated_at_cst": "2026-12-21 00:01:20"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401882761": {
     "state": "pre",
@@ -15040,10 +15441,68 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "5-4-1",
+        "starters": [
+          "#13 David Soria(G)",
+          "#2 Djené(CD)",
+          "#24 Zaid Romero(CD-L)",
+          "#15 Sebastián Boselli(CD-R)",
+          "#22 Johan Mojica(LB)",
+          "#14 Dani Carvajal(RB)",
+          "#6 Mario Martín(CM-L)",
+          "#8 Nemanja Gudelj(CM-R)",
+          "#10 Martín Satriano(LM)",
+          "#21 Andrés García(RM)",
+          "#20 Ivan Azón(F)"
+        ],
+        "bench": [
+          "#11 Ramón Terrats(SUB)",
+          "#26 Jean Ives Valou(SUB)",
+          "#28 Alberto Risco(SUB)",
+          "#9 Borja Mayoral(SUB)",
+          "#35 Diego Ferrer(SUB)",
+          "#5 Abdel Abqar(SUB)",
+          "#19 Enes Ünal(SUB)",
+          "#16 Francho Serrano(SUB)",
+          "#4 Saba Sazonov(SUB)",
+          "#1 Jirí Letácek(SUB)"
+        ],
+        "bench_count": 10,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-4-2",
+        "starters": [
+          "#13 Mathew Ryan(G)",
+          "#4 Adrián de la Fuente(D)",
+          "#33 Marc Santos Gavilán(D)",
+          "#29 Nacho Pérez(D)",
+          "#2 Aïssa Mandi(D)",
+          "#8 Jon Ander Olasagasti(M)",
+          "#7 Roger Brugué(M)",
+          "#18 Enzo Bardeli(M)",
+          "#5 Hugo Sotelo(M)",
+          "#10 Petar Ratkov(F)",
+          "#9 Iván Romero(F)"
+        ],
+        "bench": [
+          "#27 Paco Cortés(SUB)",
+          "#3 Ifeanyi Ndukwe(SUB)",
+          "#28 Pablo Rosón(SUB)",
+          "#32 Alejandro Primo(SUB)",
+          "#21 Etta Eyong(SUB)",
+          "#11 Yanis Kasonga Musuayi(SUB)",
+          "#16 Axel Tape(SUB)",
+          "#14 Jorge Cabello(SUB)",
+          "#38 Alberto Calatrava Ragull(SUB)",
+          "#17 Víctor García(SUB)",
+          "#24 Thiago Fernández(SUB)",
+          "#1 Pablo Cuñat(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -15055,7 +15514,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-21 01:30",
-    "updated_at_cst": "2026-12-21 00:01:20"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401884693": {
     "state": "pre",
@@ -15103,7 +15562,7 @@
     "league_slug": "ger.1",
     "league_name": "德甲",
     "kickoff_cst": "2026-12-21 02:30",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401875505": {
     "state": "pre",
@@ -15151,7 +15610,7 @@
     "league_slug": "ned.1",
     "league_name": "荷甲",
     "kickoff_cst": "2026-12-21 03:00",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401882763": {
     "state": "pre",
@@ -15199,7 +15658,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-21 04:00",
-    "updated_at_cst": "2026-12-21 00:01:20"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401874777": {
     "state": "pre",
@@ -15247,7 +15706,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2026-12-21 03:45",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401937580": {
     "state": "pre",
@@ -15295,7 +15754,7 @@
     "league_slug": "fra.coupe_de_france",
     "league_name": "法国杯",
     "kickoff_cst": "2026-12-21 04:00",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401892117": {
     "state": "pre",
@@ -15343,7 +15802,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-21 16:00",
-    "updated_at_cst": "2026-12-21 00:01:21"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401879202": {
     "state": "pre",
@@ -15391,7 +15850,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-22 04:00",
-    "updated_at_cst": "2026-12-21 00:01:20"
+    "updated_at_cst": "2026-12-21 01:00:57"
   },
   "401882765": {
     "state": "pre",
@@ -15439,6 +15898,6 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2026-12-22 04:00",
-    "updated_at_cst": "2026-12-21 00:01:20"
+    "updated_at_cst": "2026-12-21 01:00:57"
   }
 }

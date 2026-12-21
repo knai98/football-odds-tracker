@@ -28,11 +28,15 @@ from config import (
     DEFAULT_LOOKAHEAD_DAYS,
     DOCS_DIR,
     FUNDAMENTALS_CACHE_DIR,
+    NBA_SNAPSHOT_DIR,
     PREMATCH_CLOSING_WINDOW_MIN,
     PREMATCH_LINEUP_WINDOW_MIN,
     REPORTS_DIR,
     SNAPSHOT_DIR,
     SQLITE_DB_PATH,
+    THRESHOLD_EXPERIMENT_LOG_PATH,
+    THRESHOLD_WATCH_EXPERIMENT_ENABLED,
+    THRESHOLD_WATCH_PROB_DELTA,
 )
 from fetch_correct_score import run_correct_score_collection
 from fetch_fundamentals import (
@@ -42,13 +46,24 @@ from fetch_fundamentals import (
 )
 from fetch_nba import run_nba_collection
 from fetch_odds import run_collection as run_espn_odds_collection
-from fetch_oddssafari import run_oddssafari_collection
+from fetch_oddssafari import (
+    fetch_events_markets_batch,
+    merge_and_save_partial_snapshot,
+    run_oddssafari_collection,
+)
 from generate_brief import match_espn_context, run_brief_generation
 from odds_math import predict_dixon_coles_matrix
 from storage_db import (
     seed_historical_season_matches,
     settle_finished_matches,
     upsert_from_snapshot,
+)
+from team_names_zh import translate_team_name
+from threshold_watch import (
+    append_experiment_log,
+    evaluate_football_match_diff,
+    load_latest_snapshot,
+    screen_football_candidates,
 )
 
 CN_TZ = timezone(timedelta(hours=8))
@@ -181,20 +196,251 @@ def _build_fundamentals_db_map(
     return fmap
 
 
+def _run_threshold_watch_cycle(
+    now_cst: datetime,
+    sniper_targets: List[Dict[str, Any]],
+    lookahead_days: int,
+    data_dir: Path,
+    snapshot_dir: Path,
+    nba_snapshot_dir: Path,
+    fund_dir: Path,
+    db_path: Path,
+    reports_dir: Path,
+    docs_dir: Path,
+    log_path: Path,
+    dry_run: bool,
+) -> str:
+    """非整点 15 分钟异动阈值实验流水线：保留原有临场必采，并叠加全市场 >= 1.0% 精准复核门控。"""
+    window_tag = now_cst.strftime("%d%H%M")
+    prev_snapshot = load_latest_snapshot(snapshot_dir, "oddssafari_*.json")
+    prev_by_id = {
+        str(m["event_id"]): m
+        for m in ((prev_snapshot or {}).get("matches") or [])
+        if isinstance(m, dict) and m.get("event_id")
+    }
+    sniper_by_id = {str(t["event_id"]): t for t in sniper_targets}
+
+    print(
+        f"[异动实验] 北京时间 {now_cst.strftime('%Y-%m-%d %H:%M:%S')} 启动非整点 15 分钟巡检"
+        f"（阈值 >= {THRESHOLD_WATCH_PROB_DELTA * 100:.1f}%；原有临场窗命中 {len(sniper_targets)} 场）"
+    )
+
+    # 1. 足球阶段 1 极速初筛 + 合并原有临场必采池
+    candidates, total_scanned = screen_football_candidates(
+        prev_snapshot=prev_snapshot,
+        now_cst=now_cst,
+        lookahead_days=lookahead_days,
+    )
+    probe_map: Dict[str, Dict[str, Any]] = {}
+    for t in sniper_targets:
+        probe_map[str(t["event_id"])] = t
+    for c in candidates:
+        probe_map.setdefault(str(c["event_id"]), c)
+
+    print(
+        f"  - [足球初筛] 扫描全市场 {total_scanned} 场 -> 初筛候选 {len(candidates)} 场，"
+        f"合并临场必采共复核 {len(probe_map)} 场"
+    )
+
+    # 2. 足球阶段 2 内存中精准复核（不落盘）
+    probed_matches = fetch_events_markets_batch(list(probe_map.values()), fetch_alt_lines=None)
+    confirmed_matches: List[Dict[str, Any]] = []
+    football_trigger_logs: List[Dict[str, Any]] = []
+
+    for m in probed_matches:
+        eid = str(m["event_id"])
+        is_sniper_item = eid in sniper_by_id
+        diff = evaluate_football_match_diff(
+            curr_match=m,
+            prev_match=prev_by_id.get(eid),
+            prob_threshold=THRESHOLD_WATCH_PROB_DELTA,
+        )
+        if is_sniper_item or diff["triggered"]:
+            confirmed_matches.append(m)
+            reasons = list(diff["reasons"])
+            if is_sniper_item:
+                reasons.insert(0, f"原临场窗({sniper_by_id[eid].get('_window_reason', 'sniper')})")
+            h_zh = translate_team_name(m["home_team"], "football")
+            a_zh = translate_team_name(m["away_team"], "football")
+            football_trigger_logs.append(
+                {
+                    "event_id": eid,
+                    "league": m["league_name"],
+                    "match": f"{h_zh} vs {a_zh}",
+                    "reasons": reasons,
+                }
+            )
+
+    if confirmed_matches:
+        summary_str = "；".join(
+            f"{it['league']} {it['match']}({', '.join(it['reasons'][:3])})"
+            for it in football_trigger_logs[:8]
+        )
+        print(f"  - [足球精准复核] 确认触发 {len(confirmed_matches)} 场：{summary_str}")
+    else:
+        print("  - [足球精准复核] 0 场达到 >= 1.0% 精准阈值（无跨线/新开盘/临场窗），足球侧跳过落盘。")
+
+    # 3. NBA 独立异动巡检（>= 1.0% / 盘线 >= 0.5 / 新开盘 / 官方伤病状态变更）
+    nba_diff: Dict[str, Any] = {"triggered": False, "triggered_matches": [], "injury_changes": []}
+    try:
+        nba_res = run_nba_collection(
+            lookahead_days=lookahead_days,
+            data_dir=data_dir,
+            nba_snapshot_dir=nba_snapshot_dir,
+            fund_dir=fund_dir,
+            reports_dir=reports_dir,
+            dry_run=dry_run,
+            only_if_changed=True,
+        )
+        nba_diff = (nba_res or {}).get("_watch_diff") or nba_diff
+        if nba_diff.get("triggered"):
+            nba_brief = "；".join(
+                f"{it['match']}({', '.join(it['reasons'][:2])})"
+                for it in (nba_diff.get("triggered_matches") or [])[:5]
+            )
+            inj_brief = "、".join((nba_diff.get("injury_changes") or [])[:4])
+            print(
+                f"  - [NBA 精准复核] 触发落盘 | 盘口异动 {len(nba_diff.get('triggered_matches') or [])} 场"
+                f"{'：' + nba_brief if nba_brief else ''}"
+                f"{' | 伤病变更：' + inj_brief if inj_brief else ''}"
+            )
+    except Exception as exc:
+        print(f"[警告] NBA 15 分钟异动巡检异常（不影响足球主流程）: {exc}")
+
+    football_triggered = bool(confirmed_matches)
+    nba_triggered = bool(nba_diff.get("triggered"))
+
+    if not football_triggered and not nba_triggered:
+        print("[异动实验] 本轮足球与 NBA 均未达触发阈值，零文件写入、零 Git 提交退出。")
+        return "skip"
+
+    if football_triggered:
+        xg_profiles, standings, seed_matches = refresh_macro_fundamentals(cache_dir=fund_dir)
+        if not dry_run and seed_matches:
+            seed_historical_season_matches(seed_matches, db_path=db_path)
+
+        mode_label = "sniper_watch_merged" if sniper_targets else "threshold_watch_merged"
+        snapshot = merge_and_save_partial_snapshot(
+            updated_matches=confirmed_matches,
+            data_dir=data_dir,
+            snapshot_dir=snapshot_dir,
+            start_cst=now_cst,
+            window_tag=window_tag,
+            mode_label=mode_label,
+            dry_run=dry_run,
+        )
+
+        # 仅当触发场次含未来 24 小时内临近比赛或原 sniper 窗时，顺带刷新 Smarkets 临场深度
+        has_near_24h = bool(sniper_targets) or any(
+            abs((datetime.strptime(m["kickoff_cst"], "%Y-%m-%d %H:%M").replace(tzinfo=CN_TZ) - now_cst).total_seconds())
+            <= 86400
+            for m in confirmed_matches
+            if len(str(m.get("kickoff_cst") or "")) == 16
+        )
+        if has_near_24h:
+            run_correct_score_collection(lookahead_days=1, output_dir=data_dir, dry_run=dry_run)
+
+        espn_contexts: Dict[str, Any] = {}
+        if sniper_targets:
+            espn_contexts = collect_espn_match_contexts(
+                lookahead_days=1,
+                lookback_days=0,
+                cache_dir=fund_dir,
+                only_core=True,
+                sniper_window_only=True,
+            )
+        else:
+            ctx_path = fund_dir / "espn_match_contexts.json"
+            if ctx_path.exists():
+                try:
+                    espn_contexts = json.loads(ctx_path.read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError):
+                    espn_contexts = {}
+
+        if not dry_run:
+            if sniper_targets and espn_contexts:
+                settled = settle_finished_matches(espn_contexts, db_path=db_path)
+                if settled > 0:
+                    print(f"  - SQLite 自动回填结算 {settled} 场新完赛比分与红牌记录")
+            fmap = _build_fundamentals_db_map(snapshot, xg_profiles, standings, espn_contexts)
+            upserted = upsert_from_snapshot(snapshot, fundamentals_map=fmap, db_path=db_path)
+            print(f"  - SQLite 已更新 {upserted} 场待开赛赛事关键帧")
+
+    action_label = "sniper" if sniper_targets else "watch"
+    if not dry_run:
+        run_brief_generation(
+            data_dir=data_dir,
+            snapshot_dir=snapshot_dir,
+            reports_dir=reports_dir,
+            fund_dir=fund_dir,
+            db_path=db_path,
+            docs_dir=docs_dir,
+        )
+        append_experiment_log(
+            now_cst=now_cst,
+            action=action_label,
+            football_scanned=total_scanned,
+            football_prescreened=len(candidates),
+            football_triggers=football_trigger_logs,
+            nba_diff=nba_diff,
+            log_path=log_path,
+        )
+    return action_label
+
+
 def execute_pipeline(
     requested_mode: str = "auto",
     lookahead_days: int = DEFAULT_LOOKAHEAD_DAYS,
     data_dir: Path = Path(DATA_DIR),
     snapshot_dir: Path = Path(SNAPSHOT_DIR),
+    nba_snapshot_dir: Path = Path(NBA_SNAPSHOT_DIR),
     fund_dir: Path = Path(FUNDAMENTALS_CACHE_DIR),
     db_path: Path = Path(SQLITE_DB_PATH),
     reports_dir: Path = Path(REPORTS_DIR),
     docs_dir: Path = Path(DOCS_DIR),
+    log_path: Path = Path(THRESHOLD_EXPERIMENT_LOG_PATH),
     dry_run: bool = False,
 ) -> str:
-    """运行智能双频全链路任务，返回实际执行的动作标签（'full' / 'sniper' / 'skip'）。"""
+    """运行智能双频与 15 分钟异动实验全链路任务，返回实际执行动作（'full' / 'sniper' / 'watch' / 'skip'）。"""
     now_cst = datetime.now(CN_TZ)
+    req_norm = requested_mode.lower().strip()
+
+    # 显式 watch 模式：直接跑一轮非整点 15 分钟异动阈值实验（保留现有临场窗必采）
+    if req_norm == "watch":
+        sniper_targets = find_imminent_core_events(now_cst, snapshot_dir)
+        return _run_threshold_watch_cycle(
+            now_cst=now_cst,
+            sniper_targets=sniper_targets,
+            lookahead_days=lookahead_days,
+            data_dir=data_dir,
+            snapshot_dir=snapshot_dir,
+            nba_snapshot_dir=nba_snapshot_dir,
+            fund_dir=fund_dir,
+            db_path=db_path,
+            reports_dir=reports_dir,
+            docs_dir=docs_dir,
+            log_path=log_path,
+            dry_run=dry_run,
+        )
+
     plan, sniper_targets = decide_execution_plan(now_cst, snapshot_dir, requested_mode)
+
+    # auto 模式下的非整点脉冲（:15 / :30 / :45）：若实验开关开启，执行“保留临场必采 + 全市场 >=1% 异动巡检”
+    if req_norm == "auto" and plan in ("sniper", "skip") and THRESHOLD_WATCH_EXPERIMENT_ENABLED:
+        return _run_threshold_watch_cycle(
+            now_cst=now_cst,
+            sniper_targets=sniper_targets,
+            lookahead_days=lookahead_days,
+            data_dir=data_dir,
+            snapshot_dir=snapshot_dir,
+            nba_snapshot_dir=nba_snapshot_dir,
+            fund_dir=fund_dir,
+            db_path=db_path,
+            reports_dir=reports_dir,
+            docs_dir=docs_dir,
+            log_path=log_path,
+            dry_run=dry_run,
+        )
 
     if plan == "skip":
         print(
@@ -297,9 +543,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="足球盘口与全维预测资料智能双频总编排入口")
     parser.add_argument(
         "--mode",
-        choices=("auto", "full", "sniper"),
+        choices=("auto", "full", "sniper", "watch"),
         default="auto",
-        help="运行模式：auto（整点全量+非整点临场专采）、full（强制全量）、sniper（仅临场专采）",
+        help="运行模式：auto（整点全量+非整点15分钟异动与临场专采）、full（强制全量）、sniper（仅临场专采）、watch（强制跑一次异动实验巡检）",
     )
     parser.add_argument("--days", type=int, default=DEFAULT_LOOKAHEAD_DAYS)
     parser.add_argument("--dry-run", action="store_true")

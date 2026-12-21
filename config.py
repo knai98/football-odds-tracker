@@ -207,3 +207,16 @@ NBA_ESPN_STANDINGS_URL = "https://site.api.espn.com/apis/v2/sports/basketball/nb
 
 # 自动保留的原始大体积 JSON 快照天数（精华生命周期特征已永久存入 SQLite）
 SNAPSHOT_RETENTION_DAYS = 5
+
+# 15 分钟非整点全市场异动阈值实验配置（原有整点全量与 T-45m/T-15m 临场必采完整保留）
+THRESHOLD_WATCH_EXPERIMENT_ENABLED = True
+# 精准复核去水概率单边变动阈值（1.0% = 0.010，1X2 / AH / OU / NBA 通用）
+THRESHOLD_WATCH_PROB_DELTA = 0.010
+# 联赛列表极速初筛宽容阈值（0.65%，留出 MAX 报价与多公司均价差异的安全余量，防漏报）
+THRESHOLD_WATCH_PRESCREEN_DELTA = 0.0065
+# NBA 让分/总分盘口线变动触发阈值（>= 0.5 分即触发记录）
+THRESHOLD_WATCH_NBA_LINE_DELTA = 0.5
+# 列表大小球线与旧主线不一致且未在副盘中出现时，距开赛该小时数内自动纳入精准复核
+THRESHOLD_WATCH_OU_FALLBACK_HOURS = 6.0
+# 实验期异动触发留痕日志（仅触发落盘时追加，未触发时不写盘、不产生 Git 提交）
+THRESHOLD_EXPERIMENT_LOG_PATH = "data/threshold_experiment_log.jsonl"

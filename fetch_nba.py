@@ -290,9 +290,14 @@ def parse_espn_nba_injuries(summary: Dict[str, Any]) -> Dict[str, List[Dict[str,
     return by_team
 
 
-def collect_nba_espn_context(now_cst: datetime, cache_dir: Path = Path(FUNDAMENTALS_CACHE_DIR)) -> Dict[str, Any]:
+def collect_nba_espn_context(
+    now_cst: datetime,
+    cache_dir: Path = Path(FUNDAMENTALS_CACHE_DIR),
+    write_cache: bool = True,
+) -> Dict[str, Any]:
     """拉取 NBA 东西部排名、昨日完赛队（背靠背 B2B 识别）与近期比赛官方伤病报告。"""
-    cache_dir.mkdir(parents=True, exist_ok=True)
+    if write_cache:
+        cache_dir.mkdir(parents=True, exist_ok=True)
     standings_raw = _http_get_json(NBA_ESPN_STANDINGS_URL)
     standings = parse_espn_nba_standings(standings_raw) if standings_raw else {}
 
@@ -348,7 +353,9 @@ def collect_nba_espn_context(now_cst: datetime, cache_dir: Path = Path(FUNDAMENT
         "injuries": injuries_by_team,
         "schedule_dates": {k: sorted(v) for k, v in played_dates_by_team.items()},
     }
-    (cache_dir / "nba_context.json").write_text(json.dumps(ctx, ensure_ascii=False, indent=2), encoding="utf-8")
+    if write_cache:
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        (cache_dir / "nba_context.json").write_text(json.dumps(ctx, ensure_ascii=False, indent=2), encoding="utf-8")
     return ctx
 
 
@@ -599,11 +606,15 @@ def run_nba_collection(
     fund_dir: Path = Path(FUNDAMENTALS_CACHE_DIR),
     reports_dir: Path = Path(REPORTS_DIR),
     dry_run: bool = False,
+    only_if_changed: bool = False,
+    prob_threshold: Optional[float] = None,
+    line_delta_threshold: Optional[float] = None,
 ) -> Dict[str, Any]:
-    """执行一轮 NBA 多公司盘口 + ESPN 伤病/背靠背全量采集与整理稿输出。"""
+    """执行一轮 NBA 多公司盘口 + ESPN 伤病/背靠背采集与整理稿输出（支持 only_if_changed 异动阈值门控）。"""
     start_cst = datetime.now(CN_TZ)
     window_tag = start_cst.strftime("%d%H%M")
-    print(f"开始采集 NBA 多公司盘口与官方伤病 | 窗口: {window_tag} | {start_cst.strftime('%Y-%m-%d %H:%M:%S')}")
+    tag_desc = "异动巡检" if only_if_changed else "全量采集"
+    print(f"开始采集 NBA 多公司盘口与官方伤病 [{tag_desc}] | 窗口: {window_tag} | {start_cst.strftime('%Y-%m-%d %H:%M:%S')}")
 
     events = fetch_nba_upcoming_events(start_cst, lookahead_days)
     print(f"  - OddsSafari NBA 命中 {len(events)} 场待开赛比赛")
@@ -624,15 +635,48 @@ def run_nba_collection(
         "matches": matches,
     }
 
-    if dry_run:
+    if dry_run and not only_if_changed:
         return snapshot
 
-    collect_nba_espn_context(end_cst, cache_dir=fund_dir)
+    # 先在内存中拉取 ESPN 伤病/赛程上下文，若处于异动阈值门控模式则比对达标后才落盘
+    new_ctx = collect_nba_espn_context(end_cst, cache_dir=fund_dir, write_cache=(not only_if_changed and not dry_run))
+
+    if only_if_changed:
+        from config import THRESHOLD_WATCH_NBA_LINE_DELTA, THRESHOLD_WATCH_PROB_DELTA
+        from threshold_watch import evaluate_nba_snapshot_diff, load_latest_snapshot
+
+        prev_snap = load_latest_snapshot(nba_snapshot_dir, "nba_*.json")
+        prev_ctx_path = fund_dir / "nba_context.json"
+        prev_injuries = None
+        if prev_ctx_path.exists():
+            try:
+                prev_injuries = (json.loads(prev_ctx_path.read_text(encoding="utf-8")) or {}).get("injuries")
+            except (OSError, json.JSONDecodeError):
+                prev_injuries = None
+
+        diff = evaluate_nba_snapshot_diff(
+            curr_snapshot=snapshot,
+            prev_snapshot=prev_snap,
+            curr_injuries=new_ctx.get("injuries"),
+            prev_injuries=prev_injuries,
+            prob_threshold=prob_threshold if prob_threshold is not None else THRESHOLD_WATCH_PROB_DELTA,
+            line_delta_threshold=line_delta_threshold if line_delta_threshold is not None else THRESHOLD_WATCH_NBA_LINE_DELTA,
+        )
+        snapshot["_watch_diff"] = diff
+        if not diff["triggered"]:
+            print(f"  - [NBA 异动实验] 全部 {len(matches)} 场均未达到阈值（>=1.0% / 盘线>=0.5 / 伤病变更），跳过落盘。")
+            return snapshot
+        if dry_run:
+            return snapshot
+        # 达标后立即落盘最新 ESPN 伤病缓存
+        fund_dir.mkdir(parents=True, exist_ok=True)
+        (fund_dir / "nba_context.json").write_text(json.dumps(new_ctx, ensure_ascii=False, indent=2), encoding="utf-8")
 
     if matches:
         nba_snapshot_dir.mkdir(parents=True, exist_ok=True)
         snap_path = nba_snapshot_dir / f"nba_{end_cst.strftime('%y%m%d_%H%M')}.json"
-        snap_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
+        clean_snapshot = {k: v for k, v in snapshot.items() if not k.startswith("_")}
+        snap_path.write_text(json.dumps(clean_snapshot, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
         # 清理 5 天前旧 NBA 快照
         cutoff_ts = (end_cst - timedelta(days=SNAPSHOT_RETENTION_DAYS)).timestamp()

@@ -593,8 +593,9 @@ def _merge_sniper_snapshot(
     start_cst: datetime,
     end_cst: datetime,
     window_tag: str,
+    mode_label: str = "sniper_merged",
 ) -> Dict[str, Any]:
-    """在临场定向专采模式下，将最新抓取的几场临场赛事无缝合并进最近一份全量快照，保持全盘连续性。"""
+    """在临场专采或异动触发模式下，将最新抓取的变更赛事无缝合并进最近一份全量快照，保持全盘连续性。"""
     existing_files = sorted(snapshot_dir.glob("oddssafari_*.json"))
     base_matches: Dict[str, Dict[str, Any]] = {}
     if existing_files:
@@ -613,7 +614,7 @@ def _merge_sniper_snapshot(
     total = len(merged)
     return {
         "source": "OddsSafari",
-        "mode": "sniper_merged",
+        "mode": mode_label,
         "sniper_updated_ids": [str(m["event_id"]) for m in sniper_matches],
         "window_tag": window_tag,
         "fetched_start_cst": start_cst.strftime("%Y-%m-%d %H:%M:%S"),
@@ -628,6 +629,56 @@ def _merge_sniper_snapshot(
     }
 
 
+def fetch_events_markets_batch(
+    events: List[Dict[str, Any]],
+    fetch_alt_lines: Optional[bool] = None,
+) -> List[Dict[str, Any]]:
+    """仅在内存中并发拉取指定赛事列表的完整三盘报价（不落盘），供 15 分钟异动精准复核使用。"""
+    matches: List[Dict[str, Any]] = []
+    if not events:
+        return matches
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
+        fmap = {
+            executor.submit(fetch_event_three_markets, ev, fetch_alt_lines): ev
+            for ev in events
+        }
+        for fut in concurrent.futures.as_completed(fmap):
+            try:
+                matches.append(fut.result())
+            except Exception as exc:  # pragma: no cover
+                ev = fmap[fut]
+                print(f"[警告] 比赛 {ev['home_team']} vs {ev['away_team']} 抓取异常: {exc}", file=sys.stderr)
+    matches.sort(key=lambda m: (m["kickoff_cst"], m["league_name"], m["event_id"]))
+    return matches
+
+
+def merge_and_save_partial_snapshot(
+    updated_matches: List[Dict[str, Any]],
+    data_dir: Path,
+    snapshot_dir: Path,
+    start_cst: datetime,
+    window_tag: str,
+    mode_label: str = "threshold_watch_merged",
+    dry_run: bool = False,
+) -> Dict[str, Any]:
+    """将精准复核通过阈值的部分更新赛事合并进最新权威快照并落盘。"""
+    end_cst = datetime.now(CN_TZ)
+    snapshot = _merge_sniper_snapshot(
+        updated_matches,
+        snapshot_dir=snapshot_dir,
+        start_cst=start_cst,
+        end_cst=end_cst,
+        window_tag=window_tag,
+        mode_label=mode_label,
+    )
+    if not dry_run and snapshot["matches"]:
+        snap_path, detail_path, month_path = save_outputs(snapshot, data_dir, snapshot_dir, end_cst)
+        print(f"已写入异动合并快照: {snap_path}")
+        print(f"已更新全量明细: {detail_path}")
+        print(f"已追加月度摘要: {month_path}")
+    return snapshot
+
+
 def save_outputs(
     snapshot: Dict[str, Any],
     data_dir: Path,
@@ -640,7 +691,7 @@ def save_outputs(
 
     snap_name = f"oddssafari_{now_cst.strftime('%y%m%d_%H%M')}.json"
     snap_path = snapshot_dir / snap_name
-    snap_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
+    snap_path.write_text(json.dumps(snapshot, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     cutoff_ts = (now_cst - timedelta(days=SNAPSHOT_RETENTION_DAYS)).timestamp()
     for old_file in snapshot_dir.glob("oddssafari_*.json"):

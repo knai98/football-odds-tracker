@@ -1,5 +1,5 @@
 {
-  "generated_at_cst": "2026-12-22 12:30:34",
+  "generated_at_cst": "2026-12-22 12:45:34",
   "latest_window": "220400",
   "window_chain": [
     "212100",
@@ -941,13 +941,13 @@
     }
   ],
   "nba": {
-    "generated_at_cst": "2026-12-22 12:30:34",
-    "latest_window": "221230",
+    "generated_at_cst": "2026-12-22 12:45:33",
+    "latest_window": "221245",
     "window_chain": [
-      "221115",
       "221201",
       "221215",
-      "221230"
+      "221230",
+      "221245"
     ],
     "matches": [
       {
@@ -960,13 +960,13 @@
         "away_team_zh": "猛龙",
         "consensus": {
           "count": 5,
-          "fair_home": 0.4883,
-          "fair_away": 0.5117,
-          "avg_margin": 0.0536
+          "fair_home": 0.49,
+          "fair_away": 0.51,
+          "avg_margin": 0.0535
         },
         "open_consensus": {},
         "spread_line": "+1",
-        "total_line": "219",
+        "total_line": "220.5",
         "steam_radar": {
           "has_alert": false,
           "shift_home": 0.0,
@@ -1062,22 +1062,31 @@
         ],
         "bookmakers_table": [
           {
+            "name": "10bet",
+            "ml_h": null,
+            "ml_a": null,
+            "sp_h": 1.87,
+            "sp_a": 1.95,
+            "ou_o": null,
+            "ou_u": null
+          },
+          {
             "name": "1xBet",
             "ml_h": null,
             "ml_a": null,
             "sp_h": 1.86,
             "sp_a": 1.87,
-            "ou_o": 1.78,
-            "ou_u": 2.02
+            "ou_o": null,
+            "ou_u": null
           },
           {
             "name": "Bet365",
-            "ml_h": 1.961,
-            "ml_a": 1.862,
+            "ml_h": 1.952,
+            "ml_a": 1.869,
             "sp_h": null,
             "sp_a": null,
-            "ou_o": null,
-            "ou_u": null
+            "ou_o": 1.9,
+            "ou_u": 1.917
           },
           {
             "name": "Betsson",
@@ -1085,8 +1094,8 @@
             "ml_a": 1.88,
             "sp_h": null,
             "sp_a": null,
-            "ou_o": null,
-            "ou_u": null
+            "ou_o": 1.86,
+            "ou_u": 1.9
           },
           {
             "name": "Fonbet",
@@ -1103,17 +1112,169 @@
             "ml_a": 1.85,
             "sp_h": null,
             "sp_a": null,
+            "ou_o": 1.85,
+            "ou_u": 1.85
+          },
+          {
+            "name": "Novibet",
+            "ml_h": 1.92,
+            "ml_a": 1.85,
+            "sp_h": null,
+            "sp_a": null,
+            "ou_o": 1.85,
+            "ou_u": 1.84
+          }
+        ]
+      },
+      {
+        "event_id": "37876556",
+        "league_name": "NBA",
+        "kickoff_cst": "2026-12-23 09:00",
+        "home_team": "OKC Thunder",
+        "away_team": "DET Pistons",
+        "home_team_zh": "雷霆",
+        "away_team_zh": "活塞",
+        "consensus": {
+          "count": 5,
+          "fair_home": 0.555,
+          "fair_away": 0.445,
+          "avg_margin": 0.0527
+        },
+        "open_consensus": {},
+        "spread_line": "-2.5",
+        "total_line": "217.5",
+        "steam_radar": {
+          "has_alert": false,
+          "shift_home": 0.0,
+          "notes": []
+        },
+        "sharp_radar": {
+          "has_alert": false,
+          "max_lead": 0.0,
+          "leaders": [],
+          "notes": []
+        },
+        "home_standing": {
+          "display_name": "Oklahoma City Thunder",
+          "conference": "西",
+          "seed": "9",
+          "wins": "15",
+          "losses": "13",
+          "ppg": "113.3",
+          "oppg": "110.7",
+          "diff": "+2.6",
+          "streak": "W1"
+        },
+        "away_standing": {
+          "display_name": "Detroit Pistons",
+          "conference": "东",
+          "seed": "5",
+          "wins": "16",
+          "losses": "12",
+          "ppg": "111.0",
+          "oppg": "107.3",
+          "diff": "+3.7",
+          "streak": "L1"
+        },
+        "home_b2b": false,
+        "away_b2b": false,
+        "home_injuries": [
+          {
+            "player": "Alex Caruso",
+            "pos": "G",
+            "status": "Out",
+            "reason": "Ankle Sprain"
+          },
+          {
+            "player": "Jaylin Williams",
+            "pos": "F",
+            "status": "Day-To-Day",
+            "reason": "Back Spasms"
+          },
+          {
+            "player": "Ajay Mitchell",
+            "pos": "G",
+            "status": "Out",
+            "reason": "Knee"
+          },
+          {
+            "player": "Jalen Williams",
+            "pos": "G",
+            "status": "Out",
+            "reason": "Leg Fracture"
+          },
+          {
+            "player": "Thomas Sorber",
+            "pos": "C",
+            "status": "Out",
+            "reason": "Knee"
+          }
+        ],
+        "away_injuries": [
+          {
+            "player": "Jalen Duren",
+            "pos": "C",
+            "status": "Out",
+            "reason": "Hamstring"
+          },
+          {
+            "player": "Cade Cunningham",
+            "pos": "G",
+            "status": "Out",
+            "reason": "Knee"
+          },
+          {
+            "player": "Taurean Prince",
+            "pos": "F",
+            "status": "Out",
+            "reason": "Knee Surgery"
+          }
+        ],
+        "bookmakers_table": [
+          {
+            "name": "Bet365",
+            "ml_h": 1.763,
+            "ml_a": 2.11,
+            "sp_h": 1.917,
+            "sp_a": 1.9,
+            "ou_o": 1.909,
+            "ou_u": 1.909
+          },
+          {
+            "name": "Betsson",
+            "ml_h": 1.75,
+            "ml_a": 2.05,
+            "sp_h": 1.9,
+            "sp_a": 1.86,
+            "ou_o": 1.86,
+            "ou_u": 1.9
+          },
+          {
+            "name": "Fonbet",
+            "ml_h": 1.72,
+            "ml_a": 2.12,
+            "sp_h": 1.9,
+            "sp_a": 1.9,
             "ou_o": null,
             "ou_u": null
           },
           {
+            "name": "Interwetten",
+            "ml_h": 1.7,
+            "ml_a": 2.15,
+            "sp_h": 1.85,
+            "sp_a": 1.85,
+            "ou_o": 1.85,
+            "ou_u": 1.85
+          },
+          {
             "name": "Novibet",
-            "ml_h": 1.94,
-            "ml_a": 1.83,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": null,
-            "ou_u": null
+            "ml_h": 1.69,
+            "ml_a": 2.15,
+            "sp_h": 1.85,
+            "sp_a": 1.84,
+            "ou_o": 1.85,
+            "ou_u": 1.84
           }
         ]
       }

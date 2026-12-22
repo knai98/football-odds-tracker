@@ -1,18 +1,18 @@
 # 2026-12-23 NBA 9 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`230115` → `230400`（共 12 窗）
+- **对比窗口**：`230130` → `230415`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
 | 2026-12-23 08:00 | 奇才 vs 猛龙 | 51.1% / 48.9% | -1 | 221 | 伤病主4/客4 |
-| 2026-12-23 09:00 | 雷霆 vs 活塞 | 52.3% / 47.7% | -1.5 | 218.5 | 伤病主5/客4 |
-| 2026-12-23 11:30 | 勇士 vs 独行侠 | 58.3% / 41.7% | -3.5 | 227.5 | 伤病主5/客5 🔥变盘 |
+| 2026-12-23 09:00 | 雷霆 vs 活塞 | 51.9% / 48.1% | -1.5 | 219.5 | 伤病主5/客4 |
+| 2026-12-23 11:30 | 勇士 vs 独行侠 | 58.3% / 41.7% | -2.5 | 227.5 | 伤病主5/客5 |
 | 2026-12-24 08:30 | 篮网 vs 马刺 | 19.6% / 80.4% | +9.5 | — | 伤病主4/客5 |
 | 2026-12-26 01:00 | 尼克斯 vs 马刺 | 40.5% / 59.5% | +3.5 | 214.5 | 伤病主5/客5 🔥变盘 |
 | 2026-12-26 03:30 | 凯尔特人 vs 热火 | 68.1% / 31.9% | -6.5 | 226.5 | 伤病主1/客0 🎯领防 |
 | 2026-12-26 06:00 | 湖人 vs 76人 | 73.1% / 26.9% | -7.5 | 227.5 | 伤病主1/客3 |
-| 2026-12-26 09:00 | 森林狼 vs 雷霆 | 59.8% / 40.2% | -3.5 | 225.5 | 伤病主4/客5 🔥变盘 |
+| 2026-12-26 09:00 | 森林狼 vs 雷霆 | 59.8% / 40.2% | -3.5 | 225.5 | 伤病主4/客5 |
 | 2026-12-26 11:30 | 勇士 vs 掘金 | 49.6% / 50.4% | -1 | 235.5 | 伤病主5/客1 🎯领防 |
 
 ### 1. 奇才 vs 猛龙（`2026-12-23 08:00`）
@@ -29,7 +29,6 @@
 - **战绩与攻防**：主队 西#10（15胜13负, 场均 113.2/113.2, W1） vs 客队 西#6（16胜11负, 场均 113.7/111.7, W1）
 - **主队官方伤病**：Stephen Curry(Day-To-Day,Elbow)、Gary Payton II(Day-To-Day,Ankle Sprain)、De'Anthony Melton(Out,Knee Soreness)、Al Horford(Day-To-Day,Back)、Draymond Green(Day-To-Day,Abdomen)
 - **客队官方伤病**：Naji Marshall(Day-To-Day,Shoulder Stinger)、Jett Howard(Out,Knee Sprain)、Sergio de Larrea(Out,Knee Strain)、Tarik Biberovic(Out,Heel Inflammation)、Kyrie Irving(Out,Knee Not Specified)
-- **🔥 变盘雷达**：让分主线变动 -2.5 → -3.5
 
 ### 4. 篮网 vs 马刺（`2026-12-24 08:30`）
 - **战绩与攻防**：主队 东#12（11胜18负, 场均 110.5/114.9, W2） vs 客队 西#1（25胜6负, 场均 116.3/106.2, W2）
@@ -40,7 +39,7 @@
 - **战绩与攻防**：主队 东#7（15胜14负, 场均 109.0/106.6, L2） vs 客队 西#1（25胜6负, 场均 116.3/106.2, W2）
 - **主队官方伤病**：Landry Shamet(Day-To-Day,Calf)、Jalen Brunson(Day-To-Day,Wrist Soreness)、Miles McBride(Out,Groin)、Mohamed Diawara(Out,Calf Strain)、Jordan Clarkson(Out,Foot Plantar Fasciitis)
 - **客队官方伤病**：Maliq Brown(Day-To-Day,Lower Leg)、Devin Vassell(Day-To-Day,Hip)、Victor Wembanyama(Day-To-Day,Rest)、Jayden Quaintance(Out,Knee Surgery)、De'Aaron Fox(Out,Hamstring Strain)
-- **🔥 变盘雷达**：独赢客胜去水概率变化 +3.8%；让分主线变动 +2.5 → +3.5；总分主线变动 216.5 → 214.5
+- **🔥 变盘雷达**：让分主线变动 +2.5 → +3.5；总分主线变动 216.5 → 214.5
 
 ### 6. 凯尔特人 vs 热火（`2026-12-26 03:30`）
 - **战绩与攻防**：主队 东#1（21胜8负, 场均 113.8/104.5, W9） vs 客队 东#2（20胜9负, 场均 118.8/115.9, W3）
@@ -56,7 +55,6 @@
 - **战绩与攻防**：主队 西#4（20胜10负, 场均 115.9/108.9, L3） vs 客队 西#9（15胜13负, 场均 113.3/110.7, W1）
 - **主队官方伤病**：Bones Hyland(Day-To-Day,Ankle Sprain)、Anthony Edwards(Out,Knee Surgery)、Donte DiVincenzo(Out,Achilles Surgery)、Joan Beringer(Out,Knee Sprain)
 - **客队官方伤病**：Alex Caruso(Out,Ankle Sprain)、Jaylin Williams(Day-To-Day,Back Spasms)、Ajay Mitchell(Out,Knee)、Jalen Williams(Out,Leg Fracture)、Thomas Sorber(Out,Knee)
-- **🔥 变盘雷达**：让分主线变动 -4.5 → -3.5
 
 ### 9. 勇士 vs 掘金（`2026-12-26 11:30`）
 - **战绩与攻防**：主队 西#10（15胜13负, 场均 113.2/113.2, W1） vs 客队 西#8（15胜12负, 场均 115.5/115.0, W1）

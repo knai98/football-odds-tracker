@@ -598,12 +598,23 @@ def _merge_sniper_snapshot(
     """在临场专采或异动触发模式下，将最新抓取的变更赛事无缝合并进最近一份全量快照，保持全盘连续性。"""
     existing_files = sorted(snapshot_dir.glob("oddssafari_*.json"))
     base_matches: Dict[str, Dict[str, Any]] = {}
+    expire_cutoff = start_cst - timedelta(hours=2)
     if existing_files:
         try:
             prev = json.loads(existing_files[-1].read_text(encoding="utf-8"))
             for m in prev.get("matches") or []:
-                if isinstance(m, dict) and m.get("event_id"):
-                    base_matches[str(m["event_id"])] = m
+                if not (isinstance(m, dict) and m.get("event_id")):
+                    continue
+                # 合并历史快照时自动剔除已开赛超过 2 小时的完赛旧场，避免已完赛幽灵滞留
+                ko_str = str(m.get("kickoff_cst") or "").strip()
+                if len(ko_str) >= 16:
+                    try:
+                        ko_dt = datetime.strptime(ko_str[:16], "%Y-%m-%d %H:%M").replace(tzinfo=CN_TZ)
+                        if ko_dt < expire_cutoff:
+                            continue
+                    except ValueError:
+                        pass
+                base_matches[str(m["event_id"])] = m
         except (OSError, json.JSONDecodeError):
             pass
 
@@ -905,7 +916,10 @@ def run_oddssafari_collection(
         print(f"已更新全量明细: {detail_path}")
         print(f"已追加月度摘要: {month_path}")
     else:
-        print("本轮未命中有效赛事，跳过写入。")
+        print("本轮未命中有效赛事，清空最新明细表并跳过新增快照。")
+        data_dir.mkdir(parents=True, exist_ok=True)
+        with (data_dir / "oddssafari_latest.csv").open("w", encoding="utf-8-sig", newline="") as f:
+            csv.DictWriter(f, fieldnames=DETAIL_CSV_HEADERS).writeheader()
 
     return snapshot
 

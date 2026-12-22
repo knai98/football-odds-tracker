@@ -449,14 +449,38 @@ def evaluate_nba_radars(
     return steam_radar, sharp_radar
 
 
+def _filter_active_nba_matches(
+    matches: List[Dict[str, Any]],
+    reference_time_cst: Optional[datetime],
+    grace_hours: float = 3.0,
+) -> List[Dict[str, Any]]:
+    """当提供当前参考时间时，自动剔除已开赛超过 grace_hours 小时（已完赛）的 NBA 旧场次。"""
+    if reference_time_cst is None:
+        return list(matches)
+    cutoff = reference_time_cst - timedelta(hours=grace_hours)
+    active: List[Dict[str, Any]] = []
+    for m in matches:
+        ko_str = str(m.get("kickoff_cst") or "").strip()
+        if len(ko_str) >= 16:
+            try:
+                ko_dt = datetime.strptime(ko_str[:16], "%Y-%m-%d %H:%M").replace(tzinfo=CN_TZ)
+                if ko_dt < cutoff:
+                    continue
+            except ValueError:
+                pass
+        active.append(m)
+    return active
+
+
 def build_nba_enriched_and_brief(
     nba_snapshot_dir: Path = Path(NBA_SNAPSHOT_DIR),
     fund_dir: Path = Path(FUNDAMENTALS_CACHE_DIR),
     data_dir: Path = Path(DATA_DIR),
     reports_dir: Path = Path(REPORTS_DIR),
+    reference_time_cst: Optional[datetime] = None,
 ) -> Dict[str, Any]:
     """汇总 NBA 多窗口快照与 ESPN 伤病/背靠背上下文，产出前端数据包与独立 Markdown 整理稿。"""
-    now_cst = datetime.now(CN_TZ)
+    now_cst = reference_time_cst or datetime.now(CN_TZ)
     files = sorted(nba_snapshot_dir.glob("nba_*.json"))[-12:] if nba_snapshot_dir.exists() else []
     snapshots = []
     for p in files:
@@ -477,9 +501,10 @@ def build_nba_enriched_and_brief(
     sched_dates = nba_ctx.get("schedule_dates") or {}
 
     baseline, latest = snapshots[0], snapshots[-1]
+    active_matches = _filter_active_nba_matches(latest["matches"], reference_time_cst, grace_hours=3.0)
     cards: List[Dict[str, Any]] = []
     md_lines: List[str] = [
-        f"# {now_cst.strftime('%Y-%m-%d')} NBA {len(latest['matches'])} 场实时盘口、伤病与背靠背整理稿",
+        f"# {now_cst.strftime('%Y-%m-%d')} NBA {len(active_matches)} 场实时盘口、伤病与背靠背整理稿",
         "",
         f"- **对比窗口**：`{baseline['window_tag']}` → `{latest['window_tag']}`（共 {len(snapshots)} 窗）",
         "- **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。",
@@ -488,7 +513,7 @@ def build_nba_enriched_and_brief(
         "| --- | --- | :---: | :---: | :---: | --- |",
     ]
 
-    for m in latest["matches"]:
+    for m in active_matches:
         eid = m["event_id"]
         open_m = next((x for x in baseline["matches"] if x["event_id"] == eid), None)
         steam_r, sharp_r = evaluate_nba_radars(m, open_m)
@@ -756,7 +781,9 @@ def run_nba_collection(
                 w.writeheader()
             w.writerows(summary_rows)
 
-    build_nba_enriched_and_brief(nba_snapshot_dir, fund_dir, data_dir, reports_dir)
+    build_nba_enriched_and_brief(
+        nba_snapshot_dir, fund_dir, data_dir, reports_dir, reference_time_cst=end_cst
+    )
     print(f"NBA 采集与整理完成 ({end_cst.strftime('%H:%M:%S')}) | 共 {len(matches)} 场")
     return snapshot
 

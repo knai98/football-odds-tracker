@@ -170,8 +170,8 @@ SMARKETS_API_BASE = "https://api.smarkets.com/v3"
 FOTMOB_LEAGUE_URL = "https://www.fotmob.com/api/leagues?id={league_id}"
 CLUBELO_DATE_URL = "http://api.clubelo.com/{date_str}"
 
-# 每次采集覆盖的未来天数（默认 3 天，覆盖未来 72~96 小时待开赛赛程）
-DEFAULT_LOOKAHEAD_DAYS = 3
+# 每次采集覆盖的未来天数（默认 5 天，覆盖未来 5~6 天待开赛赛程，避免圣诞/间歇期短休空窗漏抓新盘）
+DEFAULT_LOOKAHEAD_DAYS = 5
 
 # 智能双频临场采集时间窗（距离开球的分钟数区间）
 # T-55~32m：正式 11 人首发发布窗；T-25~5m：临场收盘盘口定价窗

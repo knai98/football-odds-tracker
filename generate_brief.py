@@ -586,6 +586,29 @@ def enrich_single_analysis(
     return enriched
 
 
+def _filter_active_matches(
+    matches: List[Dict[str, Any]],
+    reference_time_cst: Optional[datetime],
+    grace_hours: float = 2.0,
+) -> List[Dict[str, Any]]:
+    """当提供当前参考时间时，自动剔除已开赛超过 grace_hours 小时（已完赛）的过期场次。"""
+    if reference_time_cst is None:
+        return list(matches)
+    cutoff = reference_time_cst - timedelta(hours=grace_hours)
+    active: List[Dict[str, Any]] = []
+    for m in matches:
+        ko_str = str(m.get("kickoff_cst") or "").strip()
+        if len(ko_str) >= 16:
+            try:
+                ko_dt = datetime.strptime(ko_str[:16], "%Y-%m-%d %H:%M").replace(tzinfo=CN_TZ)
+                if ko_dt < cutoff:
+                    continue
+            except ValueError:
+                pass
+        active.append(m)
+    return active
+
+
 def render_markdown_brief(
     snapshots: List[Dict[str, Any]],
     cs_index: Dict[str, Dict[str, Any]],
@@ -593,6 +616,7 @@ def render_markdown_brief(
     smarkets_depth: Optional[Dict[str, Dict[str, Any]]] = None,
     fundamentals_bundle: Optional[Dict[str, Any]] = None,
     db_path: Optional[Path] = None,
+    reference_time_cst: Optional[datetime] = None,
 ) -> str:
     """根据多窗快照、波胆深度、基本面/首发、双标尺模型与 SQLite 回测库生成 Markdown 整理稿。"""
     if not snapshots:
@@ -601,8 +625,14 @@ def render_markdown_brief(
     windows = select_key_windows(snapshots)
     latest = windows[-1]
     baseline = windows[0]
-    matches = latest["matches"]
+    matches = _filter_active_matches(latest["matches"], reference_time_cst, grace_hours=2.0)
     total = len(matches)
+    if total == 0:
+        return (
+            f"# {title_date} 主流足球 0 场全维实采整理稿（休赛空窗期）\n\n"
+            f"截至北京时间 `{reference_time_cst.strftime('%Y-%m-%d %H:%M') if reference_time_cst else title_date}`，"
+            "前序快照中的历史赛事均已完赛，未来采集窗口内暂无待开赛主流足球赛事（新盘挂出后将自动采集上线）。\n"
+        )
 
     sm_depth_map = smarkets_depth or {}
     fund_bundle = fundamentals_bundle or {"xg_profiles": {}, "standings": {}, "espn_contexts": {}}
@@ -987,6 +1017,7 @@ def build_dashboard_payload(
     smarkets_depth: Dict[str, Dict[str, Any]],
     fundamentals_bundle: Dict[str, Any],
     db_path: Optional[Path] = None,
+    reference_time_cst: Optional[datetime] = None,
 ) -> Dict[str, Any]:
     """构建供 docs/index.html 交互式看盘看板直接渲染的结构化数据包。"""
     if not snapshots:
@@ -994,7 +1025,8 @@ def build_dashboard_payload(
 
     windows = select_key_windows(snapshots)
     latest = windows[-1]
-    raw_analyses = [analyze_match_movement(m["event_id"], windows) for m in latest["matches"]]
+    active_matches = _filter_active_matches(latest["matches"], reference_time_cst, grace_hours=2.0)
+    raw_analyses = [analyze_match_movement(m["event_id"], windows) for m in active_matches]
     enriched = [
         enrich_single_analysis(a, cs_index, smarkets_depth, fundamentals_bundle, db_path=db_path)
         for a in raw_analyses
@@ -1128,6 +1160,7 @@ def run_brief_generation(
         smarkets_depth=sm_depth,
         fundamentals_bundle=fund_bundle,
         db_path=db_path,
+        reference_time_cst=now_cst,
     )
 
     reports_dir.mkdir(parents=True, exist_ok=True)
@@ -1137,11 +1170,16 @@ def run_brief_generation(
     daily_path.write_text(md_text, encoding="utf-8")
 
     # 同步导出结构化 JSON 与双专区静态交互看板（足球 + NBA 独立数据）
-    dash_payload = build_dashboard_payload(snapshots, cs_index, sm_depth, fund_bundle, db_path=db_path)
+    dash_payload = build_dashboard_payload(
+        snapshots, cs_index, sm_depth, fund_bundle, db_path=db_path, reference_time_cst=now_cst
+    )
     nba_json_path = data_dir / "latest_nba_enriched.json"
     if nba_json_path.exists():
         try:
-            dash_payload["nba"] = json.loads(nba_json_path.read_text(encoding="utf-8"))
+            nba_obj = json.loads(nba_json_path.read_text(encoding="utf-8"))
+            if isinstance(nba_obj, dict) and isinstance(nba_obj.get("matches"), list):
+                nba_obj["matches"] = _filter_active_matches(nba_obj["matches"], now_cst, grace_hours=3.0)
+            dash_payload["nba"] = nba_obj
         except (OSError, json.JSONDecodeError):
             dash_payload["nba"] = {"matches": []}
     else:

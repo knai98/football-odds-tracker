@@ -1,14 +1,13 @@
 # 2026-12-22 NBA 1 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`220815` → `221115`（共 12 窗）
+- **对比窗口**：`220830` → `221201`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-22 11:30 | 快船 vs 掘金 | 19.1% / 80.9% | +10.5 | 230.5 | 主B2B 伤病主0/客1 🎯领防 |
+| 2026-12-23 08:00 | 奇才 vs 猛龙 | 48.6% / 51.4% | -1.5 | 215 | 伤病主5/客4 |
 
-### 1. 快船 vs 掘金（`2026-12-22 11:30`）
-- **战绩与攻防**：主队 西#14（5胜22负, 场均 108.9/115.7, L7） vs 客队 西#8（14胜12负, 场均 115.1/116.1, L2）
-- **⚡ 背靠背预警**：主队背靠背 
-- **客队官方伤病**：Trevon Brazile(Out,Thumb Sprain)
-- **🎯 机构领防**：Betano 领防客胜（赔率 1.17，去水 83.2%，高于均价 +2.4%）
+### 1. 奇才 vs 猛龙（`2026-12-23 08:00`）
+- **战绩与攻防**：主队 东#14（10胜19负, 场均 108.8/115.2, L1） vs 客队 东#9（12胜16负, 场均 111.9/111.5, W2）
+- **主队官方伤病**：Will Riley(Day-To-Day,Toe Soreness)、Tre Johnson(Day-To-Day,Knee Bruise)、Tristan Vukcevic(Out,Hip Pinched Nerve)、Justin Champagnie(Out,Foot Not Specified)、Jamir Watkins(Out,Knee Surgery)
+- **客队官方伤病**：Trayce Jackson-Davis(Out,Ankle Sprain)、Jakob Poeltl(Day-To-Day,Oblique Strain)、Scottie Barnes(Out,Knee)、Kawhi Leonard(Out,Knee Surgery)

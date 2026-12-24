@@ -1,13 +1,13 @@
 # 2026-12-25 NBA 6 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`242330` → `250301`（共 12 窗）
+- **对比窗口**：`242345` → `250330`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-26 01:00 | 尼克斯 vs 马刺 | 36.0% / 64.0% | +5 | 214 | 伤病主4/客4 🎯领防 |
+| 2026-12-26 01:00 | 尼克斯 vs 马刺 | 35.3% / 64.7% | +5 | 214 | 伤病主4/客4 |
 | 2026-12-26 03:30 | 凯尔特人 vs 热火 | 68.5% / 31.5% | -6.5 | 227 | 伤病主1/客0 🎯领防 |
-| 2026-12-26 06:00 | 湖人 vs 76人 | 59.3% / 40.7% | -3.5 | 223 | 伤病主1/客3 |
+| 2026-12-26 06:00 | 湖人 vs 76人 | 59.2% / 40.8% | -3.5 | 222.5 | 伤病主1/客3 |
 | 2026-12-26 09:00 | 森林狼 vs 雷霆 | 66.9% / 33.1% | -5.5 | 225.5 | 伤病主3/客5 |
 | 2026-12-26 11:30 | 勇士 vs 掘金 | 40.6% / 59.4% | +3.5 | 237 | 伤病主4/客1 🎯领防 |
 | 2026-12-27 07:00 | 篮网 vs 鹈鹕 | 54.0% / 46.0% | -2.5 | — | 伤病主1/客3 |
@@ -16,7 +16,6 @@
 - **战绩与攻防**：主队 东#7（15胜15负, 场均 109.2/107.3, L3） vs 客队 西#1（26胜6负, 场均 115.6/105.7, W3）
 - **主队官方伤病**：Miles McBride(Out,Groin)、Landry Shamet(Out,Calf)、Mohamed Diawara(Out,Calf Strain)、Jordan Clarkson(Out,Foot Plantar Fasciitis)
 - **客队官方伤病**：Maliq Brown(Day-To-Day,Lower Leg)、Jayden Quaintance(Out,Knee Surgery)、De'Aaron Fox(Out,Hamstring Strain)、Keldon Johnson(Out,Hamstring Strain)
-- **🎯 机构领防**：888Sport 领防主胜（赔率 2.375，去水 38.9%，高于均价 +2.9%）
 
 ### 2. 凯尔特人 vs 热火（`2026-12-26 03:30`）
 - **战绩与攻防**：主队 东#1（22胜8负, 场均 113.6/104.5, W10） vs 客队 东#2（20胜10负, 场均 118.5/116.8, L1）
@@ -30,7 +29,7 @@
 
 ### 4. 森林狼 vs 雷霆（`2026-12-26 09:00`）
 - **战绩与攻防**：主队 西#4（21胜10负, 场均 115.5/108.5, W1） vs 客队 西#9（16胜14负, 场均 113.2/110.8, W1）
-- **主队官方伤病**：Terrence Shannon Jr.(Day-To-Day,Wrist Bruise)、Anthony Edwards(Out,Knee Surgery)、Joan Beringer(Out,Knee Sprain)
+- **主队官方伤病**：Anthony Edwards(Out,Knee Surgery)、Terrence Shannon Jr.(Day-To-Day,Wrist Bruise)、Joan Beringer(Out,Knee Sprain)
 - **客队官方伤病**：Jaylin Williams(Out,Illness)、Alex Caruso(Out,Ankle Sprain)、Ajay Mitchell(Out,Knee)、Jalen Williams(Out,Leg Fracture)、Thomas Sorber(Out,Knee)
 
 ### 5. 勇士 vs 掘金（`2026-12-26 11:30`）

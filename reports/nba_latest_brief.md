@@ -1,15 +1,15 @@
 # 2026-12-25 NBA 6 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`250301` → `250730`（共 12 窗）
+- **对比窗口**：`250330` → `250745`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-26 01:00 | 尼克斯 vs 马刺 | 33.6% / 66.5% | +5.5 | 213.5 | 伤病主4/客4 |
-| 2026-12-26 03:30 | 凯尔特人 vs 热火 | 68.3% / 31.7% | -6.5 | 227 | 伤病主1/客0 |
+| 2026-12-26 01:00 | 尼克斯 vs 马刺 | 33.5% / 66.5% | +5.5 | 213.5 | 伤病主4/客4 |
+| 2026-12-26 03:30 | 凯尔特人 vs 热火 | 68.2% / 31.8% | -6.5 | 227 | 伤病主1/客0 |
 | 2026-12-26 06:00 | 湖人 vs 76人 | 59.5% / 40.5% | -3.5 | 223.5 | 伤病主1/客3 |
-| 2026-12-26 09:00 | 森林狼 vs 雷霆 | 65.6% / 34.4% | -5.5 | 225 | 伤病主5/客5 |
-| 2026-12-26 11:30 | 勇士 vs 掘金 | 40.2% / 59.8% | +3.5 | 236.5 | 伤病主4/客1 🎯领防 |
+| 2026-12-26 09:00 | 森林狼 vs 雷霆 | 65.6% / 34.4% | -5.5 | 224 | 伤病主5/客5 🔥变盘 |
+| 2026-12-26 11:30 | 勇士 vs 掘金 | 40.2% / 59.8% | +3.5 | 236.5 | 伤病主4/客2 🎯领防 |
 | 2026-12-27 07:00 | 篮网 vs 鹈鹕 | 54.0% / 46.0% | -2.5 | — | 伤病主1/客3 |
 
 ### 1. 尼克斯 vs 马刺（`2026-12-26 01:00`）
@@ -28,13 +28,14 @@
 
 ### 4. 森林狼 vs 雷霆（`2026-12-26 09:00`）
 - **战绩与攻防**：主队 西#4（21胜10负, 场均 115.5/108.5, W1） vs 客队 西#9（16胜14负, 场均 113.2/110.8, W1）
-- **主队官方伤病**：Terrence Shannon Jr.(Out,Wrist Bruise)、Bones Hyland(Out,Ankle Sprain)、Joan Beringer(Out,Knee Sprain)、Jonathan Kuminga(Day-To-Day,Foot)、Donte DiVincenzo(Out,Achilles Surgery)
+- **主队官方伤病**：Donte DiVincenzo(Out,Achilles Surgery)、Terrence Shannon Jr.(Out,Wrist Bruise)、Bones Hyland(Out,Ankle Sprain)、Joan Beringer(Out,Knee Sprain)、Jonathan Kuminga(Day-To-Day,Foot)
 - **客队官方伤病**：Jaylin Williams(Out,Illness)、Ajay Mitchell(Out,Knee)、Jalen Williams(Out,Leg Fracture)、Thomas Sorber(Out,Knee)、Cason Wallace(Out,Shoulder Surgery)
+- **🔥 变盘雷达**：总分主线变动 225.5 → 224.0
 
 ### 5. 勇士 vs 掘金（`2026-12-26 11:30`）
 - **战绩与攻防**：主队 西#10（15胜15负, 场均 113.2/113.7, L2） vs 客队 西#7（16胜12负, 场均 116.1/114.9, W2）
 - **主队官方伤病**：De'Anthony Melton(Out,Knee Soreness)、Moses Moody(Out,Knee Surgery)、Jimmy Butler III(Out,Knee Surgery)、Kristaps Porzingis(Out,Illness)
-- **客队官方伤病**：Trevon Brazile(Out,Thumb Sprain)
+- **客队官方伤病**：DeMar DeRozan(Out,Personal)、Trevon Brazile(Out,Thumb Sprain)
 - **🎯 机构领防**：1xBet 领防客胜（赔率 1.53，去水 63.8%，高于均价 +4.0%）
 
 ### 6. 篮网 vs 鹈鹕（`2026-12-27 07:00`）

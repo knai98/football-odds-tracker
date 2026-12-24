@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-24 11:01:07",
+  "updated_at_cst": "2026-12-24 11:15:29",
   "standings": {
     "milwaukee bucks": {
       "display_name": "Milwaukee Bucks",
@@ -26,18 +26,18 @@
     "brooklyn nets": {
       "display_name": "Brooklyn Nets",
       "conference": "东",
-      "seed": "12",
+      "seed": "13",
       "wins": "11",
-      "losses": "18",
-      "ppg": "110.5",
-      "oppg": "114.9",
+      "losses": "19",
+      "ppg": "109.8",
+      "oppg": "114.2",
       "diff": "-4.4",
-      "streak": "W2"
+      "streak": "L1"
     },
     "charlotte hornets": {
       "display_name": "Charlotte Hornets",
       "conference": "东",
-      "seed": "13",
+      "seed": "12",
       "wins": "11",
       "losses": "18",
       "ppg": "104.8",
@@ -89,6 +89,17 @@
       "diff": "-1.5",
       "streak": "W3"
     },
+    "new york knicks": {
+      "display_name": "New York Knicks",
+      "conference": "东",
+      "seed": "7",
+      "wins": "15",
+      "losses": "15",
+      "ppg": "109.2",
+      "oppg": "107.3",
+      "diff": "+1.9",
+      "streak": "L3"
+    },
     "orlando magic": {
       "display_name": "Orlando Magic",
       "conference": "东",
@@ -99,17 +110,6 @@
       "oppg": "109.2",
       "diff": "+0.4",
       "streak": "L1"
-    },
-    "new york knicks": {
-      "display_name": "New York Knicks",
-      "conference": "东",
-      "seed": "7",
-      "wins": "15",
-      "losses": "14",
-      "ppg": "109.0",
-      "oppg": "106.6",
-      "diff": "+2.4",
-      "streak": "L2"
     },
     "detroit pistons": {
       "display_name": "Detroit Pistons",
@@ -138,11 +138,11 @@
       "conference": "东",
       "seed": "3",
       "wins": "19",
-      "losses": "10",
-      "ppg": "110.7",
-      "oppg": "112.0",
-      "diff": "-1.3",
-      "streak": "L1"
+      "losses": "11",
+      "ppg": "110.3",
+      "oppg": "112.4",
+      "diff": "-2.1",
+      "streak": "L2"
     },
     "miami heat": {
       "display_name": "Miami Heat",
@@ -188,17 +188,6 @@
       "diff": "-8.0",
       "streak": "L8"
     },
-    "utah jazz": {
-      "display_name": "Utah Jazz",
-      "conference": "西",
-      "seed": "13",
-      "wins": "7",
-      "losses": "23",
-      "ppg": "110.8",
-      "oppg": "117.4",
-      "diff": "-6.6",
-      "streak": "L5"
-    },
     "new orleans pelicans": {
       "display_name": "New Orleans Pelicans",
       "conference": "西",
@@ -209,6 +198,17 @@
       "oppg": "119.0",
       "diff": "-6.2",
       "streak": "L5"
+    },
+    "utah jazz": {
+      "display_name": "Utah Jazz",
+      "conference": "西",
+      "seed": "13",
+      "wins": "8",
+      "losses": "23",
+      "ppg": "111.4",
+      "oppg": "117.3",
+      "diff": "-5.9",
+      "streak": "W1"
     },
     "oklahoma city thunder": {
       "display_name": "Oklahoma City Thunder",
@@ -302,12 +302,12 @@
       "display_name": "Houston Rockets",
       "conference": "西",
       "seed": "3",
-      "wins": "21",
+      "wins": "22",
       "losses": "8",
-      "ppg": "118.0",
-      "oppg": "109.4",
-      "diff": "+8.6",
-      "streak": "L1"
+      "ppg": "118.2",
+      "oppg": "109.0",
+      "diff": "+9.2",
+      "streak": "W1"
     },
     "los angeles lakers": {
       "display_name": "Los Angeles Lakers",
@@ -324,15 +324,76 @@
       "display_name": "San Antonio Spurs",
       "conference": "西",
       "seed": "1",
-      "wins": "25",
+      "wins": "26",
       "losses": "6",
-      "ppg": "116.3",
-      "oppg": "106.2",
-      "diff": "+10.1",
-      "streak": "W2"
+      "ppg": "115.6",
+      "oppg": "105.7",
+      "diff": "+9.9",
+      "streak": "W3"
     }
   },
   "injuries": {
+    "boston celtics": [
+      {
+        "player": "Amari Williams",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Teeth Surgery"
+      }
+    ],
+    "miami heat": [],
+    "new york knicks": [
+      {
+        "player": "Miles McBride",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Groin"
+      },
+      {
+        "player": "Landry Shamet",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Calf"
+      },
+      {
+        "player": "Mohamed Diawara",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Calf Strain"
+      },
+      {
+        "player": "Jordan Clarkson",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Foot Plantar Fasciitis"
+      }
+    ],
+    "san antonio spurs": [
+      {
+        "player": "Maliq Brown",
+        "pos": "F",
+        "status": "Day-To-Day",
+        "reason": "Lower Leg"
+      },
+      {
+        "player": "Jayden Quaintance",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Knee Surgery"
+      },
+      {
+        "player": "De'Aaron Fox",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Hamstring Strain"
+      },
+      {
+        "player": "Keldon Johnson",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Hamstring Strain"
+      }
+    ],
     "los angeles lakers": [],
     "philadelphia 76ers": [
       {
@@ -414,34 +475,28 @@
     ],
     "golden state warriors": [
       {
-        "player": "Charles Bassey",
-        "pos": "C",
-        "status": "Day-To-Day",
-        "reason": "Illness"
-      },
-      {
         "player": "De'Anthony Melton",
         "pos": "G",
         "status": "Out",
         "reason": "Knee Soreness"
       },
       {
-        "player": "Draymond Green",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Abdomen"
-      },
-      {
-        "player": "Stephen Curry",
-        "pos": "G",
-        "status": "Day-To-Day",
-        "reason": "Elbow"
-      },
-      {
         "player": "Moses Moody",
         "pos": "G",
         "status": "Out",
         "reason": "Knee Surgery"
+      },
+      {
+        "player": "Jimmy Butler III",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Knee Surgery"
+      },
+      {
+        "player": "Kristaps Porzingis",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Illness"
       }
     ],
     "denver nuggets": [
@@ -450,6 +505,70 @@
         "pos": "F",
         "status": "Out",
         "reason": "Thumb Sprain"
+      }
+    ],
+    "orlando magic": [
+      {
+        "player": "Jase Richardson",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Concussion"
+      },
+      {
+        "player": "Franz Wagner",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Ankle Sprain"
+      },
+      {
+        "player": "Paolo Banchero",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Ankle Sprain"
+      },
+      {
+        "player": "Goga Bitadze",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Pectoral Ruptured"
+      },
+      {
+        "player": "Noah Penda",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Hamstring Strain"
+      }
+    ],
+    "toronto raptors": [
+      {
+        "player": "Jamison Battle",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Ankle"
+      },
+      {
+        "player": "Jakob Poeltl",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Oblique Strain"
+      },
+      {
+        "player": "Trayce Jackson-Davis",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Ankle Sprain"
+      },
+      {
+        "player": "Scottie Barnes",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Knee"
+      },
+      {
+        "player": "Kawhi Leonard",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Knee Surgery"
       }
     ],
     "atlanta hawks": [
@@ -562,68 +681,32 @@
         "reason": "Knee Surgery"
       }
     ],
-    "orlando magic": [
+    "brooklyn nets": [
       {
-        "player": "Jase Richardson",
+        "player": "Nolan Traore",
         "pos": "G",
-        "status": "Out",
-        "reason": "Concussion"
-      },
-      {
-        "player": "Franz Wagner",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Ankle Sprain"
-      },
-      {
-        "player": "Paolo Banchero",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Ankle Sprain"
-      },
-      {
-        "player": "Goga Bitadze",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Pectoral Ruptured"
-      },
-      {
-        "player": "Noah Penda",
-        "pos": "F",
         "status": "Out",
         "reason": "Hamstring Strain"
       }
     ],
-    "toronto raptors": [
+    "new orleans pelicans": [
       {
-        "player": "Jamison Battle",
+        "player": "Zion Williamson",
         "pos": "F",
         "status": "Out",
-        "reason": "Ankle"
+        "reason": "Personal"
       },
       {
-        "player": "Jakob Poeltl",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Oblique Strain"
-      },
-      {
-        "player": "Trayce Jackson-Davis",
+        "player": "Karlo Matkovic",
         "pos": "F",
         "status": "Out",
-        "reason": "Ankle Sprain"
+        "reason": "Achilles Soreness"
       },
       {
-        "player": "Scottie Barnes",
-        "pos": "F",
+        "player": "Bennedict Mathurin",
+        "pos": "G",
         "status": "Out",
-        "reason": "Knee"
-      },
-      {
-        "player": "Kawhi Leonard",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Knee Surgery"
+        "reason": "Foot Plantar Fasciitis"
       }
     ],
     "utah jazz": [
@@ -664,144 +747,6 @@
         "pos": "G",
         "status": "Out",
         "reason": "Knee"
-      }
-    ],
-    "brooklyn nets": [
-      {
-        "player": "Nolan Traore",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Hamstring Strain"
-      }
-    ],
-    "new orleans pelicans": [
-      {
-        "player": "Zion Williamson",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Personal"
-      },
-      {
-        "player": "Karlo Matkovic",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Achilles Soreness"
-      },
-      {
-        "player": "Bennedict Mathurin",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Foot Plantar Fasciitis"
-      }
-    ],
-    "new york knicks": [
-      {
-        "player": "Miles McBride",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Groin"
-      },
-      {
-        "player": "Landry Shamet",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Calf"
-      },
-      {
-        "player": "Mohamed Diawara",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Calf Strain"
-      },
-      {
-        "player": "Jordan Clarkson",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Foot Plantar Fasciitis"
-      }
-    ],
-    "san antonio spurs": [
-      {
-        "player": "Maliq Brown",
-        "pos": "F",
-        "status": "Day-To-Day",
-        "reason": "Lower Leg"
-      },
-      {
-        "player": "Jayden Quaintance",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Knee Surgery"
-      },
-      {
-        "player": "De'Aaron Fox",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Hamstring Strain"
-      },
-      {
-        "player": "Keldon Johnson",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Hamstring Strain"
-      }
-    ],
-    "los angeles clippers": [
-      {
-        "player": "Keaton Wagler",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Groin Soreness"
-      },
-      {
-        "player": "Isaiah Jackson",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Illness"
-      },
-      {
-        "player": "Bradley Beal",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Knee Inflammation"
-      },
-      {
-        "player": "Jordan Miller",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Shoulder Surgery"
-      }
-    ],
-    "memphis grizzlies": [
-      {
-        "player": "Quinten Post",
-        "pos": "C",
-        "status": "Out",
-        "reason": "Ankle Sprain"
-      },
-      {
-        "player": "Karim Lopez",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Hamstring Strain"
-      },
-      {
-        "player": "Lawson Lovering",
-        "pos": "C",
-        "status": "Day-To-Day",
-        "reason": "Toe Sprain"
-      },
-      {
-        "player": "Ty Jerome",
-        "pos": "G",
-        "status": "Out",
-        "reason": "Hamstring Strain"
-      },
-      {
-        "player": "GG Jackson",
-        "pos": "F",
-        "status": "Out",
-        "reason": "Foot Surgery"
       }
     ],
     "chicago bulls": [
@@ -908,15 +853,64 @@
         "reason": "Shoulder Surgery"
       }
     ],
-    "boston celtics": [
+    "los angeles clippers": [
       {
-        "player": "Amari Williams",
+        "player": "Keaton Wagler",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Groin Soreness"
+      },
+      {
+        "player": "Isaiah Jackson",
         "pos": "F",
         "status": "Out",
-        "reason": "Teeth Surgery"
+        "reason": "Illness"
+      },
+      {
+        "player": "Bradley Beal",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Knee Inflammation"
+      },
+      {
+        "player": "Jordan Miller",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Shoulder Surgery"
       }
     ],
-    "miami heat": []
+    "memphis grizzlies": [
+      {
+        "player": "Quinten Post",
+        "pos": "C",
+        "status": "Out",
+        "reason": "Ankle Sprain"
+      },
+      {
+        "player": "Karim Lopez",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Hamstring Strain"
+      },
+      {
+        "player": "Lawson Lovering",
+        "pos": "C",
+        "status": "Day-To-Day",
+        "reason": "Toe Sprain"
+      },
+      {
+        "player": "Ty Jerome",
+        "pos": "G",
+        "status": "Out",
+        "reason": "Hamstring Strain"
+      },
+      {
+        "player": "GG Jackson",
+        "pos": "F",
+        "status": "Out",
+        "reason": "Foot Surgery"
+      }
+    ]
   },
   "schedule_dates": {
     "washington wizards": [

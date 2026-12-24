@@ -1,6 +1,6 @@
 # 2026-12-25 NBA 6 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`242230` → `250230`（共 12 窗）
+- **对比窗口**：`242300` → `250245`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
@@ -26,7 +26,7 @@
 ### 3. 湖人 vs 76人（`2026-12-26 06:00`）
 - **战绩与攻防**：主队 西#2（23胜7负, 场均 117.1/112.4, L1） vs 客队 东#3（19胜11负, 场均 110.3/112.4, L2）
 - **主队官方伤病**：Luka Doncic(Day-To-Day,Quadriceps Bruise)
-- **客队官方伤病**：LeBron James(Out,Back)、Joel Embiid(Out,Ankle Sprain)、Ariel Hukporti(Out,Achilles Surgery)
+- **客队官方伤病**：LeBron James(Day-To-Day,Back)、Joel Embiid(Out,Ankle Sprain)、Ariel Hukporti(Out,Achilles Surgery)
 
 ### 4. 森林狼 vs 雷霆（`2026-12-26 09:00`）
 - **战绩与攻防**：主队 西#4（21胜10负, 场均 115.5/108.5, W1） vs 客队 西#9（16胜14负, 场均 113.2/110.8, W1）

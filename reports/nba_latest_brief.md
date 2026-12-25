@@ -1,12 +1,12 @@
 # 2026-12-26 NBA 3 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`260301` → `260645`（共 12 窗）
+- **对比窗口**：`260315` → `260700`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
 | 2026-12-26 09:00 | 森林狼 vs 雷霆 | 62.7% / 37.3% | -4.5 | 223.5 | 伤病主0/客5 |
-| 2026-12-26 11:30 | 勇士 vs 掘金 | 37.4% / 62.6% | +4.5 | 235.5 | — |
+| 2026-12-26 11:30 | 勇士 vs 掘金 | 37.2% / 62.8% | +4.5 | 235.5 | — |
 | 2026-12-27 07:00 | 篮网 vs 鹈鹕 | 54.0% / 46.0% | -2.5 | — | 伤病主1/客3 |
 
 ### 1. 森林狼 vs 雷霆（`2026-12-26 09:00`）
@@ -19,4 +19,4 @@
 ### 3. 篮网 vs 鹈鹕（`2026-12-27 07:00`）
 - **战绩与攻防**：主队 东#13（11胜19负, 场均 109.8/114.2, L1） vs 客队 西#13（8胜24负, 场均 112.3/118.6, L6）
 - **主队官方伤病**：Nolan Traore(Out,Hamstring Strain)
-- **客队官方伤病**：Zion Williamson(Day-To-Day,Personal)、Karlo Matkovic(Out,Achilles Soreness)、Bennedict Mathurin(Out,Foot Plantar Fasciitis)
+- **客队官方伤病**：Bennedict Mathurin(Out,Foot Plantar Fasciitis)、Zion Williamson(Day-To-Day,Personal)、Karlo Matkovic(Out,Achilles Soreness)

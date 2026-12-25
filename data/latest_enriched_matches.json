@@ -1,11 +1,11 @@
 {
-  "generated_at_cst": "2026-12-26 03:45:41",
-  "latest_window": "260345",
+  "generated_at_cst": "2026-12-26 04:01:09",
+  "latest_window": "260400",
   "window_chain": [
-    "252100",
-    "260115",
-    "260330",
-    "260345"
+    "252115",
+    "260130",
+    "260345",
+    "260400"
   ],
   "db_stats": {
     "total": 1326,
@@ -52,19 +52,19 @@
       },
       "consensus": {
         "count": 14,
-        "fair_1": 0.5854,
+        "fair_1": 0.586,
         "fair_x": 0.2024,
-        "fair_2": 0.2122,
+        "fair_2": 0.2115,
         "fair_odds_1": 1.71,
         "fair_odds_x": 4.94,
-        "fair_odds_2": 4.71,
-        "std_1": 0.0067,
-        "std_x": 0.0039,
-        "std_2": 0.0053,
-        "avg_margin": 0.0683,
+        "fair_odds_2": 4.73,
+        "std_1": 0.0073,
+        "std_x": 0.004,
+        "std_2": 0.0061,
+        "avg_margin": 0.0681,
         "lowest_1": {
           "odds": 1.6,
-          "bookmaker": "Unibet"
+          "bookmaker": "Betsson"
         },
         "lowest_x": {
           "odds": 4.2,
@@ -76,20 +76,18 @@
         }
       },
       "steam_radar": {
-        "has_alert": true,
-        "top_side": "客胜",
-        "top_shift": 0.0002,
-        "max_abs_shift": 0.0002,
+        "has_alert": false,
+        "top_side": "主胜",
+        "top_shift": 0.0006,
+        "max_abs_shift": 0.0006,
         "shifts": {
-          "主胜": 0.0,
+          "主胜": 0.0006,
           "平局": -0.0002,
-          "客胜": 0.0002
+          "客胜": -0.0005
         },
-        "has_ah_cross": true,
+        "has_ah_cross": false,
         "max_down_bks": 0,
-        "notes": [
-          "亚盘主线跨线 -1.00 → -0.75"
-        ]
+        "notes": []
       },
       "sharp_radar": {
         "has_alert": false,
@@ -97,33 +95,16 @@
         "leaders": [],
         "notes": []
       },
-      "move_trend": "away_strengthen",
-      "line_changes": [
-        {
-          "market": "ah",
-          "label": "亚洲让球",
-          "from_line": "-1.00",
-          "to_line": "-0.75",
-          "from_tag": "252100",
-          "to_tag": "260345",
-          "overlap_bookmakers": [
-            "10bet",
-            "1xBet",
-            "Bet365",
-            "Betsson",
-            "Fonbet",
-            "Novibet",
-            "Unibet"
-          ],
-          "same_line_alt_trace": "Bet365 同在 `-0.75` 线主水轨迹：1.775→1.775→1.775→1.775"
-        }
+      "move_trend": "stable",
+      "line_changes": [],
+      "concentrated_move": false,
+      "paths_1x2": [
+        "Betsson 客 4.25→4.25→4.25→4.40"
       ],
-      "concentrated_move": true,
-      "paths_1x2": [],
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 1.61,
           "X": 4.5,
           "2": 4.333,
@@ -132,16 +113,7 @@
           "fair_2": 0.212
         },
         {
-          "window_tag": "260115",
-          "1": 1.61,
-          "X": 4.5,
-          "2": 4.333,
-          "fair_1": 0.5854,
-          "fair_x": 0.2024,
-          "fair_2": 0.2122
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 1.61,
           "X": 4.5,
           "2": 4.333,
@@ -157,6 +129,15 @@
           "fair_1": 0.5854,
           "fair_x": 0.2024,
           "fair_2": 0.2122
+        },
+        {
+          "window_tag": "260400",
+          "1": 1.61,
+          "X": 4.5,
+          "2": 4.333,
+          "fair_1": 0.586,
+          "fair_x": 0.2024,
+          "fair_2": 0.2115
         }
       ],
       "bookmakers_table": [
@@ -212,10 +193,10 @@
         },
         {
           "name": "Betsson",
-          "o1": 1.62,
+          "o1": 1.6,
           "ox": 4.3,
-          "o2": 4.25,
-          "ah_h": 1.78,
+          "o2": 4.4,
+          "ah_h": 1.75,
           "ah_a": 2.0,
           "ou_o": 1.82,
           "ou_u": 1.92
@@ -264,8 +245,8 @@
           "name": "Novibet",
           "o1": 1.68,
           "ox": 4.45,
-          "o2": 4.25,
-          "ah_h": 1.83,
+          "o2": 4.3,
+          "ah_h": 1.82,
           "ah_a": 1.98,
           "ou_o": 1.8,
           "ou_u": 2.0
@@ -351,91 +332,91 @@
         "confirmed": false
       },
       "liquidity_tier": "medium",
-      "cs_avg_stake_gbp": 63.52,
+      "cs_avg_stake_gbp": 53.92,
       "btts": {
         "yes": {
           "back": 1.43,
-          "lay": 1.51,
+          "lay": 1.49,
           "back_stake_gbp": 653.89,
-          "spread_bps": 370.0
+          "spread_bps": 282.0
         },
         "no": {
-          "back": 3.05,
+          "back": 3.15,
           "lay": 3.3,
-          "back_stake_gbp": 97.57,
-          "spread_bps": 249.0
+          "back_stake_gbp": 46.29,
+          "spread_bps": 145.0
         },
-        "fair_yes_prob": 0.6882
+        "fair_yes_prob": 0.6924
       },
       "top_scores": [
         {
           "score": "胜其它",
           "back": 4.6,
           "lay": 5.0,
-          "stake_gbp": 83.34,
+          "stake_gbp": 27.78,
           "spread_bps": 174.0
         },
         {
           "score": "2-1",
           "back": 10.0,
           "lay": 11.49,
-          "stake_gbp": 128.65,
+          "stake_gbp": 136.1,
           "spread_bps": 130.0
         },
         {
           "score": "1-1",
           "back": 11.49,
           "lay": 13.0,
-          "stake_gbp": 33.44,
+          "stake_gbp": 33.47,
           "spread_bps": 101.0
         },
         {
           "score": "3-1",
           "back": 13.5,
-          "lay": 15.5,
-          "stake_gbp": 28.09,
-          "spread_bps": 96.0
+          "lay": 14.99,
+          "stake_gbp": 28.11,
+          "spread_bps": 74.0
         },
         {
           "score": "2-2",
           "back": 13.5,
-          "lay": 15.5,
-          "stake_gbp": 44.1,
-          "spread_bps": 96.0
+          "lay": 14.99,
+          "stake_gbp": 44.12,
+          "spread_bps": 74.0
         },
         {
           "score": "2-0",
           "back": 14.99,
           "lay": 17.51,
-          "stake_gbp": 39.41,
+          "stake_gbp": 34.71,
           "spread_bps": 96.0
         },
         {
           "score": "1-0",
-          "back": 16.5,
+          "back": 17.01,
           "lay": 20.0,
-          "stake_gbp": 62.7,
-          "spread_bps": 106.0
+          "stake_gbp": 12.49,
+          "spread_bps": 88.0
         },
         {
           "score": "1-2",
           "back": 17.99,
           "lay": 21.01,
-          "stake_gbp": 20.66,
+          "stake_gbp": 20.68,
           "spread_bps": 80.0
         }
       ],
       "historical_pattern": {
-        "sample_size": 46,
-        "excluded_red_card_matches": 21,
-        "trend_code": "away_strengthen",
-        "trend_label": "客队强化变盘",
+        "sample_size": 75,
+        "excluded_red_card_matches": 15,
+        "trend_code": "stable",
+        "trend_label": "盘口平稳结构",
         "prob_band_desc": "51%~66%",
-        "win_1_rate": 0.6087,
-        "draw_rate": 0.1522,
-        "win_2_rate": 0.2391,
-        "over25_rate": 0.587,
-        "btts_rate": 0.4783
+        "win_1_rate": 0.6,
+        "draw_rate": 0.2133,
+        "win_2_rate": 0.1867,
+        "over25_rate": 0.6267,
+        "btts_rate": 0.5867
       }
     },
     {
@@ -476,16 +457,16 @@
       },
       "consensus": {
         "count": 14,
-        "fair_1": 0.4461,
-        "fair_x": 0.2654,
-        "fair_2": 0.2885,
+        "fair_1": 0.4459,
+        "fair_x": 0.2658,
+        "fair_2": 0.2883,
         "fair_odds_1": 2.24,
-        "fair_odds_x": 3.77,
+        "fair_odds_x": 3.76,
         "fair_odds_2": 3.47,
         "std_1": 0.004,
-        "std_x": 0.0075,
-        "std_2": 0.0052,
-        "avg_margin": 0.0557,
+        "std_x": 0.0076,
+        "std_2": 0.0053,
+        "avg_margin": 0.0553,
         "lowest_1": {
           "odds": 2.1,
           "bookmaker": "888Sport"
@@ -502,12 +483,12 @@
       "steam_radar": {
         "has_alert": false,
         "top_side": "客胜",
-        "top_shift": 0.0017,
-        "max_abs_shift": 0.0022,
+        "top_shift": 0.0015,
+        "max_abs_shift": 0.0018,
         "shifts": {
-          "主胜": 0.0005,
-          "平局": -0.0022,
-          "客胜": 0.0017
+          "主胜": 0.0003,
+          "平局": -0.0018,
+          "客胜": 0.0015
         },
         "has_ah_cross": false,
         "max_down_bks": 3,
@@ -532,7 +513,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 2.15,
           "X": 3.5,
           "2": 3.25,
@@ -541,16 +522,7 @@
           "fair_2": 0.2868
         },
         {
-          "window_tag": "260115",
-          "1": 2.15,
-          "X": 3.5,
-          "2": 3.25,
-          "fair_1": 0.4461,
-          "fair_x": 0.2654,
-          "fair_2": 0.2885
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 2.15,
           "X": 3.5,
           "2": 3.25,
@@ -566,13 +538,22 @@
           "fair_1": 0.4461,
           "fair_x": 0.2654,
           "fair_2": 0.2885
+        },
+        {
+          "window_tag": "260400",
+          "1": 2.15,
+          "X": 3.5,
+          "2": 3.25,
+          "fair_1": 0.4459,
+          "fair_x": 0.2658,
+          "fair_2": 0.2883
         }
       ],
       "bookmakers_table": [
         {
           "name": "10bet",
-          "o1": 2.12,
-          "ox": 3.45,
+          "o1": 2.14,
+          "ox": 3.4,
           "o2": 3.25,
           "ah_h": 1.833,
           "ah_a": 1.909,
@@ -604,8 +585,8 @@
           "o1": 2.15,
           "ox": 3.5,
           "o2": 3.25,
-          "ah_h": 1.85,
-          "ah_a": 2.0,
+          "ah_h": 1.875,
+          "ah_a": 1.975,
           "ou_o": 1.8,
           "ou_u": 2.0
         },
@@ -626,8 +607,8 @@
           "o2": 3.35,
           "ah_h": 1.86,
           "ah_a": 1.96,
-          "ou_o": 1.82,
-          "ou_u": 2.05
+          "ou_o": 1.85,
+          "ou_u": 2.0
         },
         {
           "name": "Betway",
@@ -653,11 +634,11 @@
           "name": "Fonbet",
           "o1": 2.15,
           "ox": 3.55,
-          "o2": 3.3,
+          "o2": 3.35,
           "ah_h": 1.75,
           "ah_a": 1.95,
-          "ou_o": 1.82,
-          "ou_u": 2.0
+          "ou_o": 1.85,
+          "ou_u": 1.97
         },
         {
           "name": "Interwetten",
@@ -676,8 +657,8 @@
           "o2": 3.25,
           "ah_h": 1.85,
           "ah_a": 1.95,
-          "ou_o": 1.81,
-          "ou_u": 2.0
+          "ou_o": 1.82,
+          "ou_u": 1.99
         },
         {
           "name": "Sportingbet",
@@ -790,56 +771,56 @@
         "confirmed": false
       },
       "liquidity_tier": "high",
-      "cs_avg_stake_gbp": 392.41,
+      "cs_avg_stake_gbp": 345.54,
       "btts": {
         "yes": {
-          "back": 1.72,
+          "back": 1.73,
           "lay": 1.75,
-          "back_stake_gbp": 161.91,
-          "spread_bps": 100.0
+          "back_stake_gbp": 136.77,
+          "spread_bps": 66.0
         },
         "no": {
-          "back": 2.3,
-          "lay": 2.38,
-          "back_stake_gbp": 75.48,
-          "spread_bps": 146.0
+          "back": 2.26,
+          "lay": 2.36,
+          "back_stake_gbp": 751.29,
+          "spread_bps": 188.0
         },
-        "fair_yes_prob": 0.5739
+        "fair_yes_prob": 0.5684
       },
       "top_scores": [
         {
           "score": "1-1",
           "back": 7.6,
           "lay": 7.8,
-          "stake_gbp": 20.81,
+          "stake_gbp": 118.29,
           "spread_bps": 34.0
         },
         {
           "score": "1-0",
           "back": 10.0,
           "lay": 11.0,
-          "stake_gbp": 667.98,
+          "stake_gbp": 524.81,
           "spread_bps": 91.0
         },
         {
           "score": "2-1",
           "back": 10.0,
           "lay": 10.5,
-          "stake_gbp": 13.78,
+          "stake_gbp": 9.78,
           "spread_bps": 48.0
         },
         {
           "score": "2-0",
           "back": 12.5,
-          "lay": 14.01,
+          "lay": 13.5,
           "stake_gbp": 640.04,
-          "spread_bps": 86.0
+          "spread_bps": 59.0
         },
         {
           "score": "0-1",
           "back": 13.5,
           "lay": 14.49,
-          "stake_gbp": 619.43,
+          "stake_gbp": 434.78,
           "spread_bps": 51.0
         },
         {
@@ -853,15 +834,15 @@
           "score": "0-0",
           "back": 14.49,
           "lay": 15.5,
-          "stake_gbp": 655.69,
+          "stake_gbp": 602.75,
           "spread_bps": 45.0
         },
         {
           "score": "胜其它",
           "back": 14.49,
-          "lay": 14.99,
+          "lay": 15.5,
           "stake_gbp": 7.38,
-          "spread_bps": 23.0
+          "spread_bps": 45.0
         }
       ],
       "historical_pattern": {
@@ -915,16 +896,16 @@
       },
       "consensus": {
         "count": 14,
-        "fair_1": 0.2313,
-        "fair_x": 0.2521,
-        "fair_2": 0.5167,
+        "fair_1": 0.2316,
+        "fair_x": 0.2516,
+        "fair_2": 0.5168,
         "fair_odds_1": 4.32,
         "fair_odds_x": 3.97,
-        "fair_odds_2": 1.94,
-        "std_1": 0.0044,
-        "std_x": 0.0054,
+        "fair_odds_2": 1.93,
+        "std_1": 0.0043,
+        "std_x": 0.0052,
         "std_2": 0.0064,
-        "avg_margin": 0.0511,
+        "avg_margin": 0.0519,
         "lowest_1": {
           "odds": 3.9,
           "bookmaker": "888Sport"
@@ -941,12 +922,12 @@
       "steam_radar": {
         "has_alert": false,
         "top_side": "客胜",
-        "top_shift": 0.0055,
-        "max_abs_shift": 0.0055,
+        "top_shift": 0.0056,
+        "max_abs_shift": 0.0056,
         "shifts": {
-          "主胜": -0.0027,
-          "平局": -0.0028,
-          "客胜": 0.0055
+          "主胜": -0.0024,
+          "平局": -0.0033,
+          "客胜": 0.0056
         },
         "has_ah_cross": false,
         "max_down_bks": 0,
@@ -963,17 +944,15 @@
       "concentrated_move": true,
       "paths_1x2": [
         "Bet365 主 3.90→4.10→4.10→4.10",
-        "Interwetten 主 3.90→3.95→4.00→4.00",
-        "Betano 主 4.05→4.20→4.20→4.20、平 3.65→3.75→3.75→3.75",
+        "Betano 主 4.05→4.20→4.20→4.15、平 3.65→3.75→3.75→3.85",
         "888Sport 主 3.80→3.90→3.90→3.90",
         "Betway 平 3.60→3.75→3.75→3.75",
-        "Fonbet 主 4.10→4.20→4.20→4.20",
         "Unibet 平 3.60→3.75→3.75→3.75"
       ],
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 3.9,
           "X": 3.7,
           "2": 1.909,
@@ -982,22 +961,13 @@
           "fair_2": 0.5112
         },
         {
-          "window_tag": "260115",
+          "window_tag": "260130",
           "1": 4.1,
           "X": 3.75,
           "2": 1.85,
           "fair_1": 0.2317,
           "fair_x": 0.2521,
           "fair_2": 0.5162
-        },
-        {
-          "window_tag": "260330",
-          "1": 4.1,
-          "X": 3.75,
-          "2": 1.85,
-          "fair_1": 0.2313,
-          "fair_x": 0.2521,
-          "fair_2": 0.5167
         },
         {
           "window_tag": "260345",
@@ -1007,6 +977,15 @@
           "fair_1": 0.2313,
           "fair_x": 0.2521,
           "fair_2": 0.5167
+        },
+        {
+          "window_tag": "260400",
+          "1": 4.1,
+          "X": 3.75,
+          "2": 1.85,
+          "fair_1": 0.2316,
+          "fair_x": 0.2516,
+          "fair_2": 0.5168
         }
       ],
       "bookmakers_table": [
@@ -1014,7 +993,7 @@
           "name": "10bet",
           "o1": 4.0,
           "ox": 3.55,
-          "o2": 1.86,
+          "o2": 1.85,
           "ah_h": 1.909,
           "ah_a": 1.833,
           "ou_o": 1.8,
@@ -1052,13 +1031,13 @@
         },
         {
           "name": "Betano",
-          "o1": 4.2,
-          "ox": 3.75,
-          "o2": 1.93,
+          "o1": 4.15,
+          "ox": 3.85,
+          "o2": 1.91,
           "ah_h": null,
           "ah_a": null,
-          "ou_o": 1.8,
-          "ou_u": 1.98
+          "ou_o": 1.78,
+          "ou_u": 2.0
         },
         {
           "name": "Betsson",
@@ -1092,7 +1071,7 @@
         },
         {
           "name": "Fonbet",
-          "o1": 4.2,
+          "o1": 4.15,
           "ox": 3.75,
           "o2": 1.85,
           "ah_h": null,
@@ -1102,8 +1081,8 @@
         },
         {
           "name": "Interwetten",
-          "o1": 4.0,
-          "ox": 3.65,
+          "o1": 3.95,
+          "ox": 3.6,
           "o2": 1.9,
           "ah_h": 1.9,
           "ah_a": 1.9,
@@ -1114,7 +1093,7 @@
           "name": "Novibet",
           "o1": 4.0,
           "ox": 3.75,
-          "o2": 1.88,
+          "o2": 1.87,
           "ah_h": 1.94,
           "ah_a": 1.86,
           "ou_o": 1.78,
@@ -1134,9 +1113,9 @@
           "name": "Unibet",
           "o1": 4.0,
           "ox": 3.75,
-          "o2": 1.88,
+          "o2": 1.9,
           "ah_h": 1.95,
-          "ah_a": 1.88,
+          "ah_a": 1.84,
           "ou_o": null,
           "ou_u": null
         },
@@ -1231,19 +1210,19 @@
         "confirmed": false
       },
       "liquidity_tier": "medium",
-      "cs_avg_stake_gbp": 46.56,
+      "cs_avg_stake_gbp": 47.96,
       "btts": {
         "yes": {
           "back": 1.79,
-          "lay": 1.82,
+          "lay": 1.83,
           "back_stake_gbp": 126.5,
-          "spread_bps": 92.0
+          "spread_bps": 123.0
         },
         "no": {
           "back": 2.18,
-          "lay": 2.28,
-          "back_stake_gbp": 86.44,
-          "spread_bps": 201.0
+          "lay": 2.26,
+          "back_stake_gbp": 166.09,
+          "spread_bps": 162.0
         },
         "fair_yes_prob": 0.5504
       },
@@ -1252,7 +1231,7 @@
           "score": "1-1",
           "back": 8.0,
           "lay": 8.2,
-          "stake_gbp": 14.29,
+          "stake_gbp": 42.86,
           "spread_bps": 30.0
         },
         {
@@ -1278,16 +1257,16 @@
         },
         {
           "score": "负其它",
-          "back": 10.5,
+          "back": 11.0,
           "lay": 11.49,
-          "stake_gbp": 31.56,
-          "spread_bps": 82.0
+          "stake_gbp": 10.0,
+          "spread_bps": 39.0
         },
         {
           "score": "0-0",
           "back": 14.99,
           "lay": 15.5,
-          "stake_gbp": 65.34,
+          "stake_gbp": 63.0,
           "spread_bps": 22.0
         },
         {
@@ -1301,7 +1280,7 @@
           "score": "2-1",
           "back": 16.0,
           "lay": 17.51,
-          "stake_gbp": 6.56,
+          "stake_gbp": 54.18,
           "spread_bps": 54.0
         }
       ],
@@ -1411,7 +1390,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 2.25,
           "X": 3.6,
           "2": 3.0,
@@ -1420,16 +1399,7 @@
           "fair_2": 0.3107
         },
         {
-          "window_tag": "260115",
-          "1": 2.2,
-          "X": 3.6,
-          "2": 3.1,
-          "fair_1": 0.4297,
-          "fair_x": 0.2624,
-          "fair_2": 0.3079
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 2.2,
           "X": 3.6,
           "2": 3.1,
@@ -1439,6 +1409,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 2.2,
+          "X": 3.6,
+          "2": 3.1,
+          "fair_1": 0.4297,
+          "fair_x": 0.2624,
+          "fair_2": 0.3079
+        },
+        {
+          "window_tag": "260400",
           "1": 2.2,
           "X": 3.6,
           "2": 3.1,
@@ -1668,20 +1647,20 @@
       "lineup_away": {
         "confirmed": false
       },
-      "liquidity_tier": "medium",
-      "cs_avg_stake_gbp": 36.61,
+      "liquidity_tier": "thin",
+      "cs_avg_stake_gbp": 23.45,
       "btts": {
         "yes": {
           "back": 1.64,
           "lay": 1.68,
-          "back_stake_gbp": 1272.43,
+          "back_stake_gbp": 159.92,
           "spread_bps": 146.0
         },
         "no": {
           "back": 2.46,
-          "lay": 2.54,
+          "lay": 2.56,
           "back_stake_gbp": 68.49,
-          "spread_bps": 128.0
+          "spread_bps": 159.0
         },
         "fair_yes_prob": 0.6024
       },
@@ -1689,9 +1668,9 @@
         {
           "score": "1-1",
           "back": 7.6,
-          "lay": 8.2,
+          "lay": 7.8,
           "stake_gbp": 23.75,
-          "spread_bps": 96.0
+          "spread_bps": 34.0
         },
         {
           "score": "2-1",
@@ -1704,7 +1683,7 @@
           "score": "1-0",
           "back": 11.49,
           "lay": 12.0,
-          "stake_gbp": 68.06,
+          "stake_gbp": 64.46,
           "spread_bps": 37.0
         },
         {
@@ -1715,13 +1694,6 @@
           "spread_bps": 28.0
         },
         {
-          "score": "胜其它",
-          "back": 13.5,
-          "lay": 14.99,
-          "stake_gbp": 81.17,
-          "spread_bps": 74.0
-        },
-        {
           "score": "0-1",
           "back": 14.01,
           "lay": 14.99,
@@ -1730,6 +1702,13 @@
         },
         {
           "score": "2-2",
+          "back": 14.49,
+          "lay": 14.99,
+          "stake_gbp": 7.41,
+          "spread_bps": 23.0
+        },
+        {
+          "score": "胜其它",
           "back": 14.49,
           "lay": 14.99,
           "stake_gbp": 7.41,
@@ -1794,16 +1773,16 @@
       },
       "consensus": {
         "count": 14,
-        "fair_1": 0.5119,
-        "fair_x": 0.2719,
-        "fair_2": 0.2162,
-        "fair_odds_1": 1.95,
+        "fair_1": 0.5113,
+        "fair_x": 0.272,
+        "fair_2": 0.2166,
+        "fair_odds_1": 1.96,
         "fair_odds_x": 3.68,
-        "fair_odds_2": 4.63,
-        "std_1": 0.0032,
-        "std_x": 0.0033,
-        "std_2": 0.0034,
-        "avg_margin": 0.049,
+        "fair_odds_2": 4.62,
+        "std_1": 0.0038,
+        "std_x": 0.0035,
+        "std_2": 0.0036,
+        "avg_margin": 0.0495,
         "lowest_1": {
           "odds": 1.85,
           "bookmaker": "888Sport"
@@ -1820,17 +1799,17 @@
       "steam_radar": {
         "has_alert": true,
         "top_side": "客胜",
-        "top_shift": 0.0038,
-        "max_abs_shift": 0.0041,
+        "top_shift": 0.0042,
+        "max_abs_shift": 0.0047,
         "shifts": {
-          "主胜": -0.0041,
-          "平局": 0.0004,
-          "客胜": 0.0038
+          "主胜": -0.0047,
+          "平局": 0.0005,
+          "客胜": 0.0042
         },
         "has_ah_cross": false,
-        "max_down_bks": 7,
+        "max_down_bks": 8,
         "notes": [
-          "多达 7 家机构同向显著降赔"
+          "多达 8 家机构同向显著降赔"
         ]
       },
       "sharp_radar": {
@@ -1844,7 +1823,7 @@
       "concentrated_move": true,
       "paths_1x2": [
         "Betsson 客 4.60→4.50→4.50→4.50",
-        "Betano 平 3.45→3.55→3.55→3.55、客 4.35→4.45→4.45→4.45",
+        "Interwetten 客 4.30→4.20→4.30→4.20",
         "10bet 客 4.30→4.20→4.20→4.20",
         "Betway 客 4.333→4.20→4.20→4.20",
         "Bwin 客 4.33→4.33→4.20→4.20",
@@ -1855,7 +1834,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 1.85,
           "X": 3.4,
           "2": 4.333,
@@ -1864,22 +1843,13 @@
           "fair_2": 0.2124
         },
         {
-          "window_tag": "260115",
+          "window_tag": "260130",
           "1": 1.85,
           "X": 3.4,
           "2": 4.333,
           "fair_1": 0.5125,
           "fair_x": 0.2719,
           "fair_2": 0.2155
-        },
-        {
-          "window_tag": "260330",
-          "1": 1.85,
-          "X": 3.4,
-          "2": 4.333,
-          "fair_1": 0.5119,
-          "fair_x": 0.2719,
-          "fair_2": 0.2162
         },
         {
           "window_tag": "260345",
@@ -1889,6 +1859,15 @@
           "fair_1": 0.5119,
           "fair_x": 0.2719,
           "fair_2": 0.2162
+        },
+        {
+          "window_tag": "260400",
+          "1": 1.85,
+          "X": 3.4,
+          "2": 4.333,
+          "fair_1": 0.5113,
+          "fair_x": 0.272,
+          "fair_2": 0.2166
         }
       ],
       "bookmakers_table": [
@@ -1934,9 +1913,9 @@
         },
         {
           "name": "Betano",
-          "o1": 1.93,
-          "ox": 3.55,
-          "o2": 4.45,
+          "o1": 1.95,
+          "ox": 3.5,
+          "o2": 4.4,
           "ah_h": null,
           "ah_a": null,
           "ou_o": 2.15,
@@ -1986,7 +1965,7 @@
           "name": "Interwetten",
           "o1": 1.9,
           "ox": 3.45,
-          "o2": 4.3,
+          "o2": 4.2,
           "ah_h": 1.9,
           "ah_a": 1.9,
           "ou_o": 2.1,
@@ -1999,7 +1978,7 @@
           "o2": 4.25,
           "ah_h": 1.87,
           "ah_a": 1.93,
-          "ou_o": 2.09,
+          "ou_o": 2.1,
           "ou_u": 1.74
         },
         {
@@ -2017,7 +1996,7 @@
           "o1": 1.93,
           "ox": 3.5,
           "o2": 4.35,
-          "ah_h": 1.9,
+          "ah_h": 1.88,
           "ah_a": 1.93,
           "ou_o": null,
           "ou_u": null
@@ -2113,35 +2092,35 @@
         "confirmed": false
       },
       "liquidity_tier": "medium",
-      "cs_avg_stake_gbp": 119.7,
+      "cs_avg_stake_gbp": 134.73,
       "btts": {
         "yes": {
           "back": 2.02,
-          "lay": 2.06,
+          "lay": 2.08,
           "back_stake_gbp": 98.02,
-          "spread_bps": 96.0
+          "spread_bps": 142.0
         },
         "no": {
-          "back": 1.91,
+          "back": 1.93,
           "lay": 1.98,
-          "back_stake_gbp": 894.9,
-          "spread_bps": 185.0
+          "back_stake_gbp": 215.02,
+          "spread_bps": 130.0
         },
-        "fair_yes_prob": 0.4856
+        "fair_yes_prob": 0.4884
       },
       "top_scores": [
         {
           "score": "1-0",
           "back": 7.2,
           "lay": 7.6,
-          "stake_gbp": 16.08,
+          "stake_gbp": 16.01,
           "spread_bps": 73.0
         },
         {
           "score": "1-1",
           "back": 7.4,
           "lay": 7.6,
-          "stake_gbp": 15.46,
+          "stake_gbp": 15.5,
           "spread_bps": 35.0
         },
         {
@@ -2155,7 +2134,7 @@
           "score": "2-0",
           "back": 10.0,
           "lay": 10.5,
-          "stake_gbp": 17.41,
+          "stake_gbp": 92.58,
           "spread_bps": 48.0
         },
         {
@@ -2169,14 +2148,14 @@
           "score": "0-1",
           "back": 12.5,
           "lay": 13.5,
-          "stake_gbp": 376.66,
+          "stake_gbp": 376.67,
           "spread_bps": 59.0
         },
         {
           "score": "胜其它",
           "back": 16.0,
           "lay": 17.51,
-          "stake_gbp": 144.12,
+          "stake_gbp": 191.78,
           "spread_bps": 54.0
         },
         {
@@ -2238,16 +2217,16 @@
       },
       "consensus": {
         "count": 14,
-        "fair_1": 0.2,
-        "fair_x": 0.2201,
-        "fair_2": 0.5799,
-        "fair_odds_1": 5.0,
-        "fair_odds_x": 4.54,
+        "fair_1": 0.1996,
+        "fair_x": 0.2198,
+        "fair_2": 0.5806,
+        "fair_odds_1": 5.01,
+        "fair_odds_x": 4.55,
         "fair_odds_2": 1.72,
         "std_1": 0.0087,
-        "std_x": 0.0094,
-        "std_2": 0.0083,
-        "avg_margin": 0.0521,
+        "std_x": 0.0098,
+        "std_2": 0.0091,
+        "avg_margin": 0.0531,
         "lowest_1": {
           "odds": 4.2,
           "bookmaker": "Bwin"
@@ -2257,19 +2236,19 @@
           "bookmaker": "888Sport"
         },
         "lowest_2": {
-          "odds": 1.65,
-          "bookmaker": "Bet365"
+          "odds": 1.615,
+          "bookmaker": "Betway"
         }
       },
       "steam_radar": {
         "has_alert": false,
         "top_side": "客胜",
-        "top_shift": 0.0033,
-        "max_abs_shift": 0.0033,
+        "top_shift": 0.004,
+        "max_abs_shift": 0.004,
         "shifts": {
-          "主胜": -0.0025,
-          "平局": -0.0007,
-          "客胜": 0.0033
+          "主胜": -0.0029,
+          "平局": -0.001,
+          "客胜": 0.004
         },
         "has_ah_cross": false,
         "max_down_bks": 3,
@@ -2297,7 +2276,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 4.75,
           "X": 4.1,
           "2": 1.65,
@@ -2306,16 +2285,7 @@
           "fair_2": 0.5766
         },
         {
-          "window_tag": "260115",
-          "1": 4.75,
-          "X": 4.1,
-          "2": 1.65,
-          "fair_1": 0.2,
-          "fair_x": 0.2201,
-          "fair_2": 0.5799
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 4.75,
           "X": 4.1,
           "2": 1.65,
@@ -2331,6 +2301,15 @@
           "fair_1": 0.2,
           "fair_x": 0.2201,
           "fair_2": 0.5799
+        },
+        {
+          "window_tag": "260400",
+          "1": 4.75,
+          "X": 4.1,
+          "2": 1.65,
+          "fair_1": 0.1996,
+          "fair_x": 0.2198,
+          "fair_2": 0.5806
         }
       ],
       "bookmakers_table": [
@@ -2398,7 +2377,7 @@
           "name": "Betway",
           "o1": 4.5,
           "ox": 4.333,
-          "o2": 1.65,
+          "o2": 1.615,
           "ah_h": null,
           "ah_a": null,
           "ou_o": null,
@@ -2419,8 +2398,8 @@
           "o1": 4.8,
           "ox": 4.3,
           "o2": 1.65,
-          "ah_h": 1.93,
-          "ah_a": 1.77,
+          "ah_h": 1.92,
+          "ah_a": 1.78,
           "ou_o": 1.55,
           "ou_u": 2.35
         },
@@ -2555,19 +2534,19 @@
         "confirmed": false
       },
       "liquidity_tier": "thin",
-      "cs_avg_stake_gbp": 22.4,
+      "cs_avg_stake_gbp": 20.05,
       "btts": {
         "yes": {
           "back": 1.66,
-          "lay": 1.71,
+          "lay": 1.7,
           "back_stake_gbp": 151.41,
-          "spread_bps": 176.0
+          "spread_bps": 142.0
         },
         "no": {
           "back": 2.4,
-          "lay": 2.5,
+          "lay": 2.52,
           "back_stake_gbp": 214.32,
-          "spread_bps": 167.0
+          "spread_bps": 199.0
         },
         "fair_yes_prob": 0.5937
       },
@@ -2583,7 +2562,7 @@
           "score": "1-1",
           "back": 9.4,
           "lay": 9.6,
-          "stake_gbp": 35.57,
+          "stake_gbp": 23.81,
           "spread_bps": 22.0
         },
         {
@@ -2603,9 +2582,9 @@
         {
           "score": "0-2",
           "back": 11.0,
-          "lay": 11.49,
+          "lay": 12.0,
           "stake_gbp": 6.6,
-          "spread_bps": 39.0
+          "spread_bps": 76.0
         },
         {
           "score": "1-3",
@@ -2630,16 +2609,16 @@
         }
       ],
       "historical_pattern": {
-        "sample_size": 102,
+        "sample_size": 101,
         "excluded_red_card_matches": 13,
         "trend_code": "stable",
         "trend_label": "盘口平稳结构",
-        "prob_band_desc": "12%~28%",
-        "win_1_rate": 0.2255,
-        "draw_rate": 0.2647,
-        "win_2_rate": 0.5098,
-        "over25_rate": 0.5294,
-        "btts_rate": 0.598
+        "prob_band_desc": "12%~27%",
+        "win_1_rate": 0.2178,
+        "draw_rate": 0.2673,
+        "win_2_rate": 0.5149,
+        "over25_rate": 0.5248,
+        "btts_rate": 0.5941
       }
     },
     {
@@ -2680,22 +2659,22 @@
       },
       "consensus": {
         "count": 14,
-        "fair_1": 0.1522,
-        "fair_x": 0.1961,
-        "fair_2": 0.6517,
-        "fair_odds_1": 6.57,
-        "fair_odds_x": 5.1,
-        "fair_odds_2": 1.53,
-        "std_1": 0.0105,
-        "std_x": 0.0075,
-        "std_2": 0.0077,
-        "avg_margin": 0.0523,
+        "fair_1": 0.1537,
+        "fair_x": 0.1959,
+        "fair_2": 0.6505,
+        "fair_odds_1": 6.51,
+        "fair_odds_x": 5.11,
+        "fair_odds_2": 1.54,
+        "std_1": 0.0091,
+        "std_x": 0.0079,
+        "std_2": 0.0087,
+        "avg_margin": 0.0534,
         "lowest_1": {
           "odds": 5.25,
           "bookmaker": "Bwin"
         },
         "lowest_x": {
-          "odds": 4.33,
+          "odds": 4.3,
           "bookmaker": "10bet"
         },
         "lowest_2": {
@@ -2706,15 +2685,15 @@
       "steam_radar": {
         "has_alert": true,
         "top_side": "客胜",
-        "top_shift": 0.0199,
-        "max_abs_shift": 0.0199,
+        "top_shift": 0.0187,
+        "max_abs_shift": 0.0187,
         "shifts": {
-          "主胜": -0.0127,
-          "平局": -0.0072,
-          "客胜": 0.0199
+          "主胜": -0.0112,
+          "平局": -0.0074,
+          "客胜": 0.0187
         },
         "has_ah_cross": true,
-        "max_down_bks": 1,
+        "max_down_bks": 3,
         "notes": [
           "亚盘主线跨线 +1.00 → +1.25"
         ]
@@ -2732,8 +2711,8 @@
           "label": "亚洲让球",
           "from_line": "+1.00",
           "to_line": "+1.25",
-          "from_tag": "252100",
-          "to_tag": "260345",
+          "from_tag": "252115",
+          "to_tag": "260400",
           "overlap_bookmakers": [
             "10bet",
             "1xBet",
@@ -2749,8 +2728,8 @@
           "label": "全场大小球",
           "from_line": "2.5",
           "to_line": "3.5",
-          "from_tag": "252100",
-          "to_tag": "260345",
+          "from_tag": "252115",
+          "to_tag": "260400",
           "overlap_bookmakers": [
             "10bet",
             "1xBet",
@@ -2774,15 +2753,15 @@
         "1xBet 主 6.04→6.24→6.24→6.24、平 4.67→4.82→4.82→4.82",
         "Betsson 主 5.95→6.50→6.50→6.50、平 4.60→4.80→4.80→4.80",
         "Interwetten 主 5.25→5.75→5.75→5.75、平 4.40→4.60→4.60→4.60",
-        "Betano 主 5.70→6.10→6.40→6.40、平 4.20→4.70→4.60→4.60",
-        "10bet 主 5.90→6.40→6.50→6.50、平 4.10→4.35→4.33→4.33",
+        "Betano 主 5.70→6.10→6.40→6.20、平 4.20→4.70→4.60→4.60",
+        "10bet 主 5.90→6.50→6.50→5.90、平 4.10→4.35→4.33→4.30",
         "888Sport 主 5.00→5.75→5.75→5.75、客 1.533→1.444→1.444→1.444",
         "Betway 平 4.50→4.75→4.75→4.75"
       ],
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 5.5,
           "X": 4.5,
           "2": 1.55,
@@ -2791,21 +2770,12 @@
           "fair_2": 0.6318
         },
         {
-          "window_tag": "260115",
+          "window_tag": "260130",
           "1": 6.25,
           "X": 4.5,
           "2": 1.48,
-          "fair_1": 0.1529,
+          "fair_1": 0.153,
           "fair_x": 0.1954,
-          "fair_2": 0.6517
-        },
-        {
-          "window_tag": "260330",
-          "1": 6.25,
-          "X": 4.5,
-          "2": 1.48,
-          "fair_1": 0.1522,
-          "fair_x": 0.1961,
           "fair_2": 0.6517
         },
         {
@@ -2816,16 +2786,25 @@
           "fair_1": 0.1522,
           "fair_x": 0.1961,
           "fair_2": 0.6517
+        },
+        {
+          "window_tag": "260400",
+          "1": 6.25,
+          "X": 4.5,
+          "2": 1.48,
+          "fair_1": 0.1537,
+          "fair_x": 0.1959,
+          "fair_2": 0.6505
         }
       ],
       "bookmakers_table": [
         {
           "name": "10bet",
-          "o1": 6.5,
-          "ox": 4.33,
-          "o2": 1.46,
-          "ah_h": 1.769,
-          "ah_a": 2.0,
+          "o1": 5.9,
+          "ox": 4.3,
+          "o2": 1.5,
+          "ah_h": 1.727,
+          "ah_a": 2.05,
           "ou_o": 2.35,
           "ou_u": 1.571
         },
@@ -2861,9 +2840,9 @@
         },
         {
           "name": "Betano",
-          "o1": 6.4,
+          "o1": 6.2,
           "ox": 4.6,
-          "o2": 1.53,
+          "o2": 1.55,
           "ah_h": null,
           "ah_a": null,
           "ou_o": 2.32,
@@ -2903,9 +2882,9 @@
           "name": "Fonbet",
           "o1": 6.2,
           "ox": 4.7,
-          "o2": 1.5,
-          "ah_h": 1.78,
-          "ah_a": 1.92,
+          "o2": 1.48,
+          "ah_h": 1.8,
+          "ah_a": 1.9,
           "ou_o": 2.3,
           "ou_u": 1.6
         },
@@ -2921,11 +2900,11 @@
         },
         {
           "name": "Novibet",
-          "o1": 6.0,
+          "o1": 5.8,
           "ox": 4.5,
-          "o2": 1.51,
-          "ah_h": 1.77,
-          "ah_a": 2.05,
+          "o2": 1.52,
+          "ah_h": 1.76,
+          "ah_a": 2.07,
           "ou_o": 2.25,
           "ou_u": 1.62
         },
@@ -2943,9 +2922,9 @@
           "name": "Unibet",
           "o1": 6.0,
           "ox": 4.75,
-          "o2": 1.5,
-          "ah_h": 1.8,
-          "ah_a": 2.0,
+          "o2": 1.48,
+          "ah_h": 1.84,
+          "ah_a": 1.98,
           "ou_o": null,
           "ou_u": null
         },
@@ -3039,51 +3018,44 @@
       "lineup_away": {
         "confirmed": false
       },
-      "liquidity_tier": "high",
-      "cs_avg_stake_gbp": 635.66,
+      "liquidity_tier": "medium",
+      "cs_avg_stake_gbp": 141.86,
       "btts": {
         "yes": {
           "back": 1.76,
-          "lay": 1.78,
-          "back_stake_gbp": 11.36,
-          "spread_bps": 64.0
+          "lay": 1.77,
+          "back_stake_gbp": 10.0,
+          "spread_bps": 32.0
         },
         "no": {
-          "back": 2.26,
-          "lay": 2.34,
-          "back_stake_gbp": 2687.69,
-          "spread_bps": 151.0
+          "back": 2.28,
+          "lay": 2.36,
+          "back_stake_gbp": 2082.45,
+          "spread_bps": 149.0
         },
-        "fair_yes_prob": 0.5632
+        "fair_yes_prob": 0.565
       },
       "top_scores": [
         {
           "score": "负其它",
-          "back": 5.5,
+          "back": 5.4,
           "lay": 5.6,
-          "stake_gbp": 22.06,
-          "spread_bps": 32.0
+          "stake_gbp": 22.57,
+          "spread_bps": 66.0
         },
         {
           "score": "1-2",
-          "back": 9.6,
-          "lay": 9.8,
-          "stake_gbp": 2571.84,
-          "spread_bps": 22.0
+          "back": 9.8,
+          "lay": 10.0,
+          "stake_gbp": 22.7,
+          "spread_bps": 20.0
         },
         {
           "score": "0-2",
           "back": 10.0,
           "lay": 10.5,
-          "stake_gbp": 11.02,
+          "stake_gbp": 90.39,
           "spread_bps": 48.0
-        },
-        {
-          "score": "1-1",
-          "back": 10.5,
-          "lay": 11.49,
-          "stake_gbp": 2.48,
-          "spread_bps": 82.0
         },
         {
           "score": "0-1",
@@ -3093,11 +3065,18 @@
           "spread_bps": 82.0
         },
         {
+          "score": "1-1",
+          "back": 11.0,
+          "lay": 11.49,
+          "stake_gbp": 2.76,
+          "spread_bps": 39.0
+        },
+        {
           "score": "1-3",
           "back": 12.5,
-          "lay": 14.49,
+          "lay": 13.5,
           "stake_gbp": 1128.26,
-          "spread_bps": 110.0
+          "spread_bps": 59.0
         },
         {
           "score": "0-3",
@@ -3108,23 +3087,23 @@
         },
         {
           "score": "2-2",
-          "back": 18.48,
+          "back": 19.01,
           "lay": 19.49,
-          "stake_gbp": 5.6,
-          "spread_bps": 28.0
+          "stake_gbp": 1.6,
+          "spread_bps": 13.0
         }
       ],
       "historical_pattern": {
-        "sample_size": 42,
+        "sample_size": 43,
         "excluded_red_card_matches": 7,
         "trend_code": "away_strengthen",
         "trend_label": "客队强化变盘",
         "prob_band_desc": "8%~23%",
-        "win_1_rate": 0.0714,
-        "draw_rate": 0.2857,
-        "win_2_rate": 0.6429,
-        "over25_rate": 0.619,
-        "btts_rate": 0.5952
+        "win_1_rate": 0.0698,
+        "draw_rate": 0.2791,
+        "win_2_rate": 0.6512,
+        "over25_rate": 0.6279,
+        "btts_rate": 0.6047
       }
     },
     {
@@ -3217,7 +3196,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 3.9,
           "X": 3.9,
           "2": 1.85,
@@ -3226,7 +3205,7 @@
           "fair_2": 0.5202
         },
         {
-          "window_tag": "260115",
+          "window_tag": "260130",
           "1": 3.9,
           "X": 3.9,
           "2": 1.85,
@@ -3235,7 +3214,7 @@
           "fair_2": 0.5197
         },
         {
-          "window_tag": "260330",
+          "window_tag": "260345",
           "1": 3.9,
           "X": 3.9,
           "2": 1.85,
@@ -3244,7 +3223,7 @@
           "fair_2": 0.5202
         },
         {
-          "window_tag": "260345",
+          "window_tag": "260400",
           "1": 3.9,
           "X": 3.9,
           "2": 1.85,
@@ -3475,21 +3454,21 @@
         "confirmed": false
       },
       "liquidity_tier": "medium",
-      "cs_avg_stake_gbp": 52.14,
+      "cs_avg_stake_gbp": 61.16,
       "btts": {
         "yes": {
-          "back": 1.58,
-          "lay": 1.59,
-          "back_stake_gbp": 4.11,
-          "spread_bps": 40.0
+          "back": 1.55,
+          "lay": 1.58,
+          "back_stake_gbp": 143.25,
+          "spread_bps": 123.0
         },
         "no": {
-          "back": 2.7,
-          "lay": 2.78,
-          "back_stake_gbp": 117.66,
-          "spread_bps": 107.0
+          "back": 2.72,
+          "lay": 2.8,
+          "back_stake_gbp": 116.26,
+          "spread_bps": 105.0
         },
-        "fair_yes_prob": 0.6315
+        "fair_yes_prob": 0.6396
       },
       "top_scores": [
         {
@@ -3503,21 +3482,21 @@
           "score": "1-1",
           "back": 9.4,
           "lay": 9.8,
-          "stake_gbp": 11.91,
+          "stake_gbp": 35.72,
           "spread_bps": 44.0
         },
         {
           "score": "1-2",
-          "back": 10.0,
+          "back": 10.5,
           "lay": 11.0,
-          "stake_gbp": 8.75,
-          "spread_bps": 91.0
+          "stake_gbp": 19.89,
+          "spread_bps": 43.0
         },
         {
           "score": "0-1",
           "back": 12.5,
           "lay": 13.5,
-          "stake_gbp": 141.62,
+          "stake_gbp": 138.58,
           "spread_bps": 59.0
         },
         {
@@ -3531,14 +3510,14 @@
           "score": "0-2",
           "back": 13.5,
           "lay": 14.99,
-          "stake_gbp": 64.86,
+          "stake_gbp": 78.07,
           "spread_bps": 74.0
         },
         {
           "score": "2-1",
           "back": 14.49,
           "lay": 15.5,
-          "stake_gbp": 120.7,
+          "stake_gbp": 118.11,
           "spread_bps": 45.0
         },
         {
@@ -3600,16 +3579,16 @@
       },
       "consensus": {
         "count": 14,
-        "fair_1": 0.4845,
-        "fair_x": 0.2589,
+        "fair_1": 0.4849,
+        "fair_x": 0.2586,
         "fair_2": 0.2566,
         "fair_odds_1": 2.06,
-        "fair_odds_x": 3.86,
+        "fair_odds_x": 3.87,
         "fair_odds_2": 3.9,
-        "std_1": 0.0056,
+        "std_1": 0.0054,
         "std_x": 0.0042,
-        "std_2": 0.0035,
-        "avg_margin": 0.068,
+        "std_2": 0.0034,
+        "avg_margin": 0.0681,
         "lowest_1": {
           "odds": 1.91,
           "bookmaker": "Bet365"
@@ -3626,11 +3605,11 @@
       "steam_radar": {
         "has_alert": false,
         "top_side": "主胜",
-        "top_shift": 0.0,
-        "max_abs_shift": 0.0,
+        "top_shift": 0.0004,
+        "max_abs_shift": 0.0004,
         "shifts": {
-          "主胜": 0.0,
-          "平局": 0.0,
+          "主胜": 0.0004,
+          "平局": -0.0003,
           "客胜": 0.0
         },
         "has_ah_cross": false,
@@ -3650,7 +3629,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 1.91,
           "X": 3.6,
           "2": 3.6,
@@ -3659,16 +3638,7 @@
           "fair_2": 0.2566
         },
         {
-          "window_tag": "260115",
-          "1": 1.91,
-          "X": 3.6,
-          "2": 3.6,
-          "fair_1": 0.4845,
-          "fair_x": 0.2589,
-          "fair_2": 0.2566
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 1.91,
           "X": 3.6,
           "2": 3.6,
@@ -3683,6 +3653,15 @@
           "2": 3.6,
           "fair_1": 0.4845,
           "fair_x": 0.2589,
+          "fair_2": 0.2566
+        },
+        {
+          "window_tag": "260400",
+          "1": 1.91,
+          "X": 3.6,
+          "2": 3.6,
+          "fair_1": 0.4849,
+          "fair_x": 0.2586,
           "fair_2": 0.2566
         }
       ],
@@ -3729,8 +3708,8 @@
         },
         {
           "name": "Betano",
-          "o1": 2.02,
-          "ox": 3.6,
+          "o1": 2.0,
+          "ox": 3.65,
           "o2": 3.6,
           "ah_h": null,
           "ah_a": null,
@@ -4053,7 +4032,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 1.68,
           "X": 4.0,
           "2": 4.2,
@@ -4062,7 +4041,7 @@
           "fair_2": 0.2307
         },
         {
-          "window_tag": "260115",
+          "window_tag": "260130",
           "1": 1.68,
           "X": 4.0,
           "2": 4.2,
@@ -4071,7 +4050,7 @@
           "fair_2": 0.2307
         },
         {
-          "window_tag": "260330",
+          "window_tag": "260345",
           "1": 1.68,
           "X": 4.0,
           "2": 4.2,
@@ -4080,7 +4059,7 @@
           "fair_2": 0.2308
         },
         {
-          "window_tag": "260345",
+          "window_tag": "260400",
           "1": 1.68,
           "X": 4.0,
           "2": 4.2,
@@ -4368,7 +4347,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 4.5,
           "X": 4.5,
           "2": 1.65,
@@ -4377,16 +4356,7 @@
           "fair_2": 0.5886
         },
         {
-          "window_tag": "260115",
-          "1": 4.5,
-          "X": 4.333,
-          "2": 1.667,
-          "fair_1": 0.1981,
-          "fair_x": 0.2135,
-          "fair_2": 0.5884
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 4.5,
           "X": 4.333,
           "2": 1.667,
@@ -4396,6 +4366,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 4.5,
+          "X": 4.333,
+          "2": 1.667,
+          "fair_1": 0.1981,
+          "fair_x": 0.2135,
+          "fair_2": 0.5884
+        },
+        {
+          "window_tag": "260400",
           "1": 4.5,
           "X": 4.333,
           "2": 1.667,
@@ -4626,21 +4605,21 @@
         "confirmed": false
       },
       "liquidity_tier": "medium",
-      "cs_avg_stake_gbp": 46.22,
+      "cs_avg_stake_gbp": 46.23,
       "btts": {
         "yes": {
-          "back": 1.65,
+          "back": 1.66,
           "lay": 1.7,
-          "back_stake_gbp": 153.87,
-          "spread_bps": 179.0
+          "back_stake_gbp": 151.51,
+          "spread_bps": 142.0
         },
         "no": {
           "back": 2.42,
           "lay": 2.52,
-          "back_stake_gbp": 211.25,
+          "back_stake_gbp": 140.83,
           "spread_bps": 164.0
         },
-        "fair_yes_prob": 0.5973
+        "fair_yes_prob": 0.5953
       },
       "top_scores": [
         {
@@ -4654,7 +4633,7 @@
           "score": "1-1",
           "back": 9.6,
           "lay": 10.5,
-          "stake_gbp": 87.06,
+          "stake_gbp": 87.11,
           "spread_bps": 90.0
         },
         {
@@ -4696,7 +4675,7 @@
           "score": "0-3",
           "back": 16.5,
           "lay": 17.99,
-          "stake_gbp": 19.35,
+          "stake_gbp": 12.9,
           "spread_bps": 50.0
         }
       ],
@@ -4788,7 +4767,7 @@
         "max_down_bks": 12,
         "notes": [
           "客胜去水真实概率由 16.0% → 21.1%（+5.1%）",
-          "亚盘主线跨线 -1.00 → -0.75"
+          "亚盘主线跨线 -1.25 → -0.75"
         ]
       },
       "sharp_radar": {
@@ -4802,18 +4781,17 @@
         {
           "market": "ah",
           "label": "亚洲让球",
-          "from_line": "-1.00",
+          "from_line": "-1.25",
           "to_line": "-0.75",
-          "from_tag": "252100",
-          "to_tag": "260345",
+          "from_tag": "252115",
+          "to_tag": "260400",
           "overlap_bookmakers": [
-            "10bet",
             "1xBet",
             "Betsson",
             "Fonbet",
             "Novibet"
           ],
-          "same_line_alt_trace": "1xBet 同在 `-0.75` 线主水轨迹：1.589→1.61→1.665→1.835"
+          "same_line_alt_trace": "1xBet 同在 `-0.75` 线主水轨迹：1.61→1.835→1.835"
         }
       ],
       "concentrated_move": true,
@@ -4830,7 +4808,7 @@
       "benchmark_bookmaker": "1xBet",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 1.51,
           "X": 4.52,
           "2": 6.11,
@@ -4839,7 +4817,7 @@
           "fair_2": 0.1604
         },
         {
-          "window_tag": "260115",
+          "window_tag": "260130",
           "1": 1.53,
           "X": 4.515,
           "2": 5.8,
@@ -4848,7 +4826,7 @@
           "fair_2": 0.1732
         },
         {
-          "window_tag": "260330",
+          "window_tag": "260345",
           "1": 1.673,
           "X": 4.205,
           "2": 4.72,
@@ -4857,7 +4835,7 @@
           "fair_2": 0.2115
         },
         {
-          "window_tag": "260345",
+          "window_tag": "260400",
           "1": 1.673,
           "X": 4.205,
           "2": 4.72,
@@ -5038,21 +5016,21 @@
         "confirmed": false
       },
       "liquidity_tier": "thin",
-      "cs_avg_stake_gbp": 3.93,
+      "cs_avg_stake_gbp": 5.93,
       "btts": {
         "yes": {
-          "back": 1.44,
+          "back": 1.52,
           "lay": 1.66,
-          "back_stake_gbp": 153.38,
-          "spread_bps": 920.0
+          "back_stake_gbp": 54.95,
+          "spread_bps": 555.0
         },
         "no": {
           "back": 2.5,
-          "lay": 3.25,
+          "lay": 2.9,
           "back_stake_gbp": 18.95,
-          "spread_bps": 923.0
+          "spread_bps": 552.0
         },
-        "fair_yes_prob": 0.6549
+        "fair_yes_prob": 0.6327
       },
       "top_scores": [
         {
@@ -5072,9 +5050,9 @@
         {
           "score": "2-0",
           "back": 10.0,
-          "lay": 23.98,
-          "stake_gbp": 3.16,
-          "spread_bps": 583.0
+          "lay": 15.5,
+          "stake_gbp": 13.16,
+          "spread_bps": 355.0
         },
         {
           "score": "1-1",
@@ -5086,9 +5064,9 @@
         {
           "score": "平其它",
           "back": 10.0,
-          "lay": null,
+          "lay": 500.0,
           "stake_gbp": 3.16,
-          "spread_bps": null
+          "spread_bps": 980.0
         },
         {
           "score": "负其它",
@@ -5099,17 +5077,17 @@
         },
         {
           "score": "1-0",
-          "back": 10.5,
+          "back": 11.0,
           "lay": 15.5,
-          "stake_gbp": 12.46,
-          "spread_bps": 307.0
+          "stake_gbp": 9.0,
+          "spread_bps": 264.0
         },
         {
           "score": "3-1",
-          "back": 10.5,
+          "back": 11.0,
           "lay": 16.5,
-          "stake_gbp": 12.46,
-          "spread_bps": 346.0
+          "stake_gbp": 9.0,
+          "spread_bps": 303.0
         }
       ],
       "historical_pattern": {
@@ -5215,7 +5193,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 2.0,
           "X": 3.8,
           "2": 3.4,
@@ -5224,16 +5202,7 @@
           "fair_2": 0.2778
         },
         {
-          "window_tag": "260115",
-          "1": 2.0,
-          "X": 3.8,
-          "2": 3.4,
-          "fair_1": 0.4765,
-          "fair_x": 0.2456,
-          "fair_2": 0.2779
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 2.0,
           "X": 3.8,
           "2": 3.4,
@@ -5243,6 +5212,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 2.0,
+          "X": 3.8,
+          "2": 3.4,
+          "fair_1": 0.4765,
+          "fair_x": 0.2456,
+          "fair_2": 0.2779
+        },
+        {
+          "window_tag": "260400",
           "1": 2.0,
           "X": 3.8,
           "2": 3.4,
@@ -5542,7 +5520,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 7.5,
           "X": 5.0,
           "2": 1.4,
@@ -5551,7 +5529,7 @@
           "fair_2": 0.6891
         },
         {
-          "window_tag": "260115",
+          "window_tag": "260130",
           "1": 7.5,
           "X": 4.75,
           "2": 1.42,
@@ -5560,7 +5538,7 @@
           "fair_2": 0.6868
         },
         {
-          "window_tag": "260330",
+          "window_tag": "260345",
           "1": 8.0,
           "X": 5.0,
           "2": 1.4,
@@ -5569,7 +5547,7 @@
           "fair_2": 0.697
         },
         {
-          "window_tag": "260345",
+          "window_tag": "260400",
           "1": 8.0,
           "X": 5.0,
           "2": 1.4,
@@ -5800,78 +5778,78 @@
         "confirmed": false
       },
       "liquidity_tier": "medium",
-      "cs_avg_stake_gbp": 148.58,
+      "cs_avg_stake_gbp": 25.37,
       "btts": {
         "yes": {
-          "back": 1.85,
+          "back": 1.87,
           "lay": 1.96,
-          "back_stake_gbp": 675.62,
-          "spread_bps": 303.0
+          "back_stake_gbp": 779.33,
+          "spread_bps": 246.0
         },
         "no": {
-          "back": 2.0,
-          "lay": 2.18,
-          "back_stake_gbp": 572.7,
-          "spread_bps": 413.0
+          "back": 2.02,
+          "lay": 2.14,
+          "back_stake_gbp": 98.02,
+          "spread_bps": 277.0
         },
-        "fair_yes_prob": 0.5207
+        "fair_yes_prob": 0.5201
       },
       "top_scores": [
         {
           "score": "负其它",
-          "back": 5.0,
+          "back": 5.2,
           "lay": 5.4,
-          "stake_gbp": 373.16,
-          "spread_bps": 148.0
+          "stake_gbp": 23.81,
+          "spread_bps": 71.0
         },
         {
           "score": "0-2",
           "back": 8.6,
           "lay": 9.0,
-          "stake_gbp": 5.91,
+          "stake_gbp": 19.07,
           "spread_bps": 52.0
-        },
-        {
-          "score": "0-1",
-          "back": 9.2,
-          "lay": 10.5,
-          "stake_gbp": 181.53,
-          "spread_bps": 135.0
         },
         {
           "score": "1-2",
           "back": 9.4,
           "lay": 9.8,
-          "stake_gbp": 17.26,
+          "stake_gbp": 29.17,
           "spread_bps": 44.0
         },
         {
+          "score": "0-1",
+          "back": 9.6,
+          "lay": 10.0,
+          "stake_gbp": 23.26,
+          "spread_bps": 42.0
+        },
+        {
           "score": "1-1",
-          "back": 10.0,
-          "lay": 12.0,
-          "stake_gbp": 165.05,
-          "spread_bps": 167.0
+          "back": 10.5,
+          "lay": 11.49,
+          "stake_gbp": 31.56,
+          "spread_bps": 82.0
         },
         {
           "score": "0-3",
           "back": 11.0,
-          "lay": 12.5,
+          "lay": 12.0,
           "stake_gbp": 20.0,
-          "spread_bps": 109.0
+          "spread_bps": 76.0
         },
         {
           "score": "1-3",
           "back": 12.5,
-          "lay": 14.01,
-          "stake_gbp": 129.27,
-          "spread_bps": 86.0
+          "lay": 13.5,
+          "stake_gbp": 137.96,
+          "spread_bps": 59.0
         },
         {
-          "score": "2-2",
-          "back": 20.0,
-          "lay": 21.98,
-          "stake_gbp": 30.22,
-          "spread_bps": 45.0
+          "score": "0-0",
+          "back": 21.01,
+          "lay": 22.99,
+          "stake_gbp": 14.99,
+          "spread_bps": 41.0
         }
       ],
       "historical_pattern": {
@@ -5975,7 +5953,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 1.81,
           "X": 3.7,
           "2": 4.0,
@@ -5984,16 +5962,7 @@
           "fair_2": 0.2407
         },
         {
-          "window_tag": "260115",
-          "1": 1.81,
-          "X": 3.7,
-          "2": 4.0,
-          "fair_1": 0.5131,
-          "fair_x": 0.2462,
-          "fair_2": 0.2407
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 1.81,
           "X": 3.7,
           "2": 4.0,
@@ -6003,6 +5972,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 1.81,
+          "X": 3.7,
+          "2": 4.0,
+          "fair_1": 0.5131,
+          "fair_x": 0.2462,
+          "fair_2": 0.2407
+        },
+        {
+          "window_tag": "260400",
           "1": 1.81,
           "X": 3.7,
           "2": 4.0,
@@ -6378,7 +6356,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 2.3,
           "X": 3.5,
           "2": 2.82,
@@ -6387,16 +6365,7 @@
           "fair_2": 0.32
         },
         {
-          "window_tag": "260115",
-          "1": 2.3,
-          "X": 3.5,
-          "2": 2.82,
-          "fair_1": 0.4175,
-          "fair_x": 0.2625,
-          "fair_2": 0.32
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 2.3,
           "X": 3.5,
           "2": 2.82,
@@ -6406,6 +6375,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 2.3,
+          "X": 3.5,
+          "2": 2.82,
+          "fair_1": 0.4175,
+          "fair_x": 0.2625,
+          "fair_2": 0.32
+        },
+        {
+          "window_tag": "260400",
           "1": 2.3,
           "X": 3.5,
           "2": 2.82,
@@ -6781,7 +6759,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 2.45,
           "X": 3.5,
           "2": 2.625,
@@ -6790,16 +6768,7 @@
           "fair_2": 0.3552
         },
         {
-          "window_tag": "260115",
-          "1": 2.45,
-          "X": 3.5,
-          "2": 2.625,
-          "fair_1": 0.376,
-          "fair_x": 0.2683,
-          "fair_2": 0.3557
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 2.45,
           "X": 3.5,
           "2": 2.625,
@@ -6809,6 +6778,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 2.45,
+          "X": 3.5,
+          "2": 2.625,
+          "fair_1": 0.376,
+          "fair_x": 0.2683,
+          "fair_2": 0.3557
+        },
+        {
+          "window_tag": "260400",
           "1": 2.45,
           "X": 3.5,
           "2": 2.625,
@@ -7189,7 +7167,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 5.0,
           "X": 3.5,
           "2": 1.7,
@@ -7198,16 +7176,7 @@
           "fair_2": 0.5577
         },
         {
-          "window_tag": "260115",
-          "1": 4.75,
-          "X": 3.4,
-          "2": 1.75,
-          "fair_1": 0.1898,
-          "fair_x": 0.2563,
-          "fair_2": 0.5539
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 4.75,
           "X": 3.4,
           "2": 1.75,
@@ -7217,6 +7186,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 4.75,
+          "X": 3.4,
+          "2": 1.75,
+          "fair_1": 0.1898,
+          "fair_x": 0.2563,
+          "fair_2": 0.5539
+        },
+        {
+          "window_tag": "260400",
           "1": 4.75,
           "X": 3.4,
           "2": 1.75,
@@ -7314,7 +7292,7 @@
           "ah_h": null,
           "ah_a": null,
           "ou_o": 2.05,
-          "ou_u": 1.75
+          "ou_u": 1.73
         },
         {
           "name": "Novibet",
@@ -7420,18 +7398,18 @@
       "cs_avg_stake_gbp": 16.82,
       "btts": {
         "yes": {
-          "back": 1.9,
-          "lay": 2.32,
-          "back_stake_gbp": 99.99,
-          "spread_bps": 953.0
+          "back": 1.91,
+          "lay": 2.34,
+          "back_stake_gbp": 98.92,
+          "spread_bps": 962.0
         },
         "no": {
           "back": 1.74,
-          "lay": 2.1,
+          "lay": 2.08,
           "back_stake_gbp": 121.62,
-          "spread_bps": 985.0
+          "spread_bps": 939.0
         },
-        "fair_yes_prob": 0.4745
+        "fair_yes_prob": 0.4731
       },
       "top_scores": [
         {
@@ -7597,7 +7575,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 4.5,
           "X": 4.0,
           "2": 1.65,
@@ -7606,16 +7584,7 @@
           "fair_2": 0.5841
         },
         {
-          "window_tag": "260115",
-          "1": 4.75,
-          "X": 4.1,
-          "2": 1.615,
-          "fair_1": 0.1916,
-          "fair_x": 0.2211,
-          "fair_2": 0.5873
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 4.75,
           "X": 4.1,
           "2": 1.615,
@@ -7625,6 +7594,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 4.75,
+          "X": 4.1,
+          "2": 1.615,
+          "fair_1": 0.1916,
+          "fair_x": 0.2211,
+          "fair_2": 0.5873
+        },
+        {
+          "window_tag": "260400",
           "1": 4.75,
           "X": 4.1,
           "2": 1.615,
@@ -8000,7 +7978,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 1.79,
           "X": 3.75,
           "2": 3.8,
@@ -8009,16 +7987,7 @@
           "fair_2": 0.241
         },
         {
-          "window_tag": "260115",
-          "1": 1.79,
-          "X": 3.75,
-          "2": 3.8,
-          "fair_1": 0.5147,
-          "fair_x": 0.2443,
-          "fair_2": 0.241
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 1.79,
           "X": 3.75,
           "2": 3.8,
@@ -8028,6 +7997,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 1.79,
+          "X": 3.75,
+          "2": 3.8,
+          "fair_1": 0.5147,
+          "fair_x": 0.2443,
+          "fair_2": 0.241
+        },
+        {
+          "window_tag": "260400",
           "1": 1.79,
           "X": 3.75,
           "2": 3.8,
@@ -8228,7 +8206,7 @@
         "confirmed": false
       },
       "liquidity_tier": "thin",
-      "cs_avg_stake_gbp": 12.31,
+      "cs_avg_stake_gbp": 12.64,
       "btts": {
         "yes": {
           "back": 1.66,
@@ -8260,6 +8238,20 @@
           "spread_bps": 178.0
         },
         {
+          "score": "3-3",
+          "back": 9.2,
+          "lay": 95.24,
+          "stake_gbp": 12.2,
+          "spread_bps": 982.0
+        },
+        {
+          "score": "0-3",
+          "back": 9.2,
+          "lay": 95.24,
+          "stake_gbp": 12.2,
+          "spread_bps": 982.0
+        },
+        {
           "score": "1-0",
           "back": 9.4,
           "lay": 11.49,
@@ -8267,39 +8259,25 @@
           "spread_bps": 194.0
         },
         {
-          "score": "3-3",
-          "back": 9.8,
-          "lay": 95.24,
-          "stake_gbp": 11.36,
-          "spread_bps": 915.0
-        },
-        {
-          "score": "0-3",
-          "back": 9.8,
-          "lay": 95.24,
-          "stake_gbp": 11.36,
-          "spread_bps": 915.0
-        },
-        {
           "score": "胜其它",
-          "back": 9.8,
-          "lay": 11.49,
-          "stake_gbp": 11.36,
-          "spread_bps": 150.0
+          "back": 9.6,
+          "lay": 12.0,
+          "stake_gbp": 11.63,
+          "spread_bps": 209.0
+        },
+        {
+          "score": "平其它",
+          "back": 10.0,
+          "lay": null,
+          "stake_gbp": 11.11,
+          "spread_bps": null
         },
         {
           "score": "2-0",
           "back": 11.0,
-          "lay": 13.5,
+          "lay": 14.01,
           "stake_gbp": 10.0,
-          "spread_bps": 168.0
-        },
-        {
-          "score": "平其它",
-          "back": 11.0,
-          "lay": null,
-          "stake_gbp": 10.0,
-          "spread_bps": null
+          "spread_bps": 195.0
         }
       ],
       "historical_pattern": {
@@ -8403,7 +8381,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 2.05,
           "X": 3.5,
           "2": 3.3,
@@ -8412,16 +8390,7 @@
           "fair_2": 0.2869
         },
         {
-          "window_tag": "260115",
-          "1": 2.05,
-          "X": 3.5,
-          "2": 3.3,
-          "fair_1": 0.4514,
-          "fair_x": 0.2617,
-          "fair_2": 0.2869
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 2.05,
           "X": 3.5,
           "2": 3.3,
@@ -8431,6 +8400,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 2.05,
+          "X": 3.5,
+          "2": 3.3,
+          "fair_1": 0.4514,
+          "fair_x": 0.2617,
+          "fair_2": 0.2869
+        },
+        {
+          "window_tag": "260400",
           "1": 2.05,
           "X": 3.5,
           "2": 3.3,
@@ -8756,16 +8734,16 @@
       },
       "consensus": {
         "count": 11,
-        "fair_1": 0.5999,
-        "fair_x": 0.2261,
-        "fair_2": 0.174,
+        "fair_1": 0.5998,
+        "fair_x": 0.2255,
+        "fair_2": 0.1747,
         "fair_odds_1": 1.67,
-        "fair_odds_x": 4.42,
-        "fair_odds_2": 5.75,
+        "fair_odds_x": 4.43,
+        "fair_odds_2": 5.73,
         "std_1": 0.0057,
-        "std_x": 0.0046,
-        "std_2": 0.0063,
-        "avg_margin": 0.0596,
+        "std_x": 0.0049,
+        "std_2": 0.0062,
+        "avg_margin": 0.0575,
         "lowest_1": {
           "odds": 1.58,
           "bookmaker": "10bet"
@@ -8781,13 +8759,13 @@
       },
       "steam_radar": {
         "has_alert": false,
-        "top_side": "主胜",
-        "top_shift": 0.0,
-        "max_abs_shift": 0.0,
+        "top_side": "客胜",
+        "top_shift": 0.0007,
+        "max_abs_shift": 0.0007,
         "shifts": {
-          "主胜": 0.0,
-          "平局": 0.0,
-          "客胜": 0.0
+          "主胜": -0.0001,
+          "平局": -0.0006,
+          "客胜": 0.0007
         },
         "has_ah_cross": false,
         "max_down_bks": 0,
@@ -8802,11 +8780,13 @@
       "move_trend": "stable",
       "line_changes": [],
       "concentrated_move": false,
-      "paths_1x2": [],
+      "paths_1x2": [
+        "Unibet 平 4.00→4.00→4.00→4.25"
+      ],
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 1.615,
           "X": 3.9,
           "2": 5.0,
@@ -8815,16 +8795,7 @@
           "fair_2": 0.174
         },
         {
-          "window_tag": "260115",
-          "1": 1.615,
-          "X": 3.9,
-          "2": 5.0,
-          "fair_1": 0.5999,
-          "fair_x": 0.2261,
-          "fair_2": 0.174
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 1.615,
           "X": 3.9,
           "2": 5.0,
@@ -8840,6 +8811,15 @@
           "fair_1": 0.5999,
           "fair_x": 0.2261,
           "fair_2": 0.174
+        },
+        {
+          "window_tag": "260400",
+          "1": 1.615,
+          "X": 3.9,
+          "2": 5.0,
+          "fair_1": 0.5998,
+          "fair_x": 0.2255,
+          "fair_2": 0.1747
         }
       ],
       "bookmakers_table": [
@@ -8945,8 +8925,8 @@
         },
         {
           "name": "Unibet",
-          "o1": 1.6,
-          "ox": 4.0,
+          "o1": 1.62,
+          "ox": 4.25,
           "o2": 5.25,
           "ah_h": 2.0,
           "ah_a": 1.75,
@@ -9044,16 +9024,16 @@
       },
       "consensus": {
         "count": 11,
-        "fair_1": 0.2595,
-        "fair_x": 0.2458,
-        "fair_2": 0.4947,
-        "fair_odds_1": 3.85,
+        "fair_1": 0.259,
+        "fair_x": 0.246,
+        "fair_2": 0.495,
+        "fair_odds_1": 3.86,
         "fair_odds_x": 4.07,
         "fair_odds_2": 2.02,
-        "std_1": 0.0045,
-        "std_x": 0.004,
-        "std_2": 0.0048,
-        "avg_margin": 0.0583,
+        "std_1": 0.004,
+        "std_x": 0.0042,
+        "std_2": 0.0044,
+        "avg_margin": 0.0576,
         "lowest_1": {
           "odds": 3.4,
           "bookmaker": "Betway"
@@ -9069,13 +9049,13 @@
       },
       "steam_radar": {
         "has_alert": false,
-        "top_side": "主胜",
-        "top_shift": 0.0,
-        "max_abs_shift": 0.0,
+        "top_side": "客胜",
+        "top_shift": 0.0003,
+        "max_abs_shift": 0.0005,
         "shifts": {
-          "主胜": 0.0,
-          "平局": 0.0,
-          "客胜": 0.0
+          "主胜": -0.0005,
+          "平局": 0.0002,
+          "客胜": 0.0003
         },
         "has_ah_cross": false,
         "max_down_bks": 0,
@@ -9090,11 +9070,13 @@
       "move_trend": "stable",
       "line_changes": [],
       "concentrated_move": false,
-      "paths_1x2": [],
+      "paths_1x2": [
+        "Unibet 主 3.50→3.50→3.50→3.60"
+      ],
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 3.6,
           "X": 3.6,
           "2": 1.909,
@@ -9103,16 +9085,7 @@
           "fair_2": 0.4947
         },
         {
-          "window_tag": "260115",
-          "1": 3.6,
-          "X": 3.6,
-          "2": 1.909,
-          "fair_1": 0.2595,
-          "fair_x": 0.2458,
-          "fair_2": 0.4947
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 3.6,
           "X": 3.6,
           "2": 1.909,
@@ -9128,6 +9101,15 @@
           "fair_1": 0.2595,
           "fair_x": 0.2458,
           "fair_2": 0.4947
+        },
+        {
+          "window_tag": "260400",
+          "1": 3.6,
+          "X": 3.6,
+          "2": 1.909,
+          "fair_1": 0.259,
+          "fair_x": 0.246,
+          "fair_2": 0.495
         }
       ],
       "bookmakers_table": [
@@ -9233,7 +9215,7 @@
         },
         {
           "name": "Unibet",
-          "o1": 3.5,
+          "o1": 3.6,
           "ox": 3.75,
           "o2": 1.98,
           "ah_h": 1.8,
@@ -9397,16 +9379,16 @@
         }
       ],
       "historical_pattern": {
-        "sample_size": 105,
+        "sample_size": 106,
         "excluded_red_card_matches": 18,
         "trend_code": "stable",
         "trend_label": "盘口平稳结构",
         "prob_band_desc": "18%~33%",
-        "win_1_rate": 0.2381,
-        "draw_rate": 0.3333,
-        "win_2_rate": 0.4286,
-        "over25_rate": 0.5143,
-        "btts_rate": 0.5905
+        "win_1_rate": 0.2453,
+        "draw_rate": 0.3302,
+        "win_2_rate": 0.4245,
+        "over25_rate": 0.5189,
+        "btts_rate": 0.5849
       }
     },
     {
@@ -9447,16 +9429,16 @@
       },
       "consensus": {
         "count": 11,
-        "fair_1": 0.1625,
-        "fair_x": 0.2234,
-        "fair_2": 0.6141,
-        "fair_odds_1": 6.15,
-        "fair_odds_x": 4.48,
+        "fair_1": 0.1632,
+        "fair_x": 0.2228,
+        "fair_2": 0.614,
+        "fair_odds_1": 6.13,
+        "fair_odds_x": 4.49,
         "fair_odds_2": 1.63,
-        "std_1": 0.0038,
+        "std_1": 0.0041,
         "std_x": 0.0041,
         "std_2": 0.0053,
-        "avg_margin": 0.0563,
+        "avg_margin": 0.0542,
         "lowest_1": {
           "odds": 5.0,
           "bookmaker": "Betway"
@@ -9472,13 +9454,13 @@
       },
       "steam_radar": {
         "has_alert": false,
-        "top_side": "平局",
-        "top_shift": 0.0004,
-        "max_abs_shift": 0.0006,
+        "top_side": "主胜",
+        "top_shift": 0.0008,
+        "max_abs_shift": 0.0008,
         "shifts": {
-          "主胜": 0.0001,
-          "平局": 0.0004,
-          "客胜": -0.0006
+          "主胜": 0.0008,
+          "平局": -0.0002,
+          "客胜": -0.0007
         },
         "has_ah_cross": false,
         "max_down_bks": 0,
@@ -9493,11 +9475,13 @@
       "move_trend": "stable",
       "line_changes": [],
       "concentrated_move": false,
-      "paths_1x2": [],
+      "paths_1x2": [
+        "Unibet 平 4.00→4.00→4.00→4.25"
+      ],
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 5.5,
           "X": 4.0,
           "2": 1.571,
@@ -9506,16 +9490,7 @@
           "fair_2": 0.6147
         },
         {
-          "window_tag": "260115",
-          "1": 5.5,
-          "X": 4.0,
-          "2": 1.571,
-          "fair_1": 0.1625,
-          "fair_x": 0.2234,
-          "fair_2": 0.6141
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 5.5,
           "X": 4.0,
           "2": 1.571,
@@ -9531,6 +9506,15 @@
           "fair_1": 0.1625,
           "fair_x": 0.2234,
           "fair_2": 0.6141
+        },
+        {
+          "window_tag": "260400",
+          "1": 5.5,
+          "X": 4.0,
+          "2": 1.571,
+          "fair_1": 0.1632,
+          "fair_x": 0.2228,
+          "fair_2": 0.614
         }
       ],
       "bookmakers_table": [
@@ -9637,8 +9621,8 @@
         {
           "name": "Unibet",
           "o1": 5.5,
-          "ox": 4.0,
-          "o2": 1.58,
+          "ox": 4.25,
+          "o2": 1.6,
           "ah_h": 1.78,
           "ah_a": 1.98,
           "ou_o": null,
@@ -9850,16 +9834,16 @@
       },
       "consensus": {
         "count": 11,
-        "fair_1": 0.2371,
-        "fair_x": 0.2368,
-        "fair_2": 0.5261,
+        "fair_1": 0.2369,
+        "fair_x": 0.2374,
+        "fair_2": 0.5257,
         "fair_odds_1": 4.22,
-        "fair_odds_x": 4.22,
+        "fair_odds_x": 4.21,
         "fair_odds_2": 1.9,
-        "std_1": 0.0058,
+        "std_1": 0.0056,
         "std_x": 0.0072,
-        "std_2": 0.0067,
-        "avg_margin": 0.0582,
+        "std_2": 0.0071,
+        "avg_margin": 0.0562,
         "lowest_1": {
           "odds": 3.6,
           "bookmaker": "Betway"
@@ -9875,13 +9859,13 @@
       },
       "steam_radar": {
         "has_alert": false,
-        "top_side": "主胜",
-        "top_shift": 0.0,
-        "max_abs_shift": 0.0,
+        "top_side": "平局",
+        "top_shift": 0.0006,
+        "max_abs_shift": 0.0006,
         "shifts": {
-          "主胜": 0.0,
-          "平局": 0.0,
-          "客胜": 0.0
+          "主胜": -0.0002,
+          "平局": 0.0006,
+          "客胜": -0.0004
         },
         "has_ah_cross": false,
         "max_down_bks": 0,
@@ -9896,11 +9880,13 @@
       "move_trend": "stable",
       "line_changes": [],
       "concentrated_move": false,
-      "paths_1x2": [],
+      "paths_1x2": [
+        "Unibet 主 3.75→3.75→3.75→3.90"
+      ],
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 3.8,
           "X": 3.7,
           "2": 1.833,
@@ -9909,16 +9895,7 @@
           "fair_2": 0.5261
         },
         {
-          "window_tag": "260115",
-          "1": 3.8,
-          "X": 3.7,
-          "2": 1.833,
-          "fair_1": 0.2371,
-          "fair_x": 0.2368,
-          "fair_2": 0.5261
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 3.8,
           "X": 3.7,
           "2": 1.833,
@@ -9934,6 +9911,15 @@
           "fair_1": 0.2371,
           "fair_x": 0.2368,
           "fair_2": 0.5261
+        },
+        {
+          "window_tag": "260400",
+          "1": 3.8,
+          "X": 3.7,
+          "2": 1.833,
+          "fair_1": 0.2369,
+          "fair_x": 0.2374,
+          "fair_2": 0.5257
         }
       ],
       "bookmakers_table": [
@@ -10039,9 +10025,9 @@
         },
         {
           "name": "Unibet",
-          "o1": 3.75,
+          "o1": 3.9,
           "ox": 3.9,
-          "o2": 1.84,
+          "o2": 1.88,
           "ah_h": 1.93,
           "ah_a": 1.84,
           "ou_o": null,
@@ -10303,8 +10289,8 @@
           "label": "全场大小球",
           "from_line": "2.5",
           "to_line": "3.5",
-          "from_tag": "252100",
-          "to_tag": "260345",
+          "from_tag": "252115",
+          "to_tag": "260400",
           "overlap_bookmakers": [
             "10bet",
             "1xBet",
@@ -10327,7 +10313,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 4.5,
           "X": 4.1,
           "2": 1.65,
@@ -10336,16 +10322,7 @@
           "fair_2": 0.5827
         },
         {
-          "window_tag": "260115",
-          "1": 4.5,
-          "X": 4.1,
-          "2": 1.65,
-          "fair_1": 0.2005,
-          "fair_x": 0.2159,
-          "fair_2": 0.5836
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 4.5,
           "X": 4.1,
           "2": 1.65,
@@ -10355,6 +10332,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 4.5,
+          "X": 4.1,
+          "2": 1.65,
+          "fair_1": 0.2005,
+          "fair_x": 0.2159,
+          "fair_2": 0.5836
+        },
+        {
+          "window_tag": "260400",
           "1": 4.5,
           "X": 4.1,
           "2": 1.65,
@@ -10555,7 +10541,7 @@
         "confirmed": false
       },
       "liquidity_tier": "thin",
-      "cs_avg_stake_gbp": 12.72,
+      "cs_avg_stake_gbp": 12.78,
       "btts": {
         "yes": {
           "back": 1.56,
@@ -10581,10 +10567,10 @@
         },
         {
           "score": "1-2",
-          "back": 9.2,
+          "back": 9.0,
           "lay": 10.0,
-          "stake_gbp": 12.2,
-          "spread_bps": 87.0
+          "stake_gbp": 12.5,
+          "spread_bps": 111.0
         },
         {
           "score": "1-1",
@@ -10615,18 +10601,18 @@
           "spread_bps": 653.0
         },
         {
+          "score": "3-1",
+          "back": 13.0,
+          "lay": 69.93,
+          "stake_gbp": 8.33,
+          "spread_bps": 626.0
+        },
+        {
           "score": "3-3",
           "back": 13.5,
           "lay": 90.09,
           "stake_gbp": 8.0,
           "spread_bps": 630.0
-        },
-        {
-          "score": "3-0",
-          "back": 14.01,
-          "lay": 120.48,
-          "stake_gbp": 7.69,
-          "spread_bps": 631.0
         }
       ],
       "historical_pattern": {
@@ -10730,7 +10716,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 2.625,
           "X": 3.7,
           "2": 2.375,
@@ -10739,16 +10725,7 @@
           "fair_2": 0.4031
         },
         {
-          "window_tag": "260115",
-          "1": 2.625,
-          "X": 3.7,
-          "2": 2.375,
-          "fair_1": 0.3557,
-          "fair_x": 0.2413,
-          "fair_2": 0.403
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 2.625,
           "X": 3.7,
           "2": 2.375,
@@ -10758,6 +10735,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 2.625,
+          "X": 3.7,
+          "2": 2.375,
+          "fair_1": 0.3557,
+          "fair_x": 0.2413,
+          "fair_2": 0.403
+        },
+        {
+          "window_tag": "260400",
           "1": 2.625,
           "X": 3.7,
           "2": 2.375,
@@ -11133,7 +11119,7 @@
       "benchmark_bookmaker": "Bet365",
       "benchmark_timeline": [
         {
-          "window_tag": "252100",
+          "window_tag": "252115",
           "1": 3.9,
           "X": 3.7,
           "2": 1.79,
@@ -11142,16 +11128,7 @@
           "fair_2": 0.5281
         },
         {
-          "window_tag": "260115",
-          "1": 3.9,
-          "X": 3.7,
-          "2": 1.79,
-          "fair_1": 0.2273,
-          "fair_x": 0.2445,
-          "fair_2": 0.5281
-        },
-        {
-          "window_tag": "260330",
+          "window_tag": "260130",
           "1": 3.9,
           "X": 3.7,
           "2": 1.79,
@@ -11161,6 +11138,15 @@
         },
         {
           "window_tag": "260345",
+          "1": 3.9,
+          "X": 3.7,
+          "2": 1.79,
+          "fair_1": 0.2273,
+          "fair_x": 0.2445,
+          "fair_2": 0.5281
+        },
+        {
+          "window_tag": "260400",
           "1": 3.9,
           "X": 3.7,
           "2": 1.79,
@@ -11420,221 +11406,15 @@
     }
   ],
   "nba": {
-    "generated_at_cst": "2026-12-26 03:30:38",
-    "latest_window": "260330",
+    "generated_at_cst": "2026-12-26 04:01:01",
+    "latest_window": "260401",
     "window_chain": [
-      "260215",
       "260301",
       "260315",
-      "260330"
+      "260330",
+      "260401"
     ],
     "matches": [
-      {
-        "event_id": "2297828",
-        "league_name": "NBA",
-        "kickoff_cst": "2026-12-26 03:30",
-        "home_team": "BOS Celtics",
-        "away_team": "MIA Heat",
-        "home_team_zh": "凯尔特人",
-        "away_team_zh": "热火",
-        "consensus": {
-          "count": 14,
-          "fair_home": 0.6649,
-          "fair_away": 0.3351,
-          "avg_margin": 0.052
-        },
-        "open_consensus": {
-          "count": 11,
-          "fair_home": 0.6821,
-          "fair_away": 0.3179,
-          "avg_margin": 0.0514
-        },
-        "spread_line": "-6",
-        "total_line": "226.5",
-        "steam_radar": {
-          "has_alert": false,
-          "shift_home": -0.0172,
-          "notes": []
-        },
-        "sharp_radar": {
-          "has_alert": true,
-          "max_lead": 0.0456,
-          "leaders": [
-            {
-              "side": "客胜",
-              "bookmaker": "Bwin",
-              "odds": 2.45,
-              "bk_fair": 0.3807,
-              "lead": 0.0456
-            },
-            {
-              "side": "主胜",
-              "bookmaker": "Fonbet",
-              "odds": 1.38,
-              "bk_fair": 0.7037,
-              "lead": 0.0388
-            }
-          ],
-          "notes": [
-            "Bwin 领防客胜（赔率 2.45，去水 38.1%，高于均价 +4.6%）",
-            "Fonbet 领防主胜（赔率 1.38，去水 70.4%，高于均价 +3.9%）"
-          ]
-        },
-        "home_standing": {
-          "display_name": "Boston Celtics",
-          "conference": "东",
-          "seed": "1",
-          "wins": "22",
-          "losses": "8",
-          "ppg": "113.6",
-          "oppg": "104.5",
-          "diff": "+9.1",
-          "streak": "W10"
-        },
-        "away_standing": {
-          "display_name": "Miami Heat",
-          "conference": "东",
-          "seed": "2",
-          "wins": "20",
-          "losses": "10",
-          "ppg": "118.5",
-          "oppg": "116.8",
-          "diff": "+1.7",
-          "streak": "L1"
-        },
-        "home_b2b": false,
-        "away_b2b": false,
-        "home_injuries": [],
-        "away_injuries": [],
-        "bookmakers_table": [
-          {
-            "name": "10bet",
-            "ml_h": 1.444,
-            "ml_a": 2.85,
-            "sp_h": 1.84,
-            "sp_a": 1.86,
-            "ou_o": 1.95,
-            "ou_u": 1.87
-          },
-          {
-            "name": "1xBet",
-            "ml_h": 1.436,
-            "ml_a": 2.943,
-            "sp_h": 1.892,
-            "sp_a": 1.961,
-            "ou_o": 1.925,
-            "ou_u": 1.935
-          },
-          {
-            "name": "888Sport",
-            "ml_h": 1.4,
-            "ml_a": 2.9,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": 1.909,
-            "ou_u": 1.909
-          },
-          {
-            "name": "Bet365",
-            "ml_h": 1.454,
-            "ml_a": 2.8,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": 1.934,
-            "ou_u": 1.884
-          },
-          {
-            "name": "Betano",
-            "ml_h": 1.42,
-            "ml_a": 2.75,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": 1.82,
-            "ou_u": 2.0
-          },
-          {
-            "name": "Betsson",
-            "ml_h": 1.42,
-            "ml_a": 2.77,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": 1.88,
-            "ou_u": 1.88
-          },
-          {
-            "name": "Betway",
-            "ml_h": 1.444,
-            "ml_a": 2.75,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": 1.909,
-            "ou_u": 1.909
-          },
-          {
-            "name": "Bwin",
-            "ml_h": 1.56,
-            "ml_a": 2.45,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": null,
-            "ou_u": null
-          },
-          {
-            "name": "Fonbet",
-            "ml_h": 1.38,
-            "ml_a": 3.05,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": 1.87,
-            "ou_u": 1.93
-          },
-          {
-            "name": "Interwetten",
-            "ml_h": 1.43,
-            "ml_a": 2.8,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": 1.9,
-            "ou_u": 1.9
-          },
-          {
-            "name": "Novibet",
-            "ml_h": 1.47,
-            "ml_a": 2.65,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": 1.84,
-            "ou_u": 1.86
-          },
-          {
-            "name": "Sportingbet",
-            "ml_h": 1.56,
-            "ml_a": 2.45,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": null,
-            "ou_u": null
-          },
-          {
-            "name": "Unibet",
-            "ml_h": 1.44,
-            "ml_a": 2.88,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": 1.91,
-            "ou_u": 1.94
-          },
-          {
-            "name": "Vistabet",
-            "ml_h": 1.56,
-            "ml_a": 2.45,
-            "sp_h": null,
-            "sp_a": null,
-            "ou_o": null,
-            "ou_u": null
-          }
-        ]
-      },
       {
         "event_id": "2297829",
         "league_name": "NBA",
@@ -11645,21 +11425,21 @@
         "away_team_zh": "76人",
         "consensus": {
           "count": 11,
-          "fair_home": 0.5183,
-          "fair_away": 0.4817,
-          "avg_margin": 0.0507
+          "fair_home": 0.5189,
+          "fair_away": 0.4811,
+          "avg_margin": 0.0503
         },
         "open_consensus": {
           "count": 11,
-          "fair_home": 0.4927,
-          "fair_away": 0.5073,
-          "avg_margin": 0.0496
+          "fair_home": 0.4941,
+          "fair_away": 0.5059,
+          "avg_margin": 0.051
         },
         "spread_line": "-1",
         "total_line": "219.5",
         "steam_radar": {
           "has_alert": true,
-          "shift_home": 0.0256,
+          "shift_home": 0.0248,
           "notes": [
             "让分主线变动 +1.0 → -1.0"
           ]
@@ -11726,8 +11506,8 @@
           },
           {
             "name": "Bet365",
-            "ml_h": 1.854,
-            "ml_a": 1.97,
+            "ml_h": 1.862,
+            "ml_a": 1.961,
             "sp_h": null,
             "sp_a": null,
             "ou_o": 1.917,
@@ -11735,12 +11515,12 @@
           },
           {
             "name": "Betano",
-            "ml_h": 1.83,
-            "ml_a": 1.91,
+            "ml_h": 1.8,
+            "ml_a": 1.95,
             "sp_h": null,
             "sp_a": null,
-            "ou_o": 1.9,
-            "ou_u": 1.91
+            "ou_o": 1.85,
+            "ou_u": 1.95
           },
           {
             "name": "Betsson",
@@ -11762,8 +11542,8 @@
           },
           {
             "name": "Fonbet",
-            "ml_h": 1.8,
-            "ml_a": 2.0,
+            "ml_h": 1.83,
+            "ml_a": 1.98,
             "sp_h": null,
             "sp_a": null,
             "ou_o": 1.9,
@@ -11780,12 +11560,12 @@
           },
           {
             "name": "Novibet",
-            "ml_h": 1.87,
-            "ml_a": 1.93,
+            "ml_h": 1.85,
+            "ml_a": 1.95,
             "sp_h": null,
             "sp_a": null,
-            "ou_o": 1.82,
-            "ou_u": 1.88
+            "ou_o": 1.8,
+            "ou_u": 1.9
           },
           {
             "name": "Unibet",
@@ -11808,21 +11588,21 @@
         "away_team_zh": "雷霆",
         "consensus": {
           "count": 11,
-          "fair_home": 0.6273,
-          "fair_away": 0.3727,
-          "avg_margin": 0.0501
+          "fair_home": 0.6291,
+          "fair_away": 0.3709,
+          "avg_margin": 0.0504
         },
         "open_consensus": {
           "count": 11,
-          "fair_home": 0.6332,
-          "fair_away": 0.3668,
-          "avg_margin": 0.0509
+          "fair_home": 0.6301,
+          "fair_away": 0.3699,
+          "avg_margin": 0.0506
         },
         "spread_line": "-4.5",
         "total_line": "223.5",
         "steam_radar": {
           "has_alert": false,
-          "shift_home": -0.0059,
+          "shift_home": -0.001,
           "notes": []
         },
         "sharp_radar": {
@@ -11893,8 +11673,8 @@
             "name": "10bet",
             "ml_h": 1.533,
             "ml_a": 2.55,
-            "sp_h": 1.95,
-            "sp_a": 1.87,
+            "sp_h": 1.909,
+            "sp_a": 1.909,
             "ou_o": 1.95,
             "ou_u": 1.87
           },
@@ -11927,12 +11707,12 @@
           },
           {
             "name": "Betano",
-            "ml_h": 1.55,
-            "ml_a": 2.37,
-            "sp_h": 1.95,
-            "sp_a": 1.87,
-            "ou_o": 1.93,
-            "ou_u": 1.88
+            "ml_h": 1.52,
+            "ml_a": 2.42,
+            "sp_h": 1.9,
+            "sp_a": 1.91,
+            "ou_o": 1.95,
+            "ou_u": 1.87
           },
           {
             "name": "Betsson",
@@ -11972,12 +11752,12 @@
           },
           {
             "name": "Novibet",
-            "ml_h": 1.56,
-            "ml_a": 2.45,
-            "sp_h": 1.95,
-            "sp_a": 1.85,
-            "ou_o": 1.9,
-            "ou_u": 1.8
+            "ml_h": 1.54,
+            "ml_a": 2.5,
+            "sp_h": 1.91,
+            "sp_a": 1.89,
+            "ou_o": 1.88,
+            "ou_u": 1.82
           },
           {
             "name": "Unibet",
@@ -12000,24 +11780,22 @@
         "away_team_zh": "掘金",
         "consensus": {
           "count": 11,
-          "fair_home": 0.3662,
-          "fair_away": 0.6338,
+          "fair_home": 0.366,
+          "fair_away": 0.634,
           "avg_margin": 0.05
         },
         "open_consensus": {
           "count": 11,
-          "fair_home": 0.3498,
-          "fair_away": 0.6502,
-          "avg_margin": 0.0515
+          "fair_home": 0.3522,
+          "fair_away": 0.6478,
+          "avg_margin": 0.0516
         },
         "spread_line": "+4.5",
-        "total_line": "236",
+        "total_line": "235",
         "steam_radar": {
-          "has_alert": true,
-          "shift_home": 0.0164,
-          "notes": [
-            "总分主线变动 234.5 → 236.0"
-          ]
+          "has_alert": false,
+          "shift_home": 0.0138,
+          "notes": []
         },
         "sharp_radar": {
           "has_alert": false,
@@ -12058,8 +11836,8 @@
             "ml_a": 1.533,
             "sp_h": 1.909,
             "sp_a": 1.909,
-            "ou_o": 1.84,
-            "ou_u": 1.86
+            "ou_o": 1.82,
+            "ou_u": 1.89
           },
           {
             "name": "1xBet",
@@ -12067,8 +11845,8 @@
             "ml_a": 1.515,
             "sp_h": 1.859,
             "sp_a": 1.981,
-            "ou_o": 1.99,
-            "ou_u": 1.866
+            "ou_o": 1.926,
+            "ou_u": 1.926
           },
           {
             "name": "888Sport",
@@ -12081,8 +11859,8 @@
           },
           {
             "name": "Bet365",
-            "ml_h": 2.53,
-            "ml_a": 1.546,
+            "ml_h": 2.54,
+            "ml_a": 1.543,
             "sp_h": 1.909,
             "sp_a": 1.909,
             "ou_o": null,
@@ -12092,7 +11870,7 @@
             "name": "Betano",
             "ml_h": 2.57,
             "ml_a": 1.47,
-            "sp_h": 1.95,
+            "sp_h": 1.98,
             "sp_a": 1.85,
             "ou_o": null,
             "ou_u": null

@@ -1,6 +1,6 @@
 # 2026-12-26 NBA 8 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`261030` → `261400`（共 12 窗）
+- **对比窗口**：`261045` → `261445`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
@@ -8,11 +8,11 @@
 | 2026-12-27 02:00 | 奇才 vs 开拓者 | 32.6% / 67.4% | +5.5 | 223 | 伤病主5/客3 |
 | 2026-12-27 04:30 | 老鹰 vs 黄蜂 | 64.9% / 35.1% | -5 | 215.5 | 伤病主5/客4 |
 | 2026-12-27 06:00 | 爵士 vs 步行者 | 41.6% / 58.4% | +3 | 233 | 伤病主4/客3 |
-| 2026-12-27 07:00 | 篮网 vs 鹈鹕 | 55.2% / 44.8% | -2 | 225.5 | 伤病主1/客2 |
+| 2026-12-27 07:00 | 篮网 vs 鹈鹕 | 55.1% / 44.9% | -2 | 225.5 | 伤病主1/客2 |
 | 2026-12-27 08:00 | 魔术 vs 猛龙 | 60.1% / 39.9% | -3.5 | 215.5 | 伤病主5/客5 |
 | 2026-12-27 09:00 | 公牛 vs 活塞 | 39.5% / 60.5% | +3.5 | 227 | 伤病主4/客3 |
-| 2026-12-27 09:00 | 独行侠 vs 太阳 | 59.5% / 40.5% | -3.5 | 222 | 伤病主5/客4 🔥变盘 |
-| 2026-12-27 11:30 | 快船 vs 灰熊 | 23.7% / 76.3% | +8.5 | 220.5 | 伤病主4/客5 🎯领防 |
+| 2026-12-27 09:00 | 独行侠 vs 太阳 | 59.5% / 40.5% | -3.5 | 222 | 伤病主5/客4 |
+| 2026-12-27 11:30 | 快船 vs 灰熊 | 23.5% / 76.5% | +8.5 | 220.5 | 伤病主4/客5 🎯领防 |
 
 ### 1. 奇才 vs 开拓者（`2026-12-27 02:00`）
 - **战绩与攻防**：主队 东#14（11胜20负, 场均 108.9/115.1, L1） vs 客队 西#8（17胜13负, 场均 112.9/110.4, L2）
@@ -45,13 +45,12 @@
 - **客队官方伤病**：Jalen Duren(Out,Hamstring)、Cade Cunningham(Out,Knee)、Taurean Prince(Out,Knee Surgery)
 
 ### 7. 独行侠 vs 太阳（`2026-12-27 09:00`）
-- **战绩与攻防**：主队 西#6（18胜11负, 场均 114.3/111.9, W3） vs 客队 西#11（15胜15负, 场均 112.0/113.6, L1）
+- **战绩与攻防**：主队 西#6（18胜11负, 场均 114.3/111.9, W3） vs 客队 西#10（15胜15负, 场均 112.0/113.6, L1）
 - **主队官方伤病**：Tobi Lawal(Day-To-Day,Ankle)、Tarik Biberovic(Out,Heel Inflammation)、Naji Marshall(Day-To-Day,Shoulder Stinger)、Kyrie Irving(Out,Knee Not Specified)、Jett Howard(Out,Knee Sprain)
 - **客队官方伤病**：Collin Gillespie(Out,Ankle Sprain)、Dillon Brooks(Out,Knee Strain)、Koa Peat(Out,Ankle)、Mark Williams(Out,Shoulder Surgery)
-- **🔥 变盘雷达**：总分主线变动 223.5 → 222.0
 
 ### 8. 快船 vs 灰熊（`2026-12-27 11:30`）
 - **战绩与攻防**：主队 西#14（6胜23负, 场均 108.3/115.8, W1） vs 客队 西#5（21胜11负, 场均 115.5/108.8, W2）
 - **主队官方伤病**：Darius Garland(Out,Ankle Sprain)、Isaiah Jackson(Out,Illness)、Bradley Beal(Out,Knee Inflammation)、Jordan Miller(Out,Shoulder Surgery)
 - **客队官方伤病**：Quinten Post(Out,Ankle Sprain)、Karim Lopez(Out,Hamstring Strain)、Lawson Lovering(Day-To-Day,Toe Sprain)、Ty Jerome(Out,Hamstring Strain)、GG Jackson(Out,Foot Surgery)
-- **🎯 机构领防**：Novibet 领防客胜（赔率 1.23，去水 79.3%，高于均价 +3.0%）
+- **🎯 机构领防**：Novibet 领防客胜（赔率 1.23，去水 79.3%，高于均价 +2.9%）

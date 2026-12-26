@@ -1,24 +1,24 @@
 # 2026-12-26 NBA 8 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`261815` → `262200`（共 12 窗）
+- **对比窗口**：`261900` → `262230`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-27 02:00 | 奇才 vs 开拓者 | 32.2% / 67.8% | +5.5 | 223 | 伤病主5/客3 🎯领防 |
-| 2026-12-27 04:30 | 老鹰 vs 黄蜂 | 66.6% / 33.4% | -5.5 | 214.5 | 伤病主5/客4 |
-| 2026-12-27 06:00 | 爵士 vs 步行者 | 42.0% / 58.0% | +3 | 233 | 伤病主4/客3 |
-| 2026-12-27 07:00 | 篮网 vs 鹈鹕 | 55.4% / 44.6% | -2 | 225.5 | 伤病主1/客2 |
-| 2026-12-27 08:00 | 魔术 vs 猛龙 | 60.1% / 39.9% | -3.5 | 215.5 | 伤病主5/客5 |
-| 2026-12-27 09:00 | 公牛 vs 活塞 | 39.6% / 60.4% | +3.5 | 225.5 | 伤病主4/客3 |
-| 2026-12-27 09:00 | 独行侠 vs 太阳 | 59.2% / 40.8% | -3 | 221.5 | 伤病主5/客4 |
-| 2026-12-27 11:30 | 快船 vs 灰熊 | 23.2% / 76.8% | +8.5 | 219.5 | 伤病主4/客5 🎯领防 |
+| 2026-12-27 02:00 | 奇才 vs 开拓者 | 32.0% / 68.0% | +6 | 223 | 伤病主5/客3 🎯领防 |
+| 2026-12-27 04:30 | 老鹰 vs 黄蜂 | 66.9% / 33.1% | -5.5 | 214.5 | 伤病主5/客4 |
+| 2026-12-27 06:00 | 爵士 vs 步行者 | 42.3% / 57.7% | +3 | 233 | 伤病主4/客3 |
+| 2026-12-27 07:00 | 篮网 vs 鹈鹕 | 55.5% / 44.5% | -2 | 225.5 | 伤病主1/客2 |
+| 2026-12-27 08:00 | 魔术 vs 猛龙 | 60.2% / 39.8% | -3.5 | 216 | 伤病主5/客5 |
+| 2026-12-27 09:00 | 公牛 vs 活塞 | 39.4% / 60.6% | +3.5 | 225.5 | 伤病主4/客3 |
+| 2026-12-27 09:00 | 独行侠 vs 太阳 | 58.3% / 41.7% | -3 | 221.5 | 伤病主5/客4 🎯领防 |
+| 2026-12-27 11:30 | 快船 vs 灰熊 | 22.6% / 77.4% | +8.5 | 219.5 | 伤病主4/客5 🎯领防 |
 
 ### 1. 奇才 vs 开拓者（`2026-12-27 02:00`）
 - **战绩与攻防**：主队 东#14（11胜20负, 场均 108.9/115.1, L1） vs 客队 西#8（17胜13负, 场均 112.9/110.4, L2）
 - **主队官方伤病**：Anthony Davis(Day-To-Day,Back Soreness)、Kyshawn George(Day-To-Day,Groin Soreness)、Tristan Vukcevic(Out,Hip Pinched Nerve)、Justin Champagnie(Out,Foot Not Specified)、Jamir Watkins(Out,Knee Surgery)
 - **客队官方伤病**：Damian Lillard(Out,Calf Soreness)、Vit Krejci(Out,Ankle)、Shaedon Sharpe(Out,Knee Surgery)
-- **🎯 机构领防**：Fonbet 领防客胜（赔率 1.38，去水 70.4%，高于均价 +2.6%）
+- **🎯 机构领防**：Fonbet 领防客胜（赔率 1.38，去水 70.4%，高于均价 +2.4%）
 
 ### 2. 老鹰 vs 黄蜂（`2026-12-27 04:30`）
 - **战绩与攻防**：主队 东#4（18胜11负, 场均 114.2/111.4, W1） vs 客队 东#12（11胜18负, 场均 104.8/108.7, W2）
@@ -49,9 +49,10 @@
 - **战绩与攻防**：主队 西#6（18胜11负, 场均 114.3/111.9, W3） vs 客队 西#10（15胜15负, 场均 112.0/113.6, L1）
 - **主队官方伤病**：Tobi Lawal(Day-To-Day,Ankle)、Tarik Biberovic(Out,Heel Inflammation)、Naji Marshall(Day-To-Day,Shoulder Stinger)、Kyrie Irving(Out,Knee Not Specified)、Jett Howard(Out,Knee Sprain)
 - **客队官方伤病**：Collin Gillespie(Out,Ankle Sprain)、Dillon Brooks(Out,Knee Strain)、Koa Peat(Out,Ankle)、Mark Williams(Out,Shoulder Surgery)
+- **🎯 机构领防**：Novibet 领防主胜（赔率 1.58，去水 61.1%，高于均价 +2.8%）
 
 ### 8. 快船 vs 灰熊（`2026-12-27 11:30`）
 - **战绩与攻防**：主队 西#14（6胜23负, 场均 108.3/115.8, W1） vs 客队 西#5（21胜11负, 场均 115.5/108.8, W2）
 - **主队官方伤病**：Darius Garland(Out,Ankle Sprain)、Isaiah Jackson(Out,Illness)、Bradley Beal(Out,Knee Inflammation)、Jordan Miller(Out,Shoulder Surgery)
 - **客队官方伤病**：Quinten Post(Out,Ankle Sprain)、Karim Lopez(Out,Hamstring Strain)、Lawson Lovering(Day-To-Day,Toe Sprain)、Ty Jerome(Out,Hamstring Strain)、GG Jackson(Out,Foot Surgery)
-- **🎯 机构领防**：Novibet 领防客胜（赔率 1.22，去水 80.1%，高于均价 +3.3%）
+- **🎯 机构领防**：Novibet 领防客胜（赔率 1.21，去水 80.8%，高于均价 +3.3%）

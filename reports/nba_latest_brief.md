@@ -1,21 +1,21 @@
 # 2026-12-28 NBA 11 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`280230` → `280515`（共 12 窗）
+- **对比窗口**：`280245` → `280530`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-28 07:00 | 热火 vs 黄蜂 | 79.6% / 20.4% | -10 | 216 | 客B2B 伤病主0/客4 |
-| 2026-12-28 07:00 | 尼克斯 vs 篮网 | 80.3% / 19.7% | -10.5 | 212.5 | 客B2B 伤病主0/客1 |
-| 2026-12-28 07:00 | 骑士 vs 奇才 | 78.5% / 21.5% | -10 | 228 | 客B2B 伤病主2/客5 |
-| 2026-12-28 07:00 | 魔术 vs 雄鹿 | 75.4% / 24.6% | -8.5 | 221.5 | 主B2B 伤病主5/客4 |
-| 2026-12-28 07:00 | 国王 vs 爵士 | 42.6% / 57.4% | +2.5 | 234.5 | 客B2B 伤病主3/客0 |
-| 2026-12-28 08:00 | 马刺 vs 老鹰 | 61.1% / 38.9% | -4 | 218.5 | 客B2B 伤病主5/客5 🔥变盘 |
-| 2026-12-28 08:00 | 活塞 vs 开拓者 | 52.7% / 47.3% | -1.5 | 218.5 | 主B2B 客B2B 伤病主5/客4 |
-| 2026-12-28 09:00 | 掘金 vs 步行者 | 83.4% / 16.6% | -12 | 232 | 客B2B 伤病主4/客5 🔥变盘 |
+| 2026-12-28 07:00 | 热火 vs 黄蜂 | 79.5% / 20.4% | -10 | 216 | 客B2B 伤病主0/客4 |
+| 2026-12-28 07:00 | 尼克斯 vs 篮网 | 80.2% / 19.8% | -10.5 | 212.5 | 客B2B 伤病主0/客1 |
+| 2026-12-28 07:00 | 骑士 vs 奇才 | 78.7% / 21.3% | -10 | 228 | 客B2B 伤病主2/客5 🎯领防 |
+| 2026-12-28 07:00 | 魔术 vs 雄鹿 | 75.1% / 24.9% | -8.5 | 221.5 | 主B2B 伤病主5/客4 |
+| 2026-12-28 07:00 | 国王 vs 爵士 | 42.2% / 57.8% | +2.5 | 234.5 | 客B2B 伤病主3/客0 |
+| 2026-12-28 08:00 | 马刺 vs 老鹰 | 61.2% / 38.8% | -4 | 218.5 | 客B2B 伤病主5/客5 🔥变盘 |
+| 2026-12-28 08:00 | 活塞 vs 开拓者 | 52.3% / 47.6% | -1.5 | 218.5 | 主B2B 客B2B 伤病主5/客4 |
+| 2026-12-28 09:00 | 掘金 vs 步行者 | 83.3% / 16.7% | -12 | 232 | 客B2B 伤病主4/客5 🔥变盘 |
 | 2026-12-28 09:30 | 勇士 vs 森林狼 | 48.7% / 51.3% | +1 | 230 | 伤病主5/客5 |
-| 2026-12-28 10:00 | 湖人 vs 灰熊 | 55.4% / 44.6% | -2.5 | 222.5 | 客B2B 伤病主2/客5 |
-| 2026-12-28 10:00 | 快船 vs 76人 | 22.4% / 77.6% | +8.5 | 221 | 主B2B 伤病主4/客3 🔥变盘 🎯领防 |
+| 2026-12-28 10:00 | 湖人 vs 灰熊 | 55.5% / 44.5% | -2.5 | 222.5 | 客B2B 伤病主2/客5 🔥变盘 |
+| 2026-12-28 10:00 | 快船 vs 76人 | 21.3% / 78.7% | +9.5 | 219.5 | 主B2B 伤病主5/客3 🔥变盘 |
 
 ### 1. 热火 vs 黄蜂（`2026-12-28 07:00`）
 - **战绩与攻防**：主队 东#3（20胜11负, 场均 117.4/117.2, L2） vs 客队 东#11（12胜18负, 场均 105.0/108.6, W3）
@@ -32,6 +32,7 @@
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jaylon Tyson(Out,Ankle)、Nae'Qwan Tomlin(Out,Back)
 - **客队官方伤病**：Tristan Vukcevic(Out,Hip Pinched Nerve)、Will Riley(Day-To-Day,Head)、Kyshawn George(Out,Groin Soreness)、Justin Champagnie(Out,Foot Not Specified)、Jamir Watkins(Out,Knee Surgery)
+- **🎯 机构领防**：Fonbet 领防主胜（赔率 1.2，去水 81.6%，高于均价 +2.9%）
 
 ### 4. 魔术 vs 雄鹿（`2026-12-28 07:00`）
 - **战绩与攻防**：主队 东#6（16胜14负, 场均 109.1/108.4, W1） vs 客队 东#15（5胜27负, 场均 109.2/119.9, L9）
@@ -49,7 +50,7 @@
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jordan McLaughlin(Out,Illness)、Stephon Castle(Day-To-Day,Biceps Bruise)、Victor Wembanyama(Out,Ankle Sprain)、Maliq Brown(Day-To-Day,Lower Leg)、Jayden Quaintance(Out,Knee Surgery)
 - **客队官方伤病**：Corey Kispert(Out,Personal)、Aaron Wiggins(Out,Achilles Tendinitis)、Mouhamed Gueye(Out,Foot Fracture)、CJ McCollum(Out,Calf Strain)、Jalen Johnson(Out,Ankle Sprain)
-- **🔥 变盘雷达**：独赢客胜去水概率变化 +3.2%；让分主线变动 -5.0 → -4.0；总分主线变动 221.5 → 218.5
+- **🔥 变盘雷达**：总分主线变动 221.5 → 218.5
 
 ### 7. 活塞 vs 开拓者（`2026-12-28 08:00`）
 - **战绩与攻防**：主队 东#5（18胜13负, 场均 111.4/108.3, W1） vs 客队 西#8（17胜14负, 场均 112.9/110.8, L3）
@@ -74,11 +75,11 @@
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Cameron Carr(Day-To-Day,Hip Bruise)、Luka Doncic(Day-To-Day,Quadriceps Bruise)
 - **客队官方伤病**：Scotty Pippen Jr.(Day-To-Day,Back Soreness)、Quinten Post(Out,Ankle Sprain)、Kris Murray(Day-To-Day,Back Soreness)、Karim Lopez(Out,Hamstring Strain)、Lawson Lovering(Day-To-Day,Toe Sprain)
+- **🔥 变盘雷达**：总分主线变动 221.0 → 222.5
 
 ### 11. 快船 vs 76人（`2026-12-28 10:00`）
 - **战绩与攻防**：主队 西#14（6胜24负, 场均 108.1/116.0, L1） vs 客队 东#2（20胜11负, 场均 110.8/112.1, W1）
 - **⚡ 背靠背预警**：主队背靠背 
-- **主队官方伤病**：Darius Garland(Day-To-Day,Ankle Sprain)、Isaiah Jackson(Out,Illness)、Bradley Beal(Out,Knee Inflammation)、Jordan Miller(Out,Shoulder Surgery)
+- **主队官方伤病**：Baba Miller(Day-To-Day,Foot Soreness)、Isaiah Jackson(Out,Illness)、Brandon Ingram(Out,Heel)、Darius Garland(Out,Ankle Sprain)、Bradley Beal(Out,Knee Inflammation)
 - **客队官方伤病**：LeBron James(Out,Back)、Joel Embiid(Out,Ankle Sprain)、Ariel Hukporti(Out,Achilles Surgery)
-- **🔥 变盘雷达**：让分主线变动 +9.5 → +8.5
-- **🎯 机构领防**：888Sport 领防主胜（赔率 3.5，去水 25.1%，高于均价 +2.7%）；Betway 领防客胜（赔率 1.222，去水 80.0%，高于均价 +2.4%）
+- **🔥 变盘雷达**：总分主线变动 221.0 → 219.5

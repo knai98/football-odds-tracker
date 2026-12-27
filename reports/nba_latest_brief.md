@@ -1,19 +1,19 @@
 # 2026-12-28 NBA 12 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`280015` → `280301`（共 12 窗）
+- **对比窗口**：`280030` → `280315`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-28 04:30 | 火箭 vs 雷霆 | 92.6% / 7.4% | -17.5 | 219 | 伤病主0/客5 🔥变盘 |
-| 2026-12-28 07:00 | 热火 vs 黄蜂 | 80.1% / 19.9% | -10 | 216 | 客B2B 伤病主0/客4 🔥变盘 |
+| 2026-12-28 04:30 | 火箭 vs 雷霆 | 92.7% / 7.3% | -17.5 | 219 | 伤病主0/客5 |
+| 2026-12-28 07:00 | 热火 vs 黄蜂 | 79.7% / 20.3% | -10 | 216 | 客B2B 伤病主0/客4 🔥变盘 |
 | 2026-12-28 07:00 | 尼克斯 vs 篮网 | 80.3% / 19.7% | -10.5 | 212.5 | 客B2B 伤病主0/客1 🔥变盘 |
-| 2026-12-28 07:00 | 骑士 vs 奇才 | 78.1% / 21.9% | -9.5 | 228.5 | 客B2B 伤病主2/客5 🔥变盘 |
+| 2026-12-28 07:00 | 骑士 vs 奇才 | 78.5% / 21.6% | -10 | 228.5 | 客B2B 伤病主2/客5 🔥变盘 |
 | 2026-12-28 07:00 | 魔术 vs 雄鹿 | 75.2% / 24.8% | -8.5 | 222 | 主B2B 伤病主5/客4 🔥变盘 |
-| 2026-12-28 07:00 | 国王 vs 爵士 | 43.0% / 57.0% | +2.5 | 235 | 客B2B 伤病主3/客0 |
-| 2026-12-28 08:00 | 马刺 vs 老鹰 | 63.8% / 36.2% | -4.5 | 221.5 | 客B2B 伤病主5/客5 🔥变盘 |
+| 2026-12-28 07:00 | 国王 vs 爵士 | 42.9% / 57.1% | +2.5 | 235 | 客B2B 伤病主3/客0 |
+| 2026-12-28 08:00 | 马刺 vs 老鹰 | 64.2% / 35.8% | -4.5 | 220 | 客B2B 伤病主5/客5 🔥变盘 |
 | 2026-12-28 08:00 | 活塞 vs 开拓者 | 53.2% / 46.8% | -1.5 | 218.5 | 主B2B 客B2B 伤病主5/客4 🔥变盘 |
-| 2026-12-28 09:00 | 掘金 vs 步行者 | 80.9% / 19.1% | -11 | 233.5 | 客B2B 伤病主4/客3 |
+| 2026-12-28 09:00 | 掘金 vs 步行者 | 80.8% / 19.2% | -11 | 233.5 | 客B2B 伤病主4/客3 |
 | 2026-12-28 09:30 | 勇士 vs 森林狼 | 48.3% / 51.7% | +1 | 230 | 伤病主5/客5 🔥变盘 |
 | 2026-12-28 10:00 | 湖人 vs 灰熊 | 55.5% / 44.5% | -2.5 | 221 | 客B2B 伤病主2/客5 |
 | 2026-12-28 10:00 | 快船 vs 76人 | 21.7% / 78.3% | +9.5 | 221 | 主B2B 伤病主4/客2 |
@@ -21,7 +21,6 @@
 ### 1. 火箭 vs 雷霆（`2026-12-28 04:30`）
 - **战绩与攻防**：主队 西#3（22胜8负, 场均 118.2/109.0, W1） vs 客队 西#9（17胜14负, 场均 113.3/110.7, W2）
 - **客队官方伤病**：Isaiah Hartenstein(Out,Back Soreness)、Jaylin Williams(Out,Illness)、Alex Caruso(Out,Ankle Soreness)、Shai Gilgeous-Alexander(Out,Ankle Sprain)、Ajay Mitchell(Out,Knee)
-- **🔥 变盘雷达**：让分主线变动 -16.5 → -17.5
 
 ### 2. 热火 vs 黄蜂（`2026-12-28 07:00`）
 - **战绩与攻防**：主队 东#3（20胜11负, 场均 117.4/117.2, L2） vs 客队 东#11（12胜18负, 场均 105.0/108.6, W3）
@@ -33,14 +32,14 @@
 - **战绩与攻防**：主队 东#7（15胜16负, 场均 108.6/106.8, L4） vs 客队 东#13（12胜19负, 场均 109.9/114.0, W1）
 - **⚡ 背靠背预警**：客队背靠背
 - **客队官方伤病**：Nolan Traore(Out,Hamstring Strain)
-- **🔥 变盘雷达**：独赢客胜去水概率变化 +3.2%；让分主线变动 -11.5 → -10.5
+- **🔥 变盘雷达**：让分主线变动 -11.5 → -10.5
 
 ### 4. 骑士 vs 奇才（`2026-12-28 07:00`）
 - **战绩与攻防**：主队 东#8（14胜17负, 场均 115.3/116.8, W3） vs 客队 东#14（12胜20负, 场均 109.3/115.0, W1）
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jaylon Tyson(Out,Ankle)、Nae'Qwan Tomlin(Out,Back)
 - **客队官方伤病**：Tristan Vukcevic(Out,Hip Pinched Nerve)、Will Riley(Day-To-Day,Head)、Kyshawn George(Out,Groin Soreness)、Justin Champagnie(Out,Foot Not Specified)、Jamir Watkins(Out,Knee Surgery)
-- **🔥 变盘雷达**：独赢客胜去水概率变化 +4.0%；让分主线变动 -11.5 → -9.5
+- **🔥 变盘雷达**：独赢客胜去水概率变化 +3.4%；让分主线变动 -11.5 → -10.0
 
 ### 5. 魔术 vs 雄鹿（`2026-12-28 07:00`）
 - **战绩与攻防**：主队 东#6（16胜14负, 场均 109.1/108.4, W1） vs 客队 东#15（5胜27负, 场均 109.2/119.9, L9）
@@ -59,12 +58,12 @@
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jordan McLaughlin(Day-To-Day,Illness)、Victor Wembanyama(Out,Ankle Sprain)、Maliq Brown(Day-To-Day,Lower Leg)、Jayden Quaintance(Out,Knee Surgery)、De'Aaron Fox(Out,Hamstring Strain)
 - **客队官方伤病**：Aaron Wiggins(Out,Achilles Tendinitis)、Mouhamed Gueye(Out,Foot Fracture)、CJ McCollum(Out,Calf Strain)、Jalen Johnson(Out,Ankle Sprain)、Asa Newell(Out,Toe)
-- **🔥 变盘雷达**：独赢客胜去水概率变化 +3.6%；让分主线变动 -5.5 → -4.5
+- **🔥 变盘雷达**：独赢客胜去水概率变化 +3.0%；让分主线变动 -5.5 → -4.5；总分主线变动 221.5 → 220.0
 
 ### 8. 活塞 vs 开拓者（`2026-12-28 08:00`）
 - **战绩与攻防**：主队 东#5（18胜13负, 场均 111.4/108.3, W1） vs 客队 西#8（17胜14负, 场均 112.9/110.8, L3）
 - **⚡ 背靠背预警**：主队背靠背 客队背靠背
-- **主队官方伤病**：Tolu Smith(Day-To-Day,Knee Sprain)、John Collins(Out,Ankle Sprain)、Jalen Duren(Out,Hamstring)、Cade Cunningham(Out,Knee)、Taurean Prince(Out,Knee Surgery)
+- **主队官方伤病**：Taurean Prince(Out,Knee Surgery)、Tolu Smith(Day-To-Day,Knee Sprain)、John Collins(Out,Ankle Sprain)、Jalen Duren(Out,Hamstring)、Cade Cunningham(Out,Knee)
 - **客队官方伤病**：Robert Williams III(Out,Rest)、Damian Lillard(Out,Calf Soreness)、Vit Krejci(Out,Ankle)、Shaedon Sharpe(Out,Knee Surgery)
 - **🔥 变盘雷达**：让分主线变动 -2.5 → -1.5
 

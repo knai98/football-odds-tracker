@@ -1,6 +1,6 @@
 # 2026-12-28 NBA 11 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`280215` → `280501`（共 12 窗）
+- **对比窗口**：`280230` → `280515`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
@@ -10,12 +10,12 @@
 | 2026-12-28 07:00 | 骑士 vs 奇才 | 78.5% / 21.5% | -10 | 228 | 客B2B 伤病主2/客5 |
 | 2026-12-28 07:00 | 魔术 vs 雄鹿 | 75.4% / 24.6% | -8.5 | 221.5 | 主B2B 伤病主5/客4 |
 | 2026-12-28 07:00 | 国王 vs 爵士 | 42.6% / 57.4% | +2.5 | 234.5 | 客B2B 伤病主3/客0 |
-| 2026-12-28 08:00 | 马刺 vs 老鹰 | 61.3% / 38.7% | -4 | 218.5 | 客B2B 伤病主5/客5 🔥变盘 |
-| 2026-12-28 08:00 | 活塞 vs 开拓者 | 52.7% / 47.3% | -1.5 | 218.5 | 主B2B 客B2B 伤病主5/客4 🔥变盘 |
-| 2026-12-28 09:00 | 掘金 vs 步行者 | 83.3% / 16.7% | -12 | 232 | 客B2B 伤病主4/客5 🔥变盘 |
+| 2026-12-28 08:00 | 马刺 vs 老鹰 | 61.1% / 38.9% | -4 | 218.5 | 客B2B 伤病主5/客5 🔥变盘 |
+| 2026-12-28 08:00 | 活塞 vs 开拓者 | 52.7% / 47.3% | -1.5 | 218.5 | 主B2B 客B2B 伤病主5/客4 |
+| 2026-12-28 09:00 | 掘金 vs 步行者 | 83.4% / 16.6% | -12 | 232 | 客B2B 伤病主4/客5 🔥变盘 |
 | 2026-12-28 09:30 | 勇士 vs 森林狼 | 48.7% / 51.3% | +1 | 230 | 伤病主5/客5 |
-| 2026-12-28 10:00 | 湖人 vs 灰熊 | 55.5% / 44.5% | -2.5 | 222.5 | 客B2B 伤病主2/客5 |
-| 2026-12-28 10:00 | 快船 vs 76人 | 21.7% / 78.3% | +9.5 | 221.5 | 主B2B 伤病主4/客2 |
+| 2026-12-28 10:00 | 湖人 vs 灰熊 | 55.4% / 44.6% | -2.5 | 222.5 | 客B2B 伤病主2/客5 |
+| 2026-12-28 10:00 | 快船 vs 76人 | 22.4% / 77.6% | +8.5 | 221 | 主B2B 伤病主4/客3 🔥变盘 🎯领防 |
 
 ### 1. 热火 vs 黄蜂（`2026-12-28 07:00`）
 - **战绩与攻防**：主队 东#3（20胜11负, 场均 117.4/117.2, L2） vs 客队 东#11（12胜18负, 场均 105.0/108.6, W3）
@@ -49,14 +49,13 @@
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jordan McLaughlin(Out,Illness)、Stephon Castle(Day-To-Day,Biceps Bruise)、Victor Wembanyama(Out,Ankle Sprain)、Maliq Brown(Day-To-Day,Lower Leg)、Jayden Quaintance(Out,Knee Surgery)
 - **客队官方伤病**：Corey Kispert(Out,Personal)、Aaron Wiggins(Out,Achilles Tendinitis)、Mouhamed Gueye(Out,Foot Fracture)、CJ McCollum(Out,Calf Strain)、Jalen Johnson(Out,Ankle Sprain)
-- **🔥 变盘雷达**：独赢客胜去水概率变化 +3.3%；让分主线变动 -5.5 → -4.0；总分主线变动 221.5 → 218.5
+- **🔥 变盘雷达**：独赢客胜去水概率变化 +3.2%；让分主线变动 -5.0 → -4.0；总分主线变动 221.5 → 218.5
 
 ### 7. 活塞 vs 开拓者（`2026-12-28 08:00`）
 - **战绩与攻防**：主队 东#5（18胜13负, 场均 111.4/108.3, W1） vs 客队 西#8（17胜14负, 场均 112.9/110.8, L3）
 - **⚡ 背靠背预警**：主队背靠背 客队背靠背
 - **主队官方伤病**：Taurean Prince(Out,Knee Surgery)、Tolu Smith(Day-To-Day,Knee Sprain)、John Collins(Out,Ankle Sprain)、Jalen Duren(Out,Hamstring)、Cade Cunningham(Out,Knee)
 - **客队官方伤病**：Robert Williams III(Out,Rest)、Damian Lillard(Out,Calf Soreness)、Vit Krejci(Out,Ankle)、Shaedon Sharpe(Out,Knee Surgery)
-- **🔥 变盘雷达**：让分主线变动 -2.5 → -1.5
 
 ### 8. 掘金 vs 步行者（`2026-12-28 09:00`）
 - **战绩与攻防**：主队 西#7（17胜12负, 场均 116.1/114.6, W3） vs 客队 东#9（14胜17负, 场均 113.9/112.7, W2）
@@ -74,10 +73,12 @@
 - **战绩与攻防**：主队 西#2（23胜8负, 场均 116.7/112.8, L2） vs 客队 西#4（22胜11负, 场均 115.7/108.5, W3）
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Cameron Carr(Day-To-Day,Hip Bruise)、Luka Doncic(Day-To-Day,Quadriceps Bruise)
-- **客队官方伤病**：Quinten Post(Out,Ankle Sprain)、Karim Lopez(Out,Hamstring Strain)、Lawson Lovering(Day-To-Day,Toe Sprain)、Ty Jerome(Out,Hamstring Strain)、GG Jackson(Out,Foot Surgery)
+- **客队官方伤病**：Scotty Pippen Jr.(Day-To-Day,Back Soreness)、Quinten Post(Out,Ankle Sprain)、Kris Murray(Day-To-Day,Back Soreness)、Karim Lopez(Out,Hamstring Strain)、Lawson Lovering(Day-To-Day,Toe Sprain)
 
 ### 11. 快船 vs 76人（`2026-12-28 10:00`）
 - **战绩与攻防**：主队 西#14（6胜24负, 场均 108.1/116.0, L1） vs 客队 东#2（20胜11负, 场均 110.8/112.1, W1）
 - **⚡ 背靠背预警**：主队背靠背 
 - **主队官方伤病**：Darius Garland(Day-To-Day,Ankle Sprain)、Isaiah Jackson(Out,Illness)、Bradley Beal(Out,Knee Inflammation)、Jordan Miller(Out,Shoulder Surgery)
-- **客队官方伤病**：Joel Embiid(Out,Ankle Sprain)、Ariel Hukporti(Out,Achilles Surgery)
+- **客队官方伤病**：LeBron James(Out,Back)、Joel Embiid(Out,Ankle Sprain)、Ariel Hukporti(Out,Achilles Surgery)
+- **🔥 变盘雷达**：让分主线变动 +9.5 → +8.5
+- **🎯 机构领防**：888Sport 领防主胜（赔率 3.5，去水 25.1%，高于均价 +2.7%）；Betway 领防客胜（赔率 1.222，去水 80.0%，高于均价 +2.4%）

@@ -1,22 +1,22 @@
 # 2026-12-28 NBA 12 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`272300` → `280145`（共 12 窗）
+- **对比窗口**：`272315` → `280200`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-28 04:30 | 火箭 vs 雷霆 | 92.3% / 7.6% | -17 | 219 | 伤病主1/客5 |
+| 2026-12-28 04:30 | 火箭 vs 雷霆 | 92.3% / 7.7% | -17 | 219 | 伤病主1/客5 |
 | 2026-12-28 07:00 | 热火 vs 黄蜂 | 78.4% / 21.6% | -9.5 | 216.5 | 客B2B 伤病主0/客4 🔥变盘 |
-| 2026-12-28 07:00 | 尼克斯 vs 篮网 | 83.0% / 17.0% | -11.5 | 212.5 | 客B2B 伤病主0/客1 🎯领防 |
-| 2026-12-28 07:00 | 骑士 vs 奇才 | 78.8% / 21.2% | -10.5 | 229 | 客B2B 伤病主2/客5 🔥变盘 |
-| 2026-12-28 07:00 | 魔术 vs 雄鹿 | 76.1% / 23.9% | -9 | 221 | 主B2B 伤病主5/客4 🔥变盘 |
+| 2026-12-28 07:00 | 尼克斯 vs 篮网 | 81.4% / 18.6% | -11.5 | 212.5 | 客B2B 伤病主0/客1 |
+| 2026-12-28 07:00 | 骑士 vs 奇才 | 78.4% / 21.6% | -10 | 229 | 客B2B 伤病主2/客5 🔥变盘 |
+| 2026-12-28 07:00 | 魔术 vs 雄鹿 | 75.9% / 24.1% | -9 | 221.5 | 主B2B 伤病主5/客4 |
 | 2026-12-28 07:00 | 国王 vs 爵士 | 43.6% / 56.4% | +2.5 | 235.5 | 客B2B 伤病主3/客0 |
-| 2026-12-28 08:00 | 马刺 vs 老鹰 | 67.5% / 32.6% | -5.5 | 221.5 | 客B2B 伤病主5/客5 |
+| 2026-12-28 08:00 | 马刺 vs 老鹰 | 67.6% / 32.4% | -5.5 | 221.5 | 客B2B 伤病主5/客5 |
 | 2026-12-28 08:00 | 活塞 vs 开拓者 | 55.6% / 44.4% | -2.5 | 218.5 | 主B2B 客B2B 伤病主4/客3 🔥变盘 |
-| 2026-12-28 09:00 | 掘金 vs 步行者 | 80.9% / 19.1% | -10.5 | 233 | 客B2B 伤病主4/客3 |
-| 2026-12-28 09:30 | 勇士 vs 森林狼 | 47.3% / 52.6% | +1.5 | 229.5 | 伤病主5/客5 🔥变盘 |
+| 2026-12-28 09:00 | 掘金 vs 步行者 | 80.9% / 19.1% | -11 | 233.5 | 客B2B 伤病主4/客3 🔥变盘 |
+| 2026-12-28 09:30 | 勇士 vs 森林狼 | 47.6% / 52.4% | +1.5 | 229.5 | 伤病主5/客5 |
 | 2026-12-28 10:00 | 湖人 vs 灰熊 | 55.5% / 44.5% | -2.5 | 221.5 | 客B2B 伤病主2/客5 |
-| 2026-12-28 10:00 | 快船 vs 76人 | 21.7% / 78.3% | +9.5 | 221.5 | 主B2B 伤病主4/客2 🔥变盘 |
+| 2026-12-28 10:00 | 快船 vs 76人 | 21.7% / 78.3% | +9.5 | 221 | 主B2B 伤病主4/客2 🔥变盘 |
 
 ### 1. 火箭 vs 雷霆（`2026-12-28 04:30`）
 - **战绩与攻防**：主队 西#3（22胜8负, 场均 118.2/109.0, W1） vs 客队 西#9（17胜14负, 场均 113.3/110.7, W2）
@@ -33,21 +33,19 @@
 - **战绩与攻防**：主队 东#7（15胜16负, 场均 108.6/106.8, L4） vs 客队 东#13（12胜19负, 场均 109.9/114.0, W1）
 - **⚡ 背靠背预警**：客队背靠背
 - **客队官方伤病**：Nolan Traore(Out,Hamstring Strain)
-- **🎯 机构领防**：Fonbet 领防主胜（赔率 1.15，去水 85.4%，高于均价 +2.3%）
 
 ### 4. 骑士 vs 奇才（`2026-12-28 07:00`）
 - **战绩与攻防**：主队 东#8（14胜17负, 场均 115.3/116.8, W3） vs 客队 东#14（12胜20负, 场均 109.3/115.0, W1）
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jaylon Tyson(Out,Ankle)、Nae'Qwan Tomlin(Out,Back)
-- **客队官方伤病**：Kyshawn George(Day-To-Day,Groin Soreness)、Anthony Davis(Day-To-Day,)、Tristan Vukcevic(Out,Hip Pinched Nerve)、Justin Champagnie(Out,Foot Not Specified)、Jamir Watkins(Out,Knee Surgery)
-- **🔥 变盘雷达**：独赢客胜去水概率变化 +4.2%；让分主线变动 -11.5 → -10.5
+- **客队官方伤病**：Tristan Vukcevic(Out,Hip Pinched Nerve)、Will Riley(Day-To-Day,Head)、Kyshawn George(Out,Groin Soreness)、Justin Champagnie(Out,Foot Not Specified)、Jamir Watkins(Out,Knee Surgery)
+- **🔥 变盘雷达**：独赢客胜去水概率变化 +4.6%；让分主线变动 -11.5 → -10.0
 
 ### 5. 魔术 vs 雄鹿（`2026-12-28 07:00`）
 - **战绩与攻防**：主队 东#6（16胜14负, 场均 109.1/108.4, W1） vs 客队 东#15（5胜27负, 场均 109.2/119.9, L9）
 - **⚡ 背靠背预警**：主队背靠背 
 - **主队官方伤病**：Jase Richardson(Out,Concussion)、Kevin Porter Jr.(Day-To-Day,Hip Soreness)、Franz Wagner(Out,Ankle Sprain)、Paolo Banchero(Out,Ankle Sprain)、Goga Bitadze(Out,Pectoral Ruptured)
 - **客队官方伤病**：Kyle Kuzma(Out,Abdomen Soreness)、Ousmane Dieng(Out,Finger Fracture)、Jaime Jaquez Jr.(Out,Ankle Inflammation)、Myles Turner(Out,Knee Sprain)
-- **🔥 变盘雷达**：让分主线变动 -8.0 → -9.0
 
 ### 6. 国王 vs 爵士（`2026-12-28 07:00`）
 - **战绩与攻防**：主队 西#15（4胜25负, 场均 106.8/118.7, L3） vs 客队 西#12（8胜24负, 场均 111.4/117.3, L1）
@@ -72,12 +70,12 @@
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Spencer Jones(Out,Thumb Sprain)、Trevon Brazile(Out,Thumb Sprain)、Rui Hachimura(Day-To-Day,Illness)、DeMar DeRozan(Out,Personal)
 - **客队官方伤病**：Tyrese Haliburton(Out,Hamstring Strain)、Quenton Jackson(Out,Foot Fracture)、Ben Sheppard(Out,Knee)
+- **🔥 变盘雷达**：总分主线变动 232.0 → 233.5
 
 ### 10. 勇士 vs 森林狼（`2026-12-28 09:30`）
 - **战绩与攻防**：主队 西#10（15胜16负, 场均 113.1/113.8, L3） vs 客队 西#5（21胜11负, 场均 115.3/108.6, L1）
 - **主队官方伤病**：De'Anthony Melton(Out,Knee Soreness)、Stephen Curry(Day-To-Day,Elbow)、Moses Moody(Out,Knee Surgery)、Jimmy Butler III(Out,Knee Surgery)、Kristaps Porzingis(Out,Illness)
 - **客队官方伤病**：Terrence Shannon Jr.(Out,Wrist Bruise)、Bones Hyland(Out,Ankle Sprain)、Donte DiVincenzo(Out,Achilles)、Jonathan Kuminga(Day-To-Day,Foot)、Jaylen Clark(Out,Hamstring Strain)
-- **🔥 变盘雷达**：总分主线变动 227.0 → 229.5
 
 ### 11. 湖人 vs 灰熊（`2026-12-28 10:00`）
 - **战绩与攻防**：主队 西#2（23胜8负, 场均 116.7/112.8, L2） vs 客队 西#4（22胜11负, 场均 115.7/108.5, W3）

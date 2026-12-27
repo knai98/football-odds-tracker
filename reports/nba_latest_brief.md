@@ -1,20 +1,21 @@
 # 2026-12-27 NBA 5 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`270500` → `270745`（共 12 窗）
+- **对比窗口**：`270515` → `270800`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-27 08:00 | 魔术 vs 猛龙 | 62.5% / 37.5% | -4 | 216 | 伤病主5/客4 🎯领防 |
+| 2026-12-27 08:00 | 魔术 vs 猛龙 | 62.5% / 37.5% | -4.5 | 216 | 伤病主5/客4 🔥变盘 🎯领防 |
 | 2026-12-27 09:00 | 公牛 vs 活塞 | 36.7% / 63.3% | +4.5 | 225.5 | 伤病主0/客3 |
-| 2026-12-27 09:00 | 独行侠 vs 太阳 | 57.1% / 42.9% | -2.5 | 220.5 | 伤病主0/客4 |
+| 2026-12-27 09:00 | 独行侠 vs 太阳 | 57.4% / 42.6% | -2.5 | 220.5 | 伤病主0/客4 |
 | 2026-12-27 11:30 | 快船 vs 灰熊 | 22.1% / 77.8% | +9.5 | 222 | 伤病主4/客5 🎯领防 |
-| 2026-12-28 04:30 | 火箭 vs 雷霆 | 89.7% / 10.3% | -14.5 | 217.5 | 伤病主1/客5 🎯领防 |
+| 2026-12-28 04:30 | 火箭 vs 雷霆 | 89.6% / 10.4% | -15 | 217.5 | 伤病主1/客5 |
 
 ### 1. 魔术 vs 猛龙（`2026-12-27 08:00`）
 - **战绩与攻防**：主队 东#6（15胜14负, 场均 109.6/109.2, L1） vs 客队 东#11（12胜18负, 场均 111.3/112.4, L2）
 - **主队官方伤病**：Jase Richardson(Out,Concussion)、Franz Wagner(Out,Ankle Sprain)、Paolo Banchero(Out,Ankle Sprain)、Goga Bitadze(Out,Pectoral Ruptured)、Noah Penda(Out,Hamstring Strain)
 - **客队官方伤病**：Jamison Battle(Out,Ankle)、Trayce Jackson-Davis(Out,Ankle Sprain)、Scottie Barnes(Out,Knee)、Kawhi Leonard(Out,Knee Surgery)
+- **🔥 变盘雷达**：让分主线变动 -3.5 → -4.5
 - **🎯 机构领防**：Betano 领防主胜（赔率 1.47，去水 65.0%，高于均价 +2.4%）
 
 ### 2. 公牛 vs 活塞（`2026-12-27 09:00`）
@@ -35,4 +36,3 @@
 - **战绩与攻防**：主队 西#3（22胜8负, 场均 118.2/109.0, W1） vs 客队 西#9（17胜14负, 场均 113.3/110.7, W2）
 - **主队官方伤病**：Jabari Smith Jr.(Day-To-Day,Ankle Sprain)
 - **客队官方伤病**：Isaiah Hartenstein(Out,Back Soreness)、Jaylin Williams(Out,Illness)、Alex Caruso(Out,Ankle Soreness)、Shai Gilgeous-Alexander(Out,Ankle Sprain)、Ajay Mitchell(Out,Knee)
-- **🎯 机构领防**：Novibet 领防主胜（赔率 1.07，去水 92.0%，高于均价 +2.4%）

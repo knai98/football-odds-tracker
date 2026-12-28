@@ -1,11 +1,11 @@
 # 2026-12-29 NBA 6 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`290345` → `290701`（共 12 窗）
+- **对比窗口**：`290401` → `290715`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-29 08:30 | 猛龙 vs 鹈鹕 | 62.2% / 37.8% | -4 | 222.5 | 伤病主5/客0 |
+| 2026-12-29 08:30 | 猛龙 vs 鹈鹕 | 62.1% / 37.9% | -4 | 222.5 | 伤病主5/客0 |
 | 2026-12-29 09:00 | 凯尔特人 vs 骑士 | 78.6% / 21.3% | -10 | 222.5 | 客B2B 🎯领防 |
 | 2026-12-29 10:00 | 太阳 vs 勇士 | 77.2% / 22.8% | -9.5 | 219.5 | 客B2B 伤病主3/客5 |
 | 2026-12-29 11:30 | 掘金 vs 森林狼 | 68.7% / 31.3% | -6 | 229.5 | 主B2B 客B2B 🎯领防 |
@@ -34,7 +34,7 @@
 
 ### 5. 老鹰 vs 公牛（`2026-12-30 08:00`）
 - **战绩与攻防**：主队 东#5（18胜13负, 场均 113.4/112.1, L2） vs 客队 东#10（13胜18负, 场均 115.5/118.7, L1）
-- **主队官方伤病**：Jalen Johnson(Out,Ankle Sprain)、Corey Kispert(Day-To-Day,Personal)、CJ McCollum(Out,Calf Strain)、Mouhamed Gueye(Out,Foot Fracture)、Aaron Wiggins(Out,Achilles Tendinitis)
+- **主队官方伤病**：Mouhamed Gueye(Out,Foot Fracture)、Aaron Wiggins(Out,Achilles Tendinitis)、Jalen Johnson(Out,Ankle Sprain)、Corey Kispert(Day-To-Day,Personal)、CJ McCollum(Out,Calf Strain)
 - **客队官方伤病**：Nic Claxton(Day-To-Day,Foot)、Jalen Smith(Out,Calf Strain)
 
 ### 6. 开拓者 vs 篮网（`2026-12-30 11:00`）

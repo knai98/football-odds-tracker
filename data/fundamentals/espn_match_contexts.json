@@ -1743,20 +1743,20 @@
     "updated_at_cst": "2026-12-28 18:01:15"
   },
   "401892112": {
-    "state": "pre",
+    "state": "in",
     "venue": "Melbourne Rectangular Stadium",
     "teams": {
       "home": {
         "team_id": "5328",
         "team_name": "Melbourne Victory",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "8352",
         "team_name": "Wellington Phoenix",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 2,
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -1773,22 +1773,78 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-4-2",
+        "starters": [
+          "#25 Jack Duncan(G)",
+          "#5 Brendan Hamill(CD-L)",
+          "#4 Philipp Ziereis(CD-R)",
+          "#3 Jason Davidson(LB)",
+          "#16 Joshua Inserra(RB)",
+          "#22 Xavier Stella(CM-L)",
+          "#8 Jordi Valadon(CM-R)",
+          "#23 Keegan Jelacic(LM)",
+          "#11 Clarismario Rodrigues(RM)",
+          "#21 Guillermo May(CF-L)",
+          "#10 Denis Genreau(CF-R)"
+        ],
+        "bench": [
+          "#19 Oliver Dragicevic(SUB)",
+          "#15 Tom Lockyer(SUB)",
+          "#44 Charles Nduka(SUB)",
+          "#29 Michael Ghossaini(SUB)",
+          "#1 Jack Warshawsky(SUB)",
+          "#26 Jack(SUB)",
+          "#36 Harrison Shillington(SUB)"
+        ],
+        "bench_count": 7,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-4-2",
+        "starters": [
+          "#13 Henry Gray(G)",
+          "#18 Lukas Kelly-Heald(CD-L)",
+          "#28 Bill Tuiloma(CD-R)",
+          "#23 James McGarry(LB)",
+          "#27 Matthew Sheridan(RB)",
+          "#14 Alex Rufer(CM-L)",
+          "#8 Max Anderson(CM-R)",
+          "#25 Kazuki Nagasawa(LM)",
+          "#7 Bryce Duke(RM)",
+          "#9 Rafael Durán(CF-L)",
+          "#99 Corban Piper(CF-R)"
+        ],
+        "bench": [
+          "#24 Xuan Loke(SUB)",
+          "#11 Riley Bidois(SUB)",
+          "#35 Luke James Mitchell(SUB)",
+          "#40 Eamonn Mccarron(SUB)",
+          "#34 Dylan Richard Gardiner(SUB)",
+          "#17 Nathan Walker(SUB)",
+          "#5 Walter Scott(SUB)"
+        ],
+        "bench_count": 7,
+        "short_bench_warning": false
       }
     },
-    "red_cards": [],
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 13,
+        "player": "Goal! Melbourne Victory 0, Wellington Phoenix 2. Bryce Duke (Wellington Phoenix) converts the penalty with a right footed shot to the high centre of the goal."
+      }
+    ],
     "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "away_red_cards": 1,
+    "earliest_red_minute": 13,
+    "is_early_red_tainted": true,
     "espn_event_id": "401892112",
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-29 16:45",
-    "updated_at_cst": "2026-12-29 15:01:19"
+    "updated_at_cst": "2026-12-29 17:01:13"
   },
   "401879190": {
     "state": "pre",
@@ -1836,7 +1892,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-30 03:30",
-    "updated_at_cst": "2026-12-29 15:01:19"
+    "updated_at_cst": "2026-12-29 17:01:13"
   },
   "401879186": {
     "state": "pre",
@@ -1884,7 +1940,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-30 03:30",
-    "updated_at_cst": "2026-12-29 15:01:19"
+    "updated_at_cst": "2026-12-29 17:01:13"
   },
   "401879192": {
     "state": "pre",
@@ -1932,7 +1988,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-30 04:15",
-    "updated_at_cst": "2026-12-29 15:01:19"
+    "updated_at_cst": "2026-12-29 17:01:13"
   },
   "401892111": {
     "state": "pre",
@@ -1980,6 +2036,342 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-30 16:40",
-    "updated_at_cst": "2026-12-29 15:01:19"
+    "updated_at_cst": "2026-12-29 17:01:13"
+  },
+  "401878730": {
+    "state": "pre",
+    "venue": "Coventry Building Society Arena",
+    "teams": {
+      "home": {
+        "team_id": "388",
+        "team_name": "Coventry City",
+        "ht_score": null,
+        "ft_score": null
+      },
+      "away": {
+        "team_id": "337",
+        "team_name": "Brentford",
+        "ht_score": null,
+        "ft_score": null
+      }
+    },
+    "form_and_rest": {
+      "home": {
+        "form_str": "W-L-L-D-L",
+        "rest_days": 3.2,
+        "prev_was_cup_or_ continental": false
+      },
+      "away": {
+        "form_str": "D-D-W-L-D",
+        "rest_days": 4.2,
+        "prev_was_cup_or_ continental": false
+      }
+    },
+    "lineups": {
+      "home": {
+        "confirmed": false
+      },
+      "away": {
+        "confirmed": false
+      }
+    },
+    "red_cards": [],
+    "home_red_cards": 0,
+    "away_red_cards": 0,
+    "earliest_red_minute": null,
+    "is_early_red_tainted": false,
+    "espn_event_id": "401878730",
+    "league_slug": "eng.1",
+    "league_name": "英超",
+    "kickoff_cst": "2026-12-31 03:30",
+    "updated_at_cst": "2026-12-29 17:01:13"
+  },
+  "401879193": {
+    "state": "pre",
+    "venue": "Selhurst Park",
+    "teams": {
+      "home": {
+        "team_id": "384",
+        "team_name": "Crystal Palace",
+        "ht_score": null,
+        "ft_score": null
+      },
+      "away": {
+        "team_id": "349",
+        "team_name": "AFC Bournemouth",
+        "ht_score": null,
+        "ft_score": null
+      }
+    },
+    "form_and_rest": {
+      "home": {
+        "form_str": "D-W-W-D-D",
+        "rest_days": 3.0,
+        "prev_was_cup_or_ continental": true
+      },
+      "away": {
+        "form_str": "L-L-L-D-L",
+        "rest_days": 4.2,
+        "prev_was_cup_or_ continental": true
+      }
+    },
+    "lineups": {
+      "home": {
+        "confirmed": false
+      },
+      "away": {
+        "confirmed": false
+      }
+    },
+    "red_cards": [],
+    "home_red_cards": 0,
+    "away_red_cards": 0,
+    "earliest_red_minute": null,
+    "is_early_red_tainted": false,
+    "espn_event_id": "401879193",
+    "league_slug": "eng.1",
+    "league_name": "英超",
+    "kickoff_cst": "2026-12-31 03:30",
+    "updated_at_cst": "2026-12-29 17:01:13"
+  },
+  "401879191": {
+    "state": "pre",
+    "venue": "Craven Cottage",
+    "teams": {
+      "home": {
+        "team_id": "370",
+        "team_name": "Fulham",
+        "ht_score": null,
+        "ft_score": null
+      },
+      "away": {
+        "team_id": "359",
+        "team_name": "Arsenal",
+        "ht_score": null,
+        "ft_score": null
+      }
+    },
+    "form_and_rest": {
+      "home": {
+        "form_str": "D-D-L-L-L",
+        "rest_days": 4.2,
+        "prev_was_cup_or_ continental": false
+      },
+      "away": {
+        "form_str": "D-L-W-W-D",
+        "rest_days": 3.0,
+        "prev_was_cup_or_ continental": true
+      }
+    },
+    "lineups": {
+      "home": {
+        "confirmed": false
+      },
+      "away": {
+        "confirmed": false
+      }
+    },
+    "red_cards": [],
+    "home_red_cards": 0,
+    "away_red_cards": 0,
+    "earliest_red_minute": null,
+    "is_early_red_tainted": false,
+    "espn_event_id": "401879191",
+    "league_slug": "eng.1",
+    "league_name": "英超",
+    "kickoff_cst": "2026-12-31 03:30",
+    "updated_at_cst": "2026-12-29 17:01:13"
+  },
+  "401879188": {
+    "state": "pre",
+    "venue": "Old Trafford",
+    "teams": {
+      "home": {
+        "team_id": "360",
+        "team_name": "Manchester United",
+        "ht_score": null,
+        "ft_score": null
+      },
+      "away": {
+        "team_id": "366",
+        "team_name": "Sunderland",
+        "ht_score": null,
+        "ft_score": null
+      }
+    },
+    "form_and_rest": {
+      "home": {
+        "form_str": "W-D-L-L-W",
+        "rest_days": 3.1,
+        "prev_was_cup_or_ continental": true
+      },
+      "away": {
+        "form_str": "L-D-L-D-W",
+        "rest_days": 4.2,
+        "prev_was_cup_or_ continental": true
+      }
+    },
+    "lineups": {
+      "home": {
+        "confirmed": false
+      },
+      "away": {
+        "confirmed": false
+      }
+    },
+    "red_cards": [],
+    "home_red_cards": 0,
+    "away_red_cards": 0,
+    "earliest_red_minute": null,
+    "is_early_red_tainted": false,
+    "espn_event_id": "401879188",
+    "league_slug": "eng.1",
+    "league_name": "英超",
+    "kickoff_cst": "2026-12-31 03:30",
+    "updated_at_cst": "2026-12-29 17:01:13"
+  },
+  "401879187": {
+    "state": "pre",
+    "venue": "St. James' Park",
+    "teams": {
+      "home": {
+        "team_id": "361",
+        "team_name": "Newcastle United",
+        "ht_score": null,
+        "ft_score": null
+      },
+      "away": {
+        "team_id": "393",
+        "team_name": "Nottingham Forest",
+        "ht_score": null,
+        "ft_score": null
+      }
+    },
+    "form_and_rest": {
+      "home": {
+        "form_str": "W-L-W-W-L",
+        "rest_days": 4.0,
+        "prev_was_cup_or_ continental": false
+      },
+      "away": {
+        "form_str": "D-D-D-W-L",
+        "rest_days": 3.1,
+        "prev_was_cup_or_ continental": false
+      }
+    },
+    "lineups": {
+      "home": {
+        "confirmed": false
+      },
+      "away": {
+        "confirmed": false
+      }
+    },
+    "red_cards": [],
+    "home_red_cards": 0,
+    "away_red_cards": 0,
+    "earliest_red_minute": null,
+    "is_early_red_tainted": false,
+    "espn_event_id": "401879187",
+    "league_slug": "eng.1",
+    "league_name": "英超",
+    "kickoff_cst": "2026-12-31 03:30",
+    "updated_at_cst": "2026-12-29 17:01:13"
+  },
+  "401879194": {
+    "state": "pre",
+    "venue": "Villa Park",
+    "teams": {
+      "home": {
+        "team_id": "362",
+        "team_name": "Aston Villa",
+        "ht_score": null,
+        "ft_score": null
+      },
+      "away": {
+        "team_id": "364",
+        "team_name": "Liverpool",
+        "ht_score": null,
+        "ft_score": null
+      }
+    },
+    "form_and_rest": {
+      "home": {
+        "form_str": "D-D-W-W-W",
+        "rest_days": 4.3,
+        "prev_was_cup_or_ continental": true
+      },
+      "away": {
+        "form_str": "L-D-W-W-D",
+        "rest_days": 4.1,
+        "prev_was_cup_or_ continental": true
+      }
+    },
+    "lineups": {
+      "home": {
+        "confirmed": false
+      },
+      "away": {
+        "confirmed": false
+      }
+    },
+    "red_cards": [],
+    "home_red_cards": 0,
+    "away_red_cards": 0,
+    "earliest_red_minute": null,
+    "is_early_red_tainted": false,
+    "espn_event_id": "401879194",
+    "league_slug": "eng.1",
+    "league_name": "英超",
+    "kickoff_cst": "2026-12-31 04:15",
+    "updated_at_cst": "2026-12-29 17:01:13"
+  },
+  "401879189": {
+    "state": "pre",
+    "venue": "Portman Road",
+    "teams": {
+      "home": {
+        "team_id": "373",
+        "team_name": "Ipswich Town",
+        "ht_score": null,
+        "ft_score": null
+      },
+      "away": {
+        "team_id": "363",
+        "team_name": "Chelsea",
+        "ht_score": null,
+        "ft_score": null
+      }
+    },
+    "form_and_rest": {
+      "home": {
+        "form_str": "L-L-L-L-D",
+        "rest_days": 4.2,
+        "prev_was_cup_or_ continental": false
+      },
+      "away": {
+        "form_str": "W-W-D-L-W",
+        "rest_days": 3.3,
+        "prev_was_cup_or_ continental": false
+      }
+    },
+    "lineups": {
+      "home": {
+        "confirmed": false
+      },
+      "away": {
+        "confirmed": false
+      }
+    },
+    "red_cards": [],
+    "home_red_cards": 0,
+    "away_red_cards": 0,
+    "earliest_red_minute": null,
+    "is_early_red_tainted": false,
+    "espn_event_id": "401879189",
+    "league_slug": "eng.1",
+    "league_name": "英超",
+    "kickoff_cst": "2026-12-31 04:15",
+    "updated_at_cst": "2026-12-29 17:01:13"
   }
 }

@@ -1,14 +1,16 @@
-# 2026-12-30 NBA 5 场实时盘口、伤病与背靠背整理稿
+# 2026-12-30 NBA 7 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`300930` → `301301`（共 12 窗）
+- **对比窗口**：`300945` → `301330`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
 | 2026-12-31 08:00 | 活塞 vs 鹈鹕 | 78.0% / 22.0% | -9 | 220.5 | 伤病主5/客1 |
-| 2026-12-31 08:30 | 猛龙 vs 奇才 | 74.4% / 25.6% | -8 | 220.5 | 伤病主5/客5 |
+| 2026-12-31 08:30 | 猛龙 vs 奇才 | 73.8% / 26.2% | -8 | 220.5 | 伤病主5/客5 |
 | 2026-12-31 09:00 | 公牛 vs 凯尔特人 | 15.8% / 84.2% | +11.5 | 225.5 | 主B2B 伤病主1/客1 |
-| 2026-12-31 10:00 | 爵士 vs 尼克斯 | 35.2% / 64.8% | +5 | 226.5 | 伤病主3/客4 |
+| 2026-12-31 10:00 | 爵士 vs 尼克斯 | 35.1% / 64.9% | +5 | 226.5 | 伤病主3/客4 |
+| 2026-12-31 10:00 | 太阳 vs 76人 | 61.0% / 39.0% | -4.5 | 218.5 | 客B2B 伤病主3/客2 |
+| 2026-12-31 11:00 | 勇士 vs 火箭 | 29.1% / 70.9% | +6.5 | 218.5 | 客B2B 伤病主5/客1 🎯领防 |
 | 2027-01-02 09:00 | 雄鹿 vs 76人 | 14.3% / 85.7% | +11.5 | 223.5 | 主B2B 伤病主4/客2 |
 
 ### 1. 活塞 vs 鹈鹕（`2026-12-31 08:00`）
@@ -32,8 +34,21 @@
 - **主队官方伤病**：Jusuf Nurkic(Out,Foot)、Josh Green(Out,Ankle Sprain)、Darryn Peterson(Out,Groin Strain)
 - **客队官方伤病**：Landry Shamet(Day-To-Day,Calf Strain)、Miles McBride(Out,Groin)、Tyler Nickel(Day-To-Day,Hamstring)、Mohamed Diawara(Out,Calf Strain)
 
-### 5. 雄鹿 vs 76人（`2027-01-02 09:00`）
-- **战绩与攻防**：主队 东#15（5胜29负, 场均 108.5/119.6, L11） vs 客队 东#2（21胜11负, 场均 111.0/112.3, W2）
+### 5. 太阳 vs 76人（`2026-12-31 10:00`）
+- **战绩与攻防**：主队 西#10（16胜16负, 场均 111.9/113.5, W1） vs 客队 东#2（22胜11负, 场均 111.5/111.4, W3）
+- **⚡ 背靠背预警**：客队背靠背
+- **主队官方伤病**：Dillon Brooks(Out,Knee Strain)、Koa Peat(Out,Ankle)、Mark Williams(Out,Shoulder Surgery)
+- **客队官方伤病**：Jaylen Brown(Out,Hamstring)、Ariel Hukporti(Out,Achilles Surgery)
+
+### 6. 勇士 vs 火箭（`2026-12-31 11:00`）
+- **战绩与攻防**：主队 西#11（16胜17负, 场均 112.6/113.4, L1） vs 客队 西#3（22胜9负, 场均 117.7/109.4, L1）
+- **⚡ 背靠背预警**：客队背靠背
+- **主队官方伤病**：Will Richard(Day-To-Day,Back)、De'Anthony Melton(Out,Knee Soreness)、Stephen Curry(Out,Knee Bruise)、Anthony Davis(Out,Not Injury Related)、Jimmy Butler III(Out,Knee Surgery)
+- **客队官方伤病**：Tari Eason(Out,Thigh)
+- **🎯 机构领防**：Betway 领防主胜（赔率 2.85，去水 32.0%，高于均价 +2.9%）
+
+### 7. 雄鹿 vs 76人（`2027-01-02 09:00`）
+- **战绩与攻防**：主队 东#15（5胜29负, 场均 108.5/119.6, L11） vs 客队 东#2（22胜11负, 场均 111.5/111.4, W3）
 - **⚡ 背靠背预警**：主队背靠背 
 - **主队官方伤病**：Ryan Rollins(Day-To-Day,Back)、Kyle Kuzma(Day-To-Day,Abdomen Soreness)、Jaime Jaquez Jr.(Out,Ankle Inflammation)、Myles Turner(Out,Knee Sprain)
 - **客队官方伤病**：Jaylen Brown(Out,Hamstring)、Ariel Hukporti(Out,Achilles Surgery)

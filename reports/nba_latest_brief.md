@@ -1,14 +1,14 @@
 # 2026-12-31 NBA 9 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`310415` → `310701`（共 12 窗）
+- **对比窗口**：`310430` → `310715`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2026-12-31 08:00 | 活塞 vs 鹈鹕 | 82.0% / 18.0% | -10.5 | 216.5 | 伤病主5/客2 🔥变盘 |
-| 2026-12-31 08:30 | 猛龙 vs 奇才 | 73.5% / 26.5% | -8.5 | 218 | 伤病主5/客5 |
-| 2026-12-31 09:00 | 公牛 vs 凯尔特人 | 15.4% / 84.6% | +12.5 | 226.5 | 主B2B 伤病主0/客1 🎯领防 |
-| 2026-12-31 10:00 | 爵士 vs 尼克斯 | 34.2% / 65.8% | +5 | 224.5 | 伤病主4/客3 |
+| 2026-12-31 08:00 | 活塞 vs 鹈鹕 | 81.6% / 18.4% | -11 | 216.5 | 伤病主5/客2 🔥变盘 |
+| 2026-12-31 08:30 | 猛龙 vs 奇才 | 73.4% / 26.6% | -8 | 217.5 | 伤病主4/客5 |
+| 2026-12-31 09:00 | 公牛 vs 凯尔特人 | 15.4% / 84.6% | +12.5 | 227 | 主B2B 伤病主0/客1 |
+| 2026-12-31 10:00 | 爵士 vs 尼克斯 | 34.1% / 65.9% | +5 | 224.5 | 伤病主4/客3 |
 | 2026-12-31 10:00 | 太阳 vs 76人 | 60.8% / 39.2% | -4 | 221.5 | 客B2B 伤病主3/客3 🎯领防 |
 | 2026-12-31 11:00 | 勇士 vs 火箭 | 37.3% / 62.7% | +4.5 | 220 | 客B2B 伤病主0/客5 🔥变盘 |
 | 2027-01-01 02:00 | 黄蜂 vs 马刺 | 35.2% / 64.8% | +5.5 | 216.5 | 伤病主2/客4 |
@@ -19,18 +19,17 @@
 - **战绩与攻防**：主队 东#5（19胜13负, 场均 111.2/107.9, W2） vs 客队 西#13（8胜26负, 场均 111.8/118.1, L8）
 - **主队官方伤病**：Ugonna Onyenso(Day-To-Day,Knee)、Tolu Smith(Day-To-Day,Knee Sprain)、John Collins(Out,Ankle Sprain)、Taurean Prince(Out,Knee Surgery)、Cade Cunningham(Out,Knee)
 - **客队官方伤病**：Michael Porter Jr.(Out,Illness)、Saddiq Bey(Out,Illness)
-- **🔥 变盘雷达**：独赢主胜去水概率变化 +3.3%；总分主线变动 218.0 → 216.5
+- **🔥 变盘雷达**：让分主线变动 -9.5 → -11.0；总分主线变动 218.0 → 216.5
 
 ### 2. 猛龙 vs 奇才（`2026-12-31 08:30`）
 - **战绩与攻防**：主队 东#11（13胜19负, 场均 110.3/111.3, W1） vs 客队 东#14（12胜21负, 场均 109.2/115.2, L1）
-- **主队官方伤病**：Nate Bittle(Day-To-Day,Lower Leg Inflammation)、Immanuel Quickley(Day-To-Day,Finger)、Scottie Barnes(Out,Knee)、Trayce Jackson-Davis(Out,Ankle Sprain)、Kawhi Leonard(Out,Knee Surgery)
+- **主队官方伤病**：Immanuel Quickley(Out,Finger)、Scottie Barnes(Out,Knee)、Trayce Jackson-Davis(Out,Ankle Sprain)、Kawhi Leonard(Out,Knee Surgery)
 - **客队官方伤病**：Draymond Green(Out,Not Injury Related)、Will Riley(Out,Head)、Kyshawn George(Out,Groin Soreness)、Felix Okpara(Day-To-Day,Foot)、Kristaps Porzingis(Out,Illness)
 
 ### 3. 公牛 vs 凯尔特人（`2026-12-31 09:00`）
 - **战绩与攻防**：主队 东#12（13胜19负, 场均 115.4/118.5, L2） vs 客队 东#1（24胜8负, 场均 114.8/104.4, W12）
 - **⚡ 背靠背预警**：主队背靠背 
 - **客队官方伤病**：Devin Carter(Out,Wrist Sprain)
-- **🎯 机构领防**：Novibet 领防客胜（赔率 1.13，去水 86.9%，高于均价 +2.3%）
 
 ### 4. 爵士 vs 尼克斯（`2026-12-31 10:00`）
 - **战绩与攻防**：主队 西#12（9胜24负, 场均 111.8/117.3, W1） vs 客队 东#7（16胜16负, 场均 108.8/106.8, W1）

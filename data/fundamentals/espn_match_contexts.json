@@ -2053,8 +2053,8 @@
       "away": {
         "team_id": "337",
         "team_name": "Brentford",
-        "ht_score": 1,
-        "ft_score": 1
+        "ht_score": 2,
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -2131,16 +2131,27 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
-    "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 45,
+        "player": "Goal! Coventry City 1, Brentford 2. Igor Thiago (Brentford) converts the penalty with a right footed shot to the centre of the goal."
+      },
+      {
+        "side": "home",
+        "minute": 66,
+        "player": "Frank Onyeka"
+      }
+    ],
+    "home_red_cards": 1,
+    "away_red_cards": 1,
+    "earliest_red_minute": 45,
+    "is_early_red_tainted": true,
     "espn_event_id": "401878730",
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-31 03:30",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   },
   "401879193": {
     "state": "in",
@@ -2242,7 +2253,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-31 03:30",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   },
   "401879191": {
     "state": "in",
@@ -2257,8 +2268,8 @@
       "away": {
         "team_id": "359",
         "team_name": "Arsenal",
-        "ht_score": 1,
-        "ft_score": 1
+        "ht_score": 2,
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -2344,7 +2355,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-31 03:30",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   },
   "401879188": {
     "state": "in",
@@ -2354,7 +2365,7 @@
         "team_id": "360",
         "team_name": "Manchester United",
         "ht_score": 1,
-        "ft_score": 1
+        "ft_score": 2
       },
       "away": {
         "team_id": "366",
@@ -2446,7 +2457,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-31 03:30",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   },
   "401879187": {
     "state": "in",
@@ -2462,7 +2473,7 @@
         "team_id": "393",
         "team_name": "Nottingham Forest",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 2
       }
     },
     "form_and_rest": {
@@ -2548,23 +2559,23 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-31 03:30",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   },
   "401879194": {
-    "state": "pre",
+    "state": "in",
     "venue": "Villa Park",
     "teams": {
       "home": {
         "team_id": "362",
         "team_name": "Aston Villa",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 2,
+        "ft_score": 2
       },
       "away": {
         "team_id": "364",
         "team_name": "Liverpool",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       }
     },
     "form_and_rest": {
@@ -2585,16 +2596,16 @@
         "formation": "4-2-3-1",
         "starters": [
           "#1 Zion Suzuki(G)",
-          "#14 Pau Torres(D)",
-          "#5 Tyrone Mings(D)",
-          "#22 Ian Maatsen(D)",
-          "#2 Matty Cash(D)",
-          "#7 John McGinn(M)",
-          "#19 Ibrahim Mbaye(M)",
-          "#4 Taylor Harwood-Bellis(M)",
-          "#8 Boubacar Kamara(M)",
-          "#44 Johan Manzambi(M)",
-          "#11 Nicolas Jackson(F)"
+          "#14 Pau Torres(CD-L)",
+          "#5 Tyrone Mings(CD-R)",
+          "#22 Ian Maatsen(LB)",
+          "#4 Taylor Harwood-Bellis(RB)",
+          "#44 Johan Manzambi(AM)",
+          "#8 Boubacar Kamara(LM)",
+          "#7 John McGinn(RM)",
+          "#11 Nicolas Jackson(F)",
+          "#19 Ibrahim Mbaye(AM-L)",
+          "#2 Matty Cash(AM-R)"
         ],
         "bench": [
           "#47 Alysson(SUB)",
@@ -2615,16 +2626,16 @@
         "formation": "4-2-3-1",
         "starters": [
           "#1 Alisson Becker(G)",
-          "#5 Jérémy Jacquet(D)",
-          "#33 Ronald Araujo(D)",
-          "#30 Jeremie Frimpong(D)",
-          "#21 Kostas Tsimikas(D)",
-          "#10 Alexis Mac Allister(M)",
-          "#42 Trey Nyoni(M)",
-          "#7 Florian Wirtz(M)",
-          "#29 Bradley Barcola(M)",
-          "#8 Dominik Szoboszlai(M)",
-          "#9 Alexander Isak(F)"
+          "#5 Jérémy Jacquet(CD-L)",
+          "#33 Ronald Araujo(CD-R)",
+          "#21 Kostas Tsimikas(LB)",
+          "#8 Dominik Szoboszlai(RB)",
+          "#7 Florian Wirtz(AM)",
+          "#10 Alexis Mac Allister(LM)",
+          "#42 Trey Nyoni(RM)",
+          "#9 Alexander Isak(F)",
+          "#29 Bradley Barcola(AM-L)",
+          "#30 Jeremie Frimpong(AM-R)"
         ],
         "bench": [
           "#79 Will Wright(SUB)",
@@ -2641,32 +2652,43 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
-    "home_red_cards": 0,
+    "red_cards": [
+      {
+        "side": "home",
+        "minute": 26,
+        "player": "Goal! Aston Villa 2, Liverpool 0. John McGinn (Aston Villa) converts the penalty with a left footed shot to the top left corner."
+      },
+      {
+        "side": "home",
+        "minute": 40,
+        "player": "Tyrone Mings"
+      }
+    ],
+    "home_red_cards": 2,
     "away_red_cards": 0,
-    "earliest_red_minute": null,
-    "is_early_red_tainted": false,
+    "earliest_red_minute": 26,
+    "is_early_red_tainted": true,
     "espn_event_id": "401879194",
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-31 04:15",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   },
   "401879189": {
-    "state": "pre",
+    "state": "in",
     "venue": "Portman Road",
     "teams": {
       "home": {
         "team_id": "373",
         "team_name": "Ipswich Town",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 0,
+        "ft_score": 0
       },
       "away": {
         "team_id": "363",
         "team_name": "Chelsea",
-        "ht_score": null,
-        "ft_score": null
+        "ht_score": 1,
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -2687,16 +2709,16 @@
         "formation": "4-2-3-1",
         "starters": [
           "#28 Christian Walton(G)",
-          "#26 Dara O'Shea(D)",
-          "#6 Issa Diop(D)",
-          "#42 Abdoul Ouattara(D)",
-          "#3 Leif Davis(D)",
-          "#47 Jack Clarke(M)",
-          "#38 Daizen Maeda(M)",
-          "#10 Julio Enciso(M)",
-          "#23 Sasa Lukic(M)",
-          "#5 Azor Matusiwa(M)",
-          "#29 Chuba Akpom(F)"
+          "#26 Dara O'Shea(CD-L)",
+          "#6 Issa Diop(CD-R)",
+          "#3 Leif Davis(LB)",
+          "#42 Abdoul Ouattara(RB)",
+          "#10 Julio Enciso(AM)",
+          "#23 Sasa Lukic(LM)",
+          "#5 Azor Matusiwa(RM)",
+          "#29 Chuba Akpom(F)",
+          "#47 Jack Clarke(AM-L)",
+          "#38 Daizen Maeda(AM-R)"
         ],
         "bench": [
           "#9 Zian Flemming(SUB)",
@@ -2717,16 +2739,16 @@
         "formation": "4-2-3-1",
         "starters": [
           "#1 Emiliano Martínez(G)",
-          "#27 Malo Gusto(D)",
-          "#29 Pep Chavarría(D)",
-          "#6 Levi Colwill(D)",
-          "#5 Maxence Lacroix(D)",
-          "#45 Romeo Lavia(M)",
-          "#7 Pedro Neto(M)",
-          "#25 Moisés Caicedo(M)",
-          "#17 Morgan Rogers(M)",
-          "#10 Cole Palmer(M)",
-          "#62 Chizaram Ezenwata(F)"
+          "#6 Levi Colwill(CD-L)",
+          "#5 Maxence Lacroix(CD-R)",
+          "#29 Pep Chavarría(LB)",
+          "#27 Malo Gusto(RB)",
+          "#17 Morgan Rogers(AM)",
+          "#45 Romeo Lavia(LM)",
+          "#25 Moisés Caicedo(RM)",
+          "#62 Chizaram Ezenwata(F)",
+          "#7 Pedro Neto(AM-L)",
+          "#10 Cole Palmer(AM-R)"
         ],
         "bench": [
           "#3 Wesley Fofana(SUB)",
@@ -2752,7 +2774,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2026-12-31 04:15",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   },
   "401892110": {
     "state": "pre",
@@ -2800,7 +2822,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2026-12-31 16:00",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   },
   "401892109": {
     "state": "pre",
@@ -2848,7 +2870,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2027-01-01 12:00",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   },
   "401892108": {
     "state": "pre",
@@ -2896,6 +2918,6 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2027-01-01 16:00",
-    "updated_at_cst": "2026-12-31 04:01:19"
+    "updated_at_cst": "2026-12-31 05:01:14"
   }
 }

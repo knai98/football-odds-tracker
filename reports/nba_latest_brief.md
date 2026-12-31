@@ -1,30 +1,31 @@
 # 2026-12-31 NBA 10 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`312001` → `312301`（共 12 窗）
+- **对比窗口**：`312030` → `312315`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2027-01-01 02:00 | 黄蜂 vs 马刺 | 22.8% / 77.2% | +9 | 206.5 | 伤病主2/客4 |
-| 2027-01-01 04:00 | 步行者 vs 魔术 | 55.1% / 44.9% | -2 | 218 | 伤病主3/客5 |
+| 2027-01-01 02:00 | 黄蜂 vs 马刺 | 22.7% / 77.3% | +9 | 206.5 | 伤病主3/客4 |
+| 2027-01-01 04:00 | 步行者 vs 魔术 | 55.1% / 44.9% | -2 | 217.5 | 伤病主4/客5 🔥变盘 |
 | 2027-01-01 04:00 | 老鹰 vs 雄鹿 | 80.8% / 19.2% | -10.5 | 229 | 伤病主5/客4 |
 | 2027-01-01 04:00 | 骑士 vs 快船 | 83.1% / 16.9% | -11.5 | 229.5 | 伤病主2/客5 |
 | 2027-01-01 05:00 | 森林狼 vs 掘金 | 46.0% / 54.0% | +2 | 230.5 | 伤病主5/客4 |
 | 2027-01-01 07:00 | 国王 vs 篮网 | 34.9% / 65.1% | +5 | 225 | 伤病主5/客1 |
 | 2027-01-01 09:00 | 雷霆 vs 热火 | 55.4% / 44.6% | -2.5 | 228.5 | 伤病主5/客0 |
-| 2027-01-01 09:00 | 鹈鹕 vs 湖人 | 14.6% / 85.4% | +12 | 227 | 主B2B 伤病主2/客1 🎯领防 |
+| 2027-01-01 09:00 | 鹈鹕 vs 湖人 | 16.3% / 83.7% | +11.5 | 226.5 | 主B2B 伤病主2/客1 |
 | 2027-01-01 10:00 | 太阳 vs 尼克斯 | 44.1% / 55.9% | +2.5 | 214.5 | 主B2B 客B2B 伤病主3/客3 |
 | 2027-01-02 08:30 | 活塞 vs 魔术 | 59.0% / 41.0% | -3.5 | 211.5 | 客B2B 伤病主4/客5 |
 
 ### 1. 黄蜂 vs 马刺（`2027-01-01 02:00`）
 - **战绩与攻防**：主队 东#10（14胜18负, 场均 105.7/108.1, W5） vs 客队 西#1（29胜6负, 场均 115.6/104.9, W6）
-- **主队官方伤病**：Kon Knueppel(Out,Hamstring Strain)、Coby White(Out,Groin Strain)
+- **主队官方伤病**：Grant Williams(Out,Personal)、Kon Knueppel(Out,Hamstring Strain)、Coby White(Out,Groin Strain)
 - **客队官方伤病**：Jayden Quaintance(Out,Knee Surgery)、Keldon Johnson(Out,Hamstring Strain)、Maliq Brown(Day-To-Day,Lower Leg)、De'Aaron Fox(Out,Hamstring Strain)
 
 ### 2. 步行者 vs 魔术（`2027-01-01 04:00`）
 - **战绩与攻防**：主队 东#9（15胜18负, 场均 113.7/113.3, W1） vs 客队 东#6（17胜15负, 场均 108.3/107.7, L1）
-- **主队官方伤病**：Tyrese Haliburton(Out,Hamstring Strain)、Quenton Jackson(Out,Foot Fracture)、Ben Sheppard(Out,Knee)
+- **主队官方伤病**：T.J. McConnell(Day-To-Day,Hamstring)、Tyrese Haliburton(Out,Hamstring Strain)、Quenton Jackson(Out,Foot Fracture)、Ben Sheppard(Out,Knee)
 - **客队官方伤病**：Franz Wagner(Out,Ankle Sprain)、Noah Penda(Out,Hamstring Strain)、Jonathan Isaac(Out,Knee Not Specified)、Paolo Banchero(Out,Ankle Sprain)、Goga Bitadze(Out,Pectoral Ruptured)
+- **🔥 变盘雷达**：让分主线变动 -3.0 → -2.0
 
 ### 3. 老鹰 vs 雄鹿（`2027-01-01 04:00`）
 - **战绩与攻防**：主队 东#5（19胜13负, 场均 113.4/112.1, W1） vs 客队 东#15（5胜29负, 场均 108.5/119.6, L11）
@@ -55,7 +56,6 @@
 - **⚡ 背靠背预警**：主队背靠背 
 - **主队官方伤病**：Michael Porter Jr.(Day-To-Day,Illness)、Saddiq Bey(Day-To-Day,Illness)
 - **客队官方伤病**：Cameron Carr(Day-To-Day,Hip Bruise)
-- **🎯 机构领防**：Fonbet 领防主胜（赔率 4.9，去水 16.9%，高于均价 +2.3%）
 
 ### 9. 太阳 vs 尼克斯（`2027-01-01 10:00`）
 - **战绩与攻防**：主队 西#10（17胜16负, 场均 112.2/113.6, W2） vs 客队 东#7（17胜16负, 场均 109.0/106.9, W2）

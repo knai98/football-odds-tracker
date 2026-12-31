@@ -1,14 +1,14 @@
 # 2027-01-01 NBA 6 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`010315` → `010601`（共 12 窗）
+- **对比窗口**：`010330` → `010630`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2027-01-01 07:00 | 国王 vs 篮网 | 34.6% / 65.4% | +5.5 | 224.5 | 伤病主4/客1 🎯领防 |
-| 2027-01-01 09:00 | 雷霆 vs 热火 | 54.9% / 45.1% | -2 | 226 | 伤病主5/客1 |
+| 2027-01-01 07:00 | 国王 vs 篮网 | 34.5% / 65.5% | +5.5 | 224.5 | 伤病主4/客1 |
+| 2027-01-01 09:00 | 雷霆 vs 热火 | 54.8% / 45.2% | -2 | 226.5 | 伤病主5/客1 |
 | 2027-01-01 09:00 | 鹈鹕 vs 湖人 | 15.6% / 84.4% | +11.5 | 225.5 | 主B2B 伤病主4/客2 |
-| 2027-01-01 10:00 | 太阳 vs 尼克斯 | 53.8% / 46.2% | -1.5 | 212 | 主B2B 客B2B 伤病主3/客5 🔥变盘 |
+| 2027-01-01 10:00 | 太阳 vs 尼克斯 | 53.8% / 46.2% | -2 | 212 | 主B2B 客B2B 伤病主3/客5 🔥变盘 |
 | 2027-01-02 08:30 | 活塞 vs 魔术 | 59.0% / 41.0% | -3.5 | 211.5 | 客B2B 伤病主4/客5 |
 | 2027-01-02 09:00 | 雄鹿 vs 76人 | 14.3% / 85.7% | +11.5 | 223.5 | 主B2B 伤病主4/客4 |
 
@@ -16,7 +16,6 @@
 - **战绩与攻防**：主队 西#15（4胜27负, 场均 106.4/119.1, L5） vs 客队 东#13（12胜21负, 场均 110.1/114.6, L2）
 - **主队官方伤病**：De'Andre Hunter(Out,Hip Soreness)、Leaky Black(Out,Foot Soreness)、Gabe Vincent(Out,Knee)、Ben Simmons(Out,Achilles Surgery)
 - **客队官方伤病**：Nolan Traore(Out,Hamstring Strain)
-- **🎯 机构领防**：Betano 领防客胜（赔率 1.42，去水 67.6%，高于均价 +2.2%）
 
 ### 2. 雷霆 vs 热火（`2027-01-01 09:00`）
 - **战绩与攻防**：主队 西#8（19胜14负, 场均 113.5/110.2, W4） vs 客队 东#3（20胜13负, 场均 117.0/117.5, L4）
@@ -34,16 +33,16 @@
 - **⚡ 背靠背预警**：主队背靠背 客队背靠背
 - **主队官方伤病**：Koa Peat(Out,Ankle)、Dillon Brooks(Out,Knee Strain)、Mark Williams(Out,Shoulder Surgery)
 - **客队官方伤病**：Landry Shamet(Out,Calf)、Jalen Brunson(Day-To-Day,Neck)、OG Anunoby(Out,Toe)、Miles McBride(Out,Groin)、Mohamed Diawara(Out,Calf Strain)
-- **🔥 变盘雷达**：独赢主胜去水概率变化 +9.7%；让分主线变动 +2.5 → -1.5；总分主线变动 214.0 → 212.0
+- **🔥 变盘雷达**：独赢主胜去水概率变化 +9.6%；让分主线变动 +2.5 → -2.0；总分主线变动 214.0 → 212.0
 
 ### 5. 活塞 vs 魔术（`2027-01-02 08:30`）
-- **战绩与攻防**：主队 东#4（20胜13负, 场均 111.3/107.6, W3） vs 客队 东#6（17胜15负, 场均 108.3/107.7, L1）
+- **战绩与攻防**：主队 东#4（20胜13负, 场均 111.3/107.6, W3） vs 客队 东#6（18胜15负, 场均 109.1/107.8, W1）
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Ugonna Onyenso(Day-To-Day,Knee)、John Collins(Out,Ankle Sprain)、Taurean Prince(Out,Knee Surgery)、Cade Cunningham(Out,Knee)
 - **客队官方伤病**：Franz Wagner(Out,Ankle Sprain)、Noah Penda(Out,Hamstring Strain)、Jonathan Isaac(Out,Knee Not Specified)、Paolo Banchero(Out,Ankle Sprain)、Goga Bitadze(Out,Pectoral Ruptured)
 
 ### 6. 雄鹿 vs 76人（`2027-01-02 09:00`）
-- **战绩与攻防**：主队 东#15（5胜29负, 场均 108.5/119.6, L11） vs 客队 东#2（22胜12负, 场均 111.7/111.8, L1）
+- **战绩与攻防**：主队 东#15（5胜30负, 场均 108.6/119.8, L12） vs 客队 东#2（22胜12负, 场均 111.7/111.8, L1）
 - **⚡ 背靠背预警**：主队背靠背 
 - **主队官方伤病**：Ryan Rollins(Out,Back)、Kyle Kuzma(Out,Abdomen Soreness)、Jaime Jaquez Jr.(Out,Ankle Inflammation)、Myles Turner(Out,Knee Sprain)
 - **客队官方伤病**：VJ Edgecombe(Day-To-Day,Back)、LeBron James(Day-To-Day,Back)、Joel Embiid(Day-To-Day,Ankle)、Ariel Hukporti(Out,Achilles Surgery)

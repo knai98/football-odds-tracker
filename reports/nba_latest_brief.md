@@ -1,17 +1,17 @@
 # 2027-01-01 NBA 9 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`010001` → `010330`（共 12 窗）
+- **对比窗口**：`010015` → `010345`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2027-01-01 04:00 | 步行者 vs 魔术 | 53.3% / 46.7% | -2 | 217 | 伤病主3/客5 🎯领防 |
-| 2027-01-01 04:00 | 老鹰 vs 雄鹿 | 81.9% / 18.1% | -10.5 | 228.5 | 伤病主5/客4 🎯领防 |
-| 2027-01-01 04:00 | 骑士 vs 快船 | 83.2% / 16.8% | -11.5 | 229.5 | 伤病主2/客4 |
-| 2027-01-01 05:00 | 森林狼 vs 掘金 | 46.1% / 53.9% | +2 | 230 | 伤病主5/客4 |
+| 2027-01-01 04:00 | 步行者 vs 魔术 | 53.3% / 46.7% | -1.5 | 217 | 伤病主3/客5 🎯领防 |
+| 2027-01-01 04:00 | 老鹰 vs 雄鹿 | 82.3% / 17.7% | -11 | 228.5 | 伤病主5/客4 🎯领防 |
+| 2027-01-01 04:00 | 骑士 vs 快船 | 81.8% / 18.2% | -11.5 | 229.5 | 伤病主2/客4 |
+| 2027-01-01 05:00 | 森林狼 vs 掘金 | 46.0% / 54.0% | +2 | 230 | 伤病主5/客4 |
 | 2027-01-01 07:00 | 国王 vs 篮网 | 35.0% / 65.0% | +5 | 225 | 伤病主4/客1 |
-| 2027-01-01 09:00 | 雷霆 vs 热火 | 55.2% / 44.8% | -2.5 | 226 | 伤病主5/客1 🔥变盘 |
-| 2027-01-01 09:00 | 鹈鹕 vs 湖人 | 15.7% / 84.3% | +11 | 225.5 | 主B2B 伤病主4/客2 |
+| 2027-01-01 09:00 | 雷霆 vs 热火 | 55.2% / 44.8% | -2.5 | 226 | 伤病主5/客1 |
+| 2027-01-01 09:00 | 鹈鹕 vs 湖人 | 15.7% / 84.3% | +11.5 | 225.5 | 主B2B 伤病主4/客2 🔥变盘 |
 | 2027-01-01 10:00 | 太阳 vs 尼克斯 | 44.1% / 55.9% | +2.5 | 214 | 主B2B 客B2B 伤病主3/客3 |
 | 2027-01-02 08:30 | 活塞 vs 魔术 | 59.0% / 41.0% | -3.5 | 211.5 | 客B2B 伤病主4/客5 |
 
@@ -25,12 +25,12 @@
 - **战绩与攻防**：主队 东#5（19胜13负, 场均 113.4/112.1, W1） vs 客队 东#15（5胜29负, 场均 108.5/119.6, L11）
 - **主队官方伤病**：Jock Landale(Out,Knee Inflammation)、Mouhamed Gueye(Out,Foot Fracture)、Aaron Wiggins(Out,Achilles Tendinitis)、Jalen Johnson(Out,Ankle Sprain)、Asa Newell(Out,Toe)
 - **客队官方伤病**：Ryan Rollins(Out,Back)、Kyle Kuzma(Out,Abdomen Soreness)、Jaime Jaquez Jr.(Out,Ankle Inflammation)、Myles Turner(Out,Knee Sprain)
-- **🎯 机构领防**：Fonbet 领防主胜（赔率 1.16，去水 84.6%，高于均价 +2.7%）
+- **🎯 机构领防**：Fonbet 领防主胜（赔率 1.16，去水 84.6%，高于均价 +2.2%）
 
 ### 3. 骑士 vs 快船（`2027-01-01 04:00`）
 - **战绩与攻防**：主队 东#8（15胜18负, 场均 115.7/117.0, L1） vs 客队 西#14（6胜26负, 场均 108.7/116.3, L3）
 - **主队官方伤病**：Jaylon Tyson(Out,Ankle)、Nae'Qwan Tomlin(Out,Back)
-- **客队官方伤病**：Baba Miller(Out,Foot)、Darius Garland(Out,Ankle Sprain)、Bradley Beal(Out,Knee Inflammation)、Jordan Miller(Out,Shoulder Surgery)
+- **客队官方伤病**：Baba Miller(Out,Foot)、Darius Garland(Out,)、Bradley Beal(Out,Knee Inflammation)、Jordan Miller(Out,Shoulder Surgery)
 
 ### 4. 森林狼 vs 掘金（`2027-01-01 05:00`）
 - **战绩与攻防**：主队 西#4（22胜12负, 场均 114.9/108.3, W1） vs 客队 西#7（18胜13负, 场均 115.9/114.2, L1）
@@ -46,13 +46,13 @@
 - **战绩与攻防**：主队 西#8（19胜14负, 场均 113.5/110.2, W4） vs 客队 东#3（20胜13负, 场均 117.0/117.5, L4）
 - **主队官方伤病**：Chet Holmgren(Out,Knee)、Ajay Mitchell(Out,Knee)、Jalen Williams(Out,Leg Fracture)、Thomas Sorber(Out,Knee)、Cason Wallace(Out,Shoulder Surgery)
 - **客队官方伤病**：Tim Hardaway Jr.(Day-To-Day,Illness)
-- **🔥 变盘雷达**：总分主线变动 227.5 → 226.0
 
 ### 7. 鹈鹕 vs 湖人（`2027-01-01 09:00`）
 - **战绩与攻防**：主队 西#13（8胜27负, 场均 111.3/118.1, L9） vs 客队 西#2（25胜8负, 场均 116.9/112.4, W2）
 - **⚡ 背靠背预警**：主队背靠背 
 - **主队官方伤病**：Herbert Jones(Day-To-Day,Ankle Soreness)、Zion Williamson(Out,Back)、Saddiq Bey(Day-To-Day,Illness)、Michael Porter Jr.(Day-To-Day,Illness)
 - **客队官方伤病**：Walker Kessler(Day-To-Day,Illness)、Chris Manon(Day-To-Day,Knee)
+- **🔥 变盘雷达**：让分主线变动 +10.5 → +11.5；总分主线变动 227.0 → 225.5
 
 ### 8. 太阳 vs 尼克斯（`2027-01-01 10:00`）
 - **战绩与攻防**：主队 西#10（17胜16负, 场均 112.2/113.6, W2） vs 客队 东#7（17胜16负, 场均 109.0/106.9, W2）

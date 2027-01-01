@@ -1,15 +1,15 @@
 # 2027-01-02 NBA 7 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`012330` → `020215`（共 12 窗）
+- **对比窗口**：`012345` → `020230`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
 | 2027-01-02 06:00 | 奇才 vs 马刺 | 15.9% / 84.1% | +11.5 | 216.5 | 客B2B 伤病主5/客0 🔥变盘 |
-| 2027-01-02 08:30 | 活塞 vs 魔术 | 70.5% / 29.5% | -7 | 211 | 客B2B 伤病主4/客5 |
-| 2027-01-02 08:30 | 猛龙 vs 快船 | 78.4% / 21.6% | -10.5 | 219.5 | 客B2B 伤病主5/客3 🔥变盘 🎯领防 |
+| 2027-01-02 08:30 | 活塞 vs 魔术 | 70.2% / 29.8% | -7 | 211.5 | 客B2B 伤病主4/客5 |
+| 2027-01-02 08:30 | 猛龙 vs 快船 | 78.4% / 21.6% | -9.5 | 218.5 | 客B2B 伤病主5/客4 🎯领防 |
 | 2027-01-02 09:00 | 雄鹿 vs 76人 | 13.3% / 86.7% | +13.5 | 229.5 | 主B2B 伤病主4/客0 🔥变盘 |
-| 2027-01-02 09:30 | 火箭 vs 独行侠 | 87.1% / 12.9% | -13 | 219.5 | 伤病主3/客5 |
+| 2027-01-02 09:30 | 火箭 vs 独行侠 | 87.1% / 12.9% | -13 | 219.5 | 伤病主3/客5 🔥变盘 |
 | 2027-01-02 10:30 | 爵士 vs 凯尔特人 | 22.5% / 77.5% | +9 | 225.5 | 伤病主5/客3 |
 | 2027-01-03 09:30 | 勇士 vs 篮网 | 73.9% / 26.1% | -7.5 | — | 伤病主5/客1 |
 
@@ -17,7 +17,7 @@
 - **战绩与攻防**：主队 东#14（12胜22负, 场均 108.9/115.2, L2） vs 客队 西#1（30胜6负, 场均 115.6/104.6, W7）
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Draymond Green(Out,Not Injury Related)、Tristan Vukcevic(Out,Hip Pinched Nerve)、Kristaps Porzingis(Out,Illness)、Will Riley(Day-To-Day,Head)、Alex Sarr(Day-To-Day,Thumb Sprain)
-- **🔥 变盘雷达**：让分主线变动 +12.5 → +11.5；总分主线变动 218.0 → 216.5
+- **🔥 变盘雷达**：让分主线变动 +12.5 → +11.5
 
 ### 2. 活塞 vs 魔术（`2027-01-02 08:30`）
 - **战绩与攻防**：主队 东#4（20胜13负, 场均 111.3/107.6, W3） vs 客队 东#6（18胜15负, 场均 109.1/107.8, W1）
@@ -29,9 +29,8 @@
 - **战绩与攻防**：主队 东#11（14胜19负, 场均 110.4/110.9, W2） vs 客队 西#14（6胜27负, 场均 109.1/116.8, L4）
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jakob Poeltl(Day-To-Day,Ribs Bruise)、Immanuel Quickley(Day-To-Day,Finger)、Scottie Barnes(Out,Knee)、Trayce Jackson-Davis(Out,Ankle Sprain)、Kawhi Leonard(Out,Knee Surgery)
-- **客队官方伤病**：Baba Miller(Day-To-Day,Foot)、Bradley Beal(Out,Knee Inflammation)、Jordan Miller(Out,Shoulder Surgery)
-- **🔥 变盘雷达**：让分主线变动 -9.5 → -10.5
-- **🎯 机构领防**：Novibet 领防主胜（赔率 1.21，去水 80.8%，高于均价 +2.4%）
+- **客队官方伤病**：Baba Miller(Out,Foot)、Darius Garland(Out,Ankle)、Bradley Beal(Out,Knee Inflammation)、Jordan Miller(Out,Shoulder Surgery)
+- **🎯 机构领防**：Novibet 领防主胜（赔率 1.21，去水 80.8%，高于均价 +2.3%）
 
 ### 4. 雄鹿 vs 76人（`2027-01-02 09:00`）
 - **战绩与攻防**：主队 东#15（5胜30负, 场均 108.6/119.8, L12） vs 客队 东#2（22胜12负, 场均 111.7/111.8, L1）
@@ -43,6 +42,7 @@
 - **战绩与攻防**：主队 西#3（22胜11负, 场均 117.2/109.9, L3） vs 客队 西#4（20胜11负, 场均 114.5/111.4, W5）
 - **主队官方伤病**：Marcus Smart(Day-To-Day,Illness)、Tari Eason(Day-To-Day,Thigh)、Julian Phillips(Day-To-Day,Hamstring Strain)
 - **客队官方伤病**：Tobi Lawal(Out,Ankle Pinched Nerve)、Cooper Flagg(Day-To-Day,Arm Strain)、Caleb Martin(Day-To-Day,Ankle)、Daniel Gafford(Day-To-Day,Knee)、Kyrie Irving(Out,Knee Not Specified)
+- **🔥 变盘雷达**：总分主线变动 221.5 → 219.5
 
 ### 6. 爵士 vs 凯尔特人（`2027-01-02 10:30`）
 - **战绩与攻防**：主队 西#12（9胜25负, 场均 111.7/117.3, L1） vs 客队 东#1（25胜8负, 场均 114.8/104.2, W13）

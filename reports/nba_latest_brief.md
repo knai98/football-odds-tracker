@@ -1,13 +1,13 @@
 # 2027-01-01 NBA 5 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`010445` → `010745`（共 12 窗）
+- **对比窗口**：`010501` → `010801`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
 | 2027-01-01 09:00 | 雷霆 vs 热火 | 55.0% / 45.0% | -2 | 226.5 | 伤病主5/客1 |
-| 2027-01-01 09:00 | 鹈鹕 vs 湖人 | 17.3% / 82.7% | +10.5 | 226.5 | 主B2B 伤病主4/客2 🎯领防 |
-| 2027-01-01 10:00 | 太阳 vs 尼克斯 | 54.1% / 45.9% | -1.5 | 212.5 | 主B2B 客B2B 伤病主3/客5 |
+| 2027-01-01 09:00 | 鹈鹕 vs 湖人 | 17.5% / 82.5% | +10.5 | 226.5 | 主B2B 伤病主4/客2 🎯领防 |
+| 2027-01-01 10:00 | 太阳 vs 尼克斯 | 49.0% / 51.0% | -1 | 213.5 | 主B2B 客B2B 伤病主3/客5 🔥变盘 🎯领防 |
 | 2027-01-02 08:30 | 活塞 vs 魔术 | 59.0% / 41.0% | -3.5 | 211.5 | 客B2B 伤病主4/客5 |
 | 2027-01-02 09:00 | 雄鹿 vs 76人 | 14.3% / 85.7% | +11.5 | 223.5 | 主B2B 伤病主4/客3 |
 
@@ -21,13 +21,15 @@
 - **⚡ 背靠背预警**：主队背靠背 
 - **主队官方伤病**：Herbert Jones(Day-To-Day,Ankle Soreness)、Zion Williamson(Out,Back)、Saddiq Bey(Day-To-Day,Illness)、Michael Porter Jr.(Day-To-Day,Illness)
 - **客队官方伤病**：Walker Kessler(Out,Illness)、Chris Manon(Day-To-Day,Knee)
-- **🎯 机构领防**：Betano 领防客胜（赔率 1.15，去水 85.0%，高于均价 +2.3%）
+- **🎯 机构领防**：Betano 领防客胜（赔率 1.15，去水 84.8%，高于均价 +2.2%）
 
 ### 3. 太阳 vs 尼克斯（`2027-01-01 10:00`）
 - **战绩与攻防**：主队 西#10（17胜16负, 场均 112.2/113.6, W2） vs 客队 东#7（17胜16负, 场均 109.0/106.9, W2）
 - **⚡ 背靠背预警**：主队背靠背 客队背靠背
 - **主队官方伤病**：Koa Peat(Out,Ankle)、Dillon Brooks(Out,Knee Strain)、Mark Williams(Out,Shoulder Surgery)
-- **客队官方伤病**：Landry Shamet(Out,Calf)、Jalen Brunson(Day-To-Day,Neck)、OG Anunoby(Out,Toe)、Miles McBride(Out,Groin)、Mohamed Diawara(Out,Calf Strain)
+- **客队官方伤病**：Landry Shamet(Out,Calf)、OG Anunoby(Out,Toe)、Miles McBride(Out,Groin)、Mohamed Diawara(Out,Calf Strain)、Tyler Nickel(Day-To-Day,Hamstring)
+- **🔥 变盘雷达**：独赢客胜去水概率变化 +4.0%
+- **🎯 机构领防**：1xBet 领防主胜（赔率 1.774，去水 54.6%，高于均价 +5.7%）
 
 ### 4. 活塞 vs 魔术（`2027-01-02 08:30`）
 - **战绩与攻防**：主队 东#4（20胜13负, 场均 111.3/107.6, W3） vs 客队 东#6（18胜15负, 场均 109.1/107.8, W1）

@@ -1,29 +1,29 @@
 # 2027-01-02 NBA 7 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`020901` → `021201`（共 12 窗）
+- **对比窗口**：`020915` → `021215`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
-| 2027-01-03 02:00 | 黄蜂 vs 骑士 | 42.9% / 57.1% | +2.5 | 218.5 | 伤病主2/客4 🔥变盘 |
+| 2027-01-03 02:00 | 黄蜂 vs 骑士 | 42.8% / 57.2% | +2.5 | 217 | 伤病主2/客4 🔥变盘 |
 | 2027-01-03 06:00 | 掘金 vs 尼克斯 | 64.0% / 36.0% | -4.5 | 225.5 | 伤病主4/客5 🔥变盘 |
 | 2027-01-03 08:00 | 鹈鹕 vs 热火 | 31.9% / 68.2% | +6 | 231 | 伤病主4/客2 |
 | 2027-01-03 08:00 | 步行者 vs 森林狼 | 42.3% / 57.7% | +3 | 226.5 | 伤病主3/客5 |
 | 2027-01-03 09:00 | 公牛 vs 湖人 | 27.2% / 72.8% | +7 | 232.5 | 伤病主3/客2 |
 | 2027-01-03 09:30 | 勇士 vs 篮网 | 75.5% / 24.5% | -8.5 | 226 | 伤病主5/客1 🔥变盘 |
-| 2027-01-03 10:00 | 太阳 vs 国王 | 86.3% / 13.7% | -13 | 225.5 | 伤病主3/客4 🔥变盘 |
+| 2027-01-03 10:00 | 太阳 vs 国王 | 86.3% / 13.7% | -13 | 225.5 | 伤病主3/客4 |
 
 ### 1. 黄蜂 vs 骑士（`2027-01-03 02:00`）
 - **战绩与攻防**：主队 东#11（14胜19负, 场均 105.3/108.3, L1） vs 客队 东#8（16胜18负, 场均 116.3/117.1, W1）
 - **主队官方伤病**：Kon Knueppel(Out,Hamstring Strain)、Coby White(Out,Groin Strain)
 - **客队官方伤病**：Jaylon Tyson(Out,Ankle)、Jarrett Allen(Day-To-Day,Knee)、Ernest Udeh Jr.(Day-To-Day,Personal)、Nae'Qwan Tomlin(Out,Back)
-- **🔥 变盘雷达**：总分主线变动 220.0 → 218.5
+- **🔥 变盘雷达**：总分主线变动 220.0 → 217.0
 
 ### 2. 掘金 vs 尼克斯（`2027-01-03 06:00`）
 - **战绩与攻防**：主队 西#7（19胜13负, 场均 116.1/114.2, W1） vs 客队 东#7（17胜17负, 场均 108.8/107.3, L1）
 - **主队官方伤病**：Kris Dunn(Suspension,Suspension)、Derrick Jones Jr.(Out,Groin Strain)、Rui Hachimura(Out,Illness)、Spencer Jones(Out,Thumb Sprain)
 - **客队官方伤病**：Landry Shamet(Day-To-Day,Shoulder Soreness)、Jordan Clarkson(Out,Foot)、OG Anunoby(Day-To-Day,Toe)、Miles McBride(Out,Groin)、Mohamed Diawara(Out,Calf Strain)
-- **🔥 变盘雷达**：总分主线变动 223.0 → 225.5
+- **🔥 变盘雷达**：总分主线变动 223.5 → 225.5
 
 ### 3. 鹈鹕 vs 热火（`2027-01-03 08:00`）
 - **战绩与攻防**：主队 西#13（8胜28负, 场均 111.3/118.0, L10） vs 客队 东#5（20胜14负, 场均 116.8/117.4, L5）
@@ -50,4 +50,3 @@
 - **战绩与攻防**：主队 西#10（18胜16负, 场均 112.5/113.3, W3） vs 客队 西#15（4胜28负, 场均 106.4/119.4, L6）
 - **主队官方伤病**：Koa Peat(Out,Ankle)、Dillon Brooks(Out,Knee Strain)、Mark Williams(Out,Shoulder Surgery)
 - **客队官方伤病**：De'Andre Hunter(Day-To-Day,Hip Soreness)、Leaky Black(Out,Foot Soreness)、Gabe Vincent(Out,Knee)、Ben Simmons(Out,Achilles Surgery)
-- **🔥 变盘雷达**：总分主线变动 223.5 → 225.5

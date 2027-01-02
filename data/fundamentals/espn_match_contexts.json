@@ -4055,14 +4055,14 @@
     "updated_at_cst": "2027-01-03 02:01:22"
   },
   "401875076": {
-    "state": "in",
+    "state": "post",
     "venue": "Olimpico",
     "teams": {
       "home": {
         "team_id": "104",
         "team_name": "AS Roma",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 2
       },
       "away": {
         "team_id": "4057",
@@ -4151,16 +4151,22 @@
         "short_bench_warning": false
       }
     },
-    "red_cards": [],
+    "red_cards": [
+      {
+        "side": "away",
+        "minute": 80,
+        "player": "Enzo Tchato"
+      }
+    ],
     "home_red_cards": 0,
-    "away_red_cards": 0,
-    "earliest_red_minute": null,
+    "away_red_cards": 1,
+    "earliest_red_minute": 80,
     "is_early_red_tainted": false,
     "espn_event_id": "401875076",
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2027-01-03 01:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401878729": {
     "state": "in",
@@ -4176,7 +4182,7 @@
         "team_id": "362",
         "team_name": "Aston Villa",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 1
       }
     },
     "form_and_rest": {
@@ -4262,7 +4268,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2027-01-03 01:30",
-    "updated_at_cst": "2027-01-03 02:01:21"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401882748": {
     "state": "in",
@@ -4272,7 +4278,7 @@
         "team_id": "89",
         "team_name": "Real Sociedad",
         "ht_score": 0,
-        "ft_score": 0
+        "ft_score": 1
       },
       "away": {
         "team_id": "97",
@@ -4370,7 +4376,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2027-01-03 01:30",
-    "updated_at_cst": "2027-01-03 02:01:21"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401882754": {
     "state": "pre",
@@ -4403,10 +4409,70 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#1 Ángel Fortuño(G)",
+          "#5 Clemens Riedel(D)",
+          "#3 Quilindschy Hartman(D)",
+          "#16 Vanja Drkusic(D)",
+          "#10 Pol Lozano(M)",
+          "#17 Jofre Carreras(M)",
+          "#28 Javi Hernandez(M)",
+          "#23 Omar El Hilali(M)",
+          "#15 Bryan Zaragoza(M)",
+          "#21 Roger Hinojo(M)",
+          "#9 Roberto Fernández(F)"
+        ],
+        "bench": [
+          "#24 Tyrhys Dolan(SUB)",
+          "#4 Urko Gonzalez(SUB)",
+          "#32 José Ángel López(SUB)",
+          "#18 Marcos Fernández(SUB)",
+          "#11 Pere Milla(SUB)",
+          "#6 Leandro Cabrera(SUB)",
+          "#7 Javier Puado(SUB)",
+          "#19 Enrique García(SUB)",
+          "#36 Alejandro Santiago(SUB)",
+          "#14 Unai Núñez(SUB)",
+          "#26 Rafael Bauza(SUB)",
+          "#13 Marko Dmitrovic(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-3-3",
+        "starters": [
+          "#1 Joan García(G)",
+          "#5 Pau Cubarsí(D)",
+          "#12 Xavi Espart(D)",
+          "#23 Jules Koundé(D)",
+          "#2 João Cancelo(D)",
+          "#7 Fermín López(M)",
+          "#16 Rodri(M)",
+          "#20 Dani Olmo(M)",
+          "#10 Lamine Yamal(F)",
+          "#17 Anthony Gordon(F)",
+          "#11 Raphinha(F)"
+        ],
+        "bench": [
+          "#25 Dominik Livakovic(SUB)",
+          "#9 Gabriel Jesus(SUB)",
+          "#14 Karim Adeyemi(SUB)",
+          "#30 Ebrima Tunkara(SUB)",
+          "#41 Álex Campos(SUB)",
+          "#3 Alejandro Balde(SUB)",
+          "#13 Wojciech Szczesny(SUB)",
+          "#22 Marc Bernal(SUB)",
+          "#8 Pedri(SUB)",
+          "#4 Brian Fariñas(SUB)",
+          "#24 Eric García(SUB)",
+          "#6 Gavi(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -4418,7 +4484,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2027-01-03 04:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401874986": {
     "state": "pre",
@@ -4451,10 +4517,72 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#20 Demba Thiam(G)",
+          "#4 Jan Ziólkowski(CD)",
+          "#44 Andrea Carboni(CD-L)",
+          "#60 Eddy Kouadio(CD-R)",
+          "#32 Matteo Pessina(CM-L)",
+          "#21 Leonardo Colombo(CM-R)",
+          "#7 Ricardo Mangas(LM)",
+          "#27 Idrissa Touré(RM)",
+          "#9 Gustavo Varela(F)",
+          "#14 Ebenezer Akinsanmiro(CF-L)",
+          "#46 Jay Robinson(CF-R)"
+        ],
+        "bench": [
+          "#1 Noel Törnqvist(SUB)",
+          "#24 Adam Bakoune(SUB)",
+          "#47 Dany Mota(SUB)",
+          "#8 Manga Foe Ondoa(SUB)",
+          "#22 Exequiel Zeballos(SUB)",
+          "#10 Patrick Cutrone(SUB)",
+          "#80 Mathis Mout(SUB)",
+          "#5 Yvan Maye(SUB)",
+          "#43 Aljaz Strajnar(SUB)",
+          "#2 Saba Goglichidze(SUB)",
+          "#6 Valentin Antov(SUB)",
+          "#28 Andrea Colpani(SUB)"
+        ],
+        "bench_count": 12,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "4-4-1-1",
+        "starters": [
+          "#16 Mike Maignan(G)",
+          "#33 Davide Bartesaghi(D)",
+          "#5 Koni De Winter(D)",
+          "#31 Strahinja Pavlovic(D)",
+          "#23 Fikayo Tomori(D)",
+          "#70 Alphadjo Cissè(M)",
+          "#80 Yunus Musah(M)",
+          "#14 Luka Modric(M)",
+          "#20 Omari Hutchinson(M)",
+          "#30 Ardon Jashari(M)",
+          "#9 Gonçalo Ramos(F)"
+        ],
+        "bench": [
+          "#50 Fabio Pandolfi(SUB)",
+          "#45 Emanuele Borsani(SUB)",
+          "#13 Sankhoun Diawara(SUB)",
+          "#11 Christian Pulisic(SUB)",
+          "#2 Pervis Estupiñán(SUB)",
+          "#40 Lorenzo Ossola(SUB)",
+          "#35 Valeri Vladimirov(SUB)",
+          "#37 Matteo Pittarella(SUB)",
+          "#28 Christian Comotto(SUB)",
+          "#42 Filippo Terracciano(SUB)",
+          "#22 Diego Moreira(SUB)",
+          "#8 Ruben Loftus-Cheek(SUB)",
+          "#41 Léo-Paul Bouyer(SUB)",
+          "#73 Francesco Camarda(SUB)"
+        ],
+        "bench_count": 14,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -4466,7 +4594,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2027-01-03 03:45",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401876363": {
     "state": "pre",
@@ -4514,7 +4642,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2027-01-03 04:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401876364": {
     "state": "pre",
@@ -4547,10 +4675,64 @@
     },
     "lineups": {
       "home": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#38 Yvon Mvogo(G)",
+          "#3 Montassar Talbi(D)",
+          "#30 Srdjan Kuzmic(D)",
+          "#95 Isaak Touré(D)",
+          "#8 Noah Cadiou(M)",
+          "#11 Théo Le Bris(M)",
+          "#17 Jean-Victor Makengo(M)",
+          "#62 Arthur Avom(M)",
+          "#10 Isak Jensen(M)",
+          "#20 Dembo Sylla(M)",
+          "#42 Mamadou Koné(F)"
+        ],
+        "bench": [
+          "#21 Bingourou Kamara(SUB)",
+          "#77 Panos Katseris(SUB)",
+          "#72 Noah Mbamba(SUB)",
+          "#19 Souleymane Faye(SUB)",
+          "#2 Alec Georgen(SUB)",
+          "#43 Arsène Kouassi(SUB)",
+          "#55 Nosa Obaretin(SUB)",
+          "#15 Tosin Aiyegun(SUB)",
+          "#33 Gabin Bernardeau(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       },
       "away": {
-        "confirmed": false
+        "confirmed": true,
+        "formation": "3-4-2-1",
+        "starters": [
+          "#1 Paul Nardi(G)",
+          "#4 Axel Tuanzebe(D)",
+          "#32 Rayan Mandengue(D)",
+          "#13 Telli Siwe(D)",
+          "#3 Remy Labeau Lascary(M)",
+          "#46 Arthur Piedfort(M)",
+          "#8 Naouirou Ahamada(M)",
+          "#29 Marvin Senaya(M)",
+          "#22 Fredrik Oppegard(M)",
+          "#21 Romain Faivre(M)",
+          "#9 Cameron Archer(F)"
+        ],
+        "bench": [
+          "#44 Mamoudou Cissokho(SUB)",
+          "#77 Aristide Zossou(SUB)",
+          "#5 Kévin Danois(SUB)",
+          "#15 Christ Makosso(SUB)",
+          "#92 Clément Akpa(SUB)",
+          "#24 Bryan Okoh(SUB)",
+          "#23 Mamadou Diop(SUB)",
+          "#20 Sinaly Diomande(SUB)",
+          "#17 Pierre Ekwah(SUB)"
+        ],
+        "bench_count": 9,
+        "short_bench_warning": false
       }
     },
     "red_cards": [],
@@ -4562,7 +4744,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2027-01-03 04:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401876361": {
     "state": "pre",
@@ -4610,7 +4792,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2027-01-03 04:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401876360": {
     "state": "pre",
@@ -4658,7 +4840,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2027-01-03 04:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401892105": {
     "state": "pre",
@@ -4706,7 +4888,7 @@
     "league_slug": "aus.1",
     "league_name": "澳超",
     "kickoff_cst": "2027-01-03 14:00",
-    "updated_at_cst": "2027-01-03 02:01:23"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401874793": {
     "state": "pre",
@@ -4754,7 +4936,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2027-01-03 19:30",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401882747": {
     "state": "pre",
@@ -4802,7 +4984,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2027-01-03 21:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401879183": {
     "state": "pre",
@@ -4850,7 +5032,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2027-01-03 22:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401874830": {
     "state": "pre",
@@ -4898,7 +5080,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2027-01-03 22:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401874770": {
     "state": "pre",
@@ -4946,7 +5128,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2027-01-03 22:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401876366": {
     "state": "pre",
@@ -4994,7 +5176,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2027-01-03 22:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401882749": {
     "state": "pre",
@@ -5042,7 +5224,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2027-01-03 23:15",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401879180": {
     "state": "pre",
@@ -5090,7 +5272,7 @@
     "league_slug": "eng.1",
     "league_name": "英超",
     "kickoff_cst": "2027-01-04 00:30",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401875020": {
     "state": "pre",
@@ -5138,7 +5320,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2027-01-04 01:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401876365": {
     "state": "pre",
@@ -5186,7 +5368,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2027-01-04 00:15",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401876362": {
     "state": "pre",
@@ -5234,7 +5416,7 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2027-01-04 00:15",
-    "updated_at_cst": "2027-01-03 02:01:23"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401882752": {
     "state": "pre",
@@ -5282,7 +5464,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2027-01-04 01:30",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401882751": {
     "state": "pre",
@@ -5330,7 +5512,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2027-01-04 01:30",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401882755": {
     "state": "pre",
@@ -5378,7 +5560,7 @@
     "league_slug": "esp.1",
     "league_name": "西甲",
     "kickoff_cst": "2027-01-04 04:00",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401875000": {
     "state": "pre",
@@ -5426,7 +5608,7 @@
     "league_slug": "ita.1",
     "league_name": "意甲",
     "kickoff_cst": "2027-01-04 03:45",
-    "updated_at_cst": "2027-01-03 02:01:22"
+    "updated_at_cst": "2027-01-03 03:01:38"
   },
   "401876359": {
     "state": "pre",
@@ -5474,6 +5656,6 @@
     "league_slug": "fra.1",
     "league_name": "法甲",
     "kickoff_cst": "2027-01-04 03:45",
-    "updated_at_cst": "2027-01-03 02:01:23"
+    "updated_at_cst": "2027-01-03 03:01:38"
   }
 }

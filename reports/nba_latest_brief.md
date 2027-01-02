@@ -1,18 +1,18 @@
 # 2027-01-02 NBA 9 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`020945` → `021245`（共 12 窗）
+- **对比窗口**：`021001` → `021301`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
 | 2027-01-03 02:00 | 黄蜂 vs 骑士 | 42.8% / 57.2% | +2.5 | 217 | 伤病主2/客4 🔥变盘 |
-| 2027-01-03 06:00 | 掘金 vs 尼克斯 | 64.0% / 36.0% | -4.5 | 225.5 | 伤病主4/客5 🔥变盘 |
+| 2027-01-03 06:00 | 掘金 vs 尼克斯 | 63.9% / 36.1% | -4.5 | 225.5 | 伤病主4/客5 🔥变盘 |
 | 2027-01-03 08:00 | 鹈鹕 vs 热火 | 31.8% / 68.2% | +6 | 231 | 伤病主4/客2 |
-| 2027-01-03 08:00 | 步行者 vs 森林狼 | 42.3% / 57.7% | +3 | 226.5 | 伤病主3/客5 |
-| 2027-01-03 08:30 | 老鹰 vs 独行侠 | 68.8% / 31.2% | -6.5 | 225 | 客B2B 伤病主5/客5 |
-| 2027-01-03 09:00 | 雷霆 vs 爵士 | 84.2% / 15.8% | -11.5 | 230.5 | 客B2B 伤病主5/客5 |
-| 2027-01-03 09:00 | 公牛 vs 湖人 | 27.3% / 72.7% | +7 | 232.5 | 伤病主3/客2 |
-| 2027-01-03 09:30 | 勇士 vs 篮网 | 75.5% / 24.5% | -8.5 | 226 | 伤病主5/客1 🔥变盘 |
+| 2027-01-03 08:00 | 步行者 vs 森林狼 | 42.6% / 57.4% | +3 | 226.5 | 伤病主3/客5 |
+| 2027-01-03 08:30 | 老鹰 vs 独行侠 | 68.7% / 31.3% | -6.5 | 225 | 客B2B 伤病主5/客5 🎯领防 |
+| 2027-01-03 09:00 | 雷霆 vs 爵士 | 84.1% / 15.9% | -11.5 | 231 | 客B2B 伤病主5/客5 |
+| 2027-01-03 09:00 | 公牛 vs 湖人 | 27.7% / 72.4% | +7 | 232.5 | 伤病主3/客2 |
+| 2027-01-03 09:30 | 勇士 vs 篮网 | 75.5% / 24.5% | -8.5 | 226 | 伤病主5/客1 |
 | 2027-01-03 10:00 | 太阳 vs 国王 | 86.3% / 13.7% | -13 | 225.5 | 伤病主3/客4 |
 
 ### 1. 黄蜂 vs 骑士（`2027-01-03 02:00`）
@@ -42,9 +42,10 @@
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jock Landale(Out,Knee Inflammation)、Mouhamed Gueye(Out,Foot Fracture)、Aaron Wiggins(Out,Achilles Tendinitis)、Jalen Johnson(Out,Ankle Sprain)、Asa Newell(Out,Toe)
 - **客队官方伤病**：Caleb Martin(Out,Ankle Bruise)、Daniel Gafford(Out,Knee)、Cooper Flagg(Out,Arm Strain)、Tobi Lawal(Out,Ankle Pinched Nerve)、Kyrie Irving(Out,Knee Not Specified)
+- **🎯 机构领防**：Fonbet 领防主胜（赔率 1.35，去水 72.0%，高于均价 +3.3%）
 
 ### 6. 雷霆 vs 爵士（`2027-01-03 09:00`）
-- **战绩与攻防**：主队 西#8（20胜14负, 场均 113.5/110.2, W5） vs 客队 西#12（9胜25负, 场均 111.7/117.3, L1）
+- **战绩与攻防**：主队 西#8（20胜14负, 场均 113.5/110.2, W5） vs 客队 西#12（9胜26负, 场均 111.6/117.4, L2）
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Chet Holmgren(Out,Knee)、Ajay Mitchell(Out,Knee)、Jalen Williams(Out,Leg Fracture)、Thomas Sorber(Out,Knee)、Cason Wallace(Out,Shoulder Surgery)
 - **客队官方伤病**：Josh Green(Out,Ankle Sprain)、Ace Bailey(Out,Hip Soreness)、Jaxson Hayes(Out,Knee Tendinitis)、Jusuf Nurkic(Out,Foot)、Chucky Hepburn(Day-To-Day,Undisclosed)
@@ -58,7 +59,6 @@
 - **战绩与攻防**：主队 西#11（17胜17负, 场均 112.4/113.1, W1） vs 客队 东#13（13胜21负, 场均 110.6/114.3, W1）
 - **主队官方伤病**：De'Anthony Melton(Out,Knee)、Gary Payton II(Out,Knee)、Stephen Curry(Day-To-Day,Knee Bruise)、Brandin Podziemski(Out,Oblique Strain)、Jimmy Butler III(Out,Knee Surgery)
 - **客队官方伤病**：Nolan Traore(Out,Hamstring Strain)
-- **🔥 变盘雷达**：让分主线变动 -9.5 → -8.5；总分主线变动 206.5 → 226.0
 
 ### 9. 太阳 vs 国王（`2027-01-03 10:00`）
 - **战绩与攻防**：主队 西#10（18胜16负, 场均 112.5/113.3, W3） vs 客队 西#15（4胜28负, 场均 106.4/119.4, L6）

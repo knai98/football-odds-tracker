@@ -1,19 +1,20 @@
-# 2027-01-02 NBA 9 场实时盘口、伤病与背靠背整理稿
+# 2027-01-02 NBA 10 场实时盘口、伤病与背靠背整理稿
 
-- **对比窗口**：`021045` → `021345`（共 12 窗）
+- **对比窗口**：`021101` → `021401`（共 12 窗）
 - **数据维度**：OddsSafari 多公司独赢/让分/总分大小分（含加时） + ESPN 官方伤病名单（Out/Questionable）+ 背靠背体能预警。
 
 | 开球（北京时间） | 对阵 | 去水独赢(主/客) | 让分主线 | 大小分 | 背靠背 / 伤停 / 雷达 |
 | --- | --- | :---: | :---: | :---: | --- |
 | 2027-01-03 02:00 | 黄蜂 vs 骑士 | 42.7% / 57.3% | +3 | 217 | 伤病主2/客4 🔥变盘 |
 | 2027-01-03 06:00 | 掘金 vs 尼克斯 | 64.0% / 36.0% | -4.5 | 225.5 | 伤病主4/客5 |
-| 2027-01-03 08:00 | 鹈鹕 vs 热火 | 31.0% / 69.0% | +6.5 | 231.5 | 伤病主4/客2 |
+| 2027-01-03 08:00 | 鹈鹕 vs 热火 | 31.0% / 69.0% | +6.5 | 231 | 伤病主4/客2 |
 | 2027-01-03 08:00 | 步行者 vs 森林狼 | 42.8% / 57.2% | +3 | 226.5 | 伤病主3/客5 |
-| 2027-01-03 08:30 | 老鹰 vs 独行侠 | 68.9% / 31.1% | -6.5 | 225 | 客B2B 伤病主5/客5 🎯领防 |
+| 2027-01-03 08:30 | 老鹰 vs 独行侠 | 69.0% / 31.0% | -6.5 | 225 | 客B2B 伤病主5/客5 🎯领防 |
 | 2027-01-03 09:00 | 雷霆 vs 爵士 | 84.2% / 15.8% | -11.5 | 230.5 | 客B2B 伤病主5/客5 |
-| 2027-01-03 09:00 | 公牛 vs 湖人 | 27.6% / 72.5% | +7 | 233 | 伤病主3/客2 |
+| 2027-01-03 09:00 | 公牛 vs 湖人 | 27.8% / 72.2% | +7 | 233 | 伤病主3/客2 |
 | 2027-01-03 09:30 | 勇士 vs 篮网 | 75.8% / 24.2% | -8.5 | 226 | 伤病主5/客1 |
 | 2027-01-03 10:00 | 太阳 vs 国王 | 86.4% / 13.6% | -13 | 225.5 | 伤病主3/客4 |
+| 2027-01-03 11:00 | 开拓者 vs 凯尔特人 | 46.0% / 54.0% | +2 | 217.5 | 客B2B 伤病主4/客4 🎯领防 |
 
 ### 1. 黄蜂 vs 骑士（`2027-01-03 02:00`）
 - **战绩与攻防**：主队 东#11（14胜19负, 场均 105.3/108.3, L1） vs 客队 东#8（16胜18负, 场均 116.3/117.1, W1）
@@ -41,7 +42,7 @@
 - **⚡ 背靠背预警**：客队背靠背
 - **主队官方伤病**：Jock Landale(Out,Knee Inflammation)、Mouhamed Gueye(Out,Foot Fracture)、Aaron Wiggins(Out,Achilles Tendinitis)、Jalen Johnson(Out,Ankle Sprain)、Asa Newell(Out,Toe)
 - **客队官方伤病**：Daniel Gafford(Day-To-Day,Knee)、Caleb Martin(Day-To-Day,Ankle Bruise)、Cooper Flagg(Day-To-Day,Arm Strain)、Tobi Lawal(Out,Ankle Pinched Nerve)、Kyrie Irving(Out,Knee Not Specified)
-- **🎯 机构领防**：Fonbet 领防主胜（赔率 1.35，去水 72.0%，高于均价 +3.1%）
+- **🎯 机构领防**：Fonbet 领防主胜（赔率 1.35，去水 72.0%，高于均价 +3.0%）
 
 ### 6. 雷霆 vs 爵士（`2027-01-03 09:00`）
 - **战绩与攻防**：主队 西#8（20胜14负, 场均 113.5/110.2, W5） vs 客队 西#12（9胜26负, 场均 111.6/117.4, L2）
@@ -63,3 +64,10 @@
 - **战绩与攻防**：主队 西#10（18胜16负, 场均 112.5/113.3, W3） vs 客队 西#15（4胜28负, 场均 106.4/119.4, L6）
 - **主队官方伤病**：Koa Peat(Out,Ankle)、Dillon Brooks(Out,Knee Strain)、Mark Williams(Out,Shoulder Surgery)
 - **客队官方伤病**：De'Andre Hunter(Day-To-Day,Hip Soreness)、Leaky Black(Out,Foot Soreness)、Gabe Vincent(Out,Knee)、Ben Simmons(Out,Achilles Surgery)
+
+### 10. 开拓者 vs 凯尔特人（`2027-01-03 11:00`）
+- **战绩与攻防**：主队 西#9（18胜15负, 场均 113.0/110.8, W1） vs 客队 东#1（26胜8负, 场均 115.0/104.3, W14）
+- **⚡ 背靠背预警**：客队背靠背
+- **主队官方伤病**：Ja Morant(Day-To-Day,Illness)、Chris Youngblood(Day-To-Day,Ankle)、Vit Krejci(Out,Ankle)、Shaedon Sharpe(Out,Knee Surgery)
+- **客队官方伤病**：Jayson Tatum(Day-To-Day,Rest)、Mitchell Robinson(Day-To-Day,Rest)、Devin Carter(Day-To-Day,Wrist Sprain)、Paul George(Day-To-Day,Arm)
+- **🎯 机构领防**：888Sport 领防客胜（赔率 1.7，去水 56.3%，高于均价 +2.4%）
